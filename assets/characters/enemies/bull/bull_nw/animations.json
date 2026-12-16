@@ -1,0 +1,651 @@
+{
+  "format": "MultiAtlas",
+  "frameWidth": 256,
+  "frameHeight": 256,
+  "animations": [
+    {
+      "character": "bull",
+      "weapon": "bull",
+      "kind": "WALK",
+      "direction": "NW",
+      "fps": 24,
+      "mode": "LOOP",
+      "anchor": [
+        0.5,
+        0.88
+      ],
+      "mirrors": {},
+      "frames": [
+        "bull_bull_walk_nw_0001",
+        "bull_bull_walk_nw_0002",
+        "bull_bull_walk_nw_0003",
+        "bull_bull_walk_nw_0004",
+        "bull_bull_walk_nw_0005",
+        "bull_bull_walk_nw_0006",
+        "bull_bull_walk_nw_0007",
+        "bull_bull_walk_nw_0008",
+        "bull_bull_walk_nw_0009",
+        "bull_bull_walk_nw_0010",
+        "bull_bull_walk_nw_0011",
+        "bull_bull_walk_nw_0012",
+        "bull_bull_walk_nw_0013",
+        "bull_bull_walk_nw_0014",
+        "bull_bull_walk_nw_0015",
+        "bull_bull_walk_nw_0016",
+        "bull_bull_walk_nw_0017",
+        "bull_bull_walk_nw_0018",
+        "bull_bull_walk_nw_0019",
+        "bull_bull_walk_nw_0020",
+        "bull_bull_walk_nw_0021",
+        "bull_bull_walk_nw_0022",
+        "bull_bull_walk_nw_0023",
+        "bull_bull_walk_nw_0024",
+        "bull_bull_walk_nw_0025",
+        "bull_bull_walk_nw_0026",
+        "bull_bull_walk_nw_0027",
+        "bull_bull_walk_nw_0028"
+      ]
+    }
+  ],
+  "pages": [
+    {
+      "image": "atlas_01.png",
+      "format": "RGBA8888",
+      "size": {
+        "w": 3123,
+        "h": 133
+      },
+      "scale": 1,
+      "frames": [
+        {
+          "filename": "bull_bull_walk_nw_0001",
+          "frame": {
+            "x": 4,
+            "y": 4,
+            "w": 109,
+            "h": 118
+          },
+          "rotated": false,
+          "trimmed": true,
+          "sourceSize": {
+            "w": 256,
+            "h": 256
+          },
+          "spriteSourceSize": {
+            "x": 73,
+            "y": 125,
+            "w": 109,
+            "h": 118
+          }
+        },
+        {
+          "filename": "bull_bull_walk_nw_0002",
+          "frame": {
+            "x": 121,
+            "y": 4,
+            "w": 111,
+            "h": 119
+          },
+          "rotated": false,
+          "trimmed": true,
+          "sourceSize": {
+            "w": 256,
+            "h": 256
+          },
+          "spriteSourceSize": {
+            "x": 73,
+            "y": 125,
+            "w": 111,
+            "h": 119
+          }
+        },
+        {
+          "filename": "bull_bull_walk_nw_0003",
+          "frame": {
+            "x": 240,
+            "y": 4,
+            "w": 113,
+            "h": 119
+          },
+          "rotated": false,
+          "trimmed": true,
+          "sourceSize": {
+            "w": 256,
+            "h": 256
+          },
+          "spriteSourceSize": {
+            "x": 73,
+            "y": 126,
+            "w": 113,
+            "h": 119
+          }
+        },
+        {
+          "filename": "bull_bull_walk_nw_0004",
+          "frame": {
+            "x": 361,
+            "y": 4,
+            "w": 116,
+            "h": 119
+          },
+          "rotated": false,
+          "trimmed": true,
+          "sourceSize": {
+            "w": 256,
+            "h": 256
+          },
+          "spriteSourceSize": {
+            "x": 72,
+            "y": 127,
+            "w": 116,
+            "h": 119
+          }
+        },
+        {
+          "filename": "bull_bull_walk_nw_0005",
+          "frame": {
+            "x": 485,
+            "y": 4,
+            "w": 115,
+            "h": 120
+          },
+          "rotated": false,
+          "trimmed": true,
+          "sourceSize": {
+            "w": 256,
+            "h": 256
+          },
+          "spriteSourceSize": {
+            "x": 72,
+            "y": 126,
+            "w": 115,
+            "h": 120
+          }
+        },
+        {
+          "filename": "bull_bull_walk_nw_0006",
+          "frame": {
+            "x": 608,
+            "y": 4,
+            "w": 112,
+            "h": 120
+          },
+          "rotated": false,
+          "trimmed": true,
+          "sourceSize": {
+            "w": 256,
+            "h": 256
+          },
+          "spriteSourceSize": {
+            "x": 72,
+            "y": 126,
+            "w": 112,
+            "h": 120
+          }
+        },
+        {
+          "filename": "bull_bull_walk_nw_0007",
+          "frame": {
+            "x": 728,
+            "y": 4,
+            "w": 109,
+            "h": 122
+          },
+          "rotated": false,
+          "trimmed": true,
+          "sourceSize": {
+            "w": 256,
+            "h": 256
+          },
+          "spriteSourceSize": {
+            "x": 72,
+            "y": 125,
+            "w": 109,
+            "h": 122
+          }
+        },
+        {
+          "filename": "bull_bull_walk_nw_0008",
+          "frame": {
+            "x": 845,
+            "y": 4,
+            "w": 104,
+            "h": 123
+          },
+          "rotated": false,
+          "trimmed": true,
+          "sourceSize": {
+            "w": 256,
+            "h": 256
+          },
+          "spriteSourceSize": {
+            "x": 73,
+            "y": 124,
+            "w": 104,
+            "h": 123
+          }
+        },
+        {
+          "filename": "bull_bull_walk_nw_0009",
+          "frame": {
+            "x": 957,
+            "y": 4,
+            "w": 103,
+            "h": 124
+          },
+          "rotated": false,
+          "trimmed": true,
+          "sourceSize": {
+            "w": 256,
+            "h": 256
+          },
+          "spriteSourceSize": {
+            "x": 73,
+            "y": 123,
+            "w": 103,
+            "h": 124
+          }
+        },
+        {
+          "filename": "bull_bull_walk_nw_0010",
+          "frame": {
+            "x": 1068,
+            "y": 4,
+            "w": 102,
+            "h": 124
+          },
+          "rotated": false,
+          "trimmed": true,
+          "sourceSize": {
+            "w": 256,
+            "h": 256
+          },
+          "spriteSourceSize": {
+            "x": 74,
+            "y": 123,
+            "w": 102,
+            "h": 124
+          }
+        },
+        {
+          "filename": "bull_bull_walk_nw_0011",
+          "frame": {
+            "x": 1178,
+            "y": 4,
+            "w": 100,
+            "h": 125
+          },
+          "rotated": false,
+          "trimmed": true,
+          "sourceSize": {
+            "w": 256,
+            "h": 256
+          },
+          "spriteSourceSize": {
+            "x": 75,
+            "y": 122,
+            "w": 100,
+            "h": 125
+          }
+        },
+        {
+          "filename": "bull_bull_walk_nw_0012",
+          "frame": {
+            "x": 1286,
+            "y": 4,
+            "w": 100,
+            "h": 124
+          },
+          "rotated": false,
+          "trimmed": true,
+          "sourceSize": {
+            "w": 256,
+            "h": 256
+          },
+          "spriteSourceSize": {
+            "x": 75,
+            "y": 123,
+            "w": 100,
+            "h": 124
+          }
+        },
+        {
+          "filename": "bull_bull_walk_nw_0013",
+          "frame": {
+            "x": 1394,
+            "y": 4,
+            "w": 99,
+            "h": 125
+          },
+          "rotated": false,
+          "trimmed": true,
+          "sourceSize": {
+            "w": 256,
+            "h": 256
+          },
+          "spriteSourceSize": {
+            "x": 76,
+            "y": 123,
+            "w": 99,
+            "h": 125
+          }
+        },
+        {
+          "filename": "bull_bull_walk_nw_0014",
+          "frame": {
+            "x": 1501,
+            "y": 4,
+            "w": 98,
+            "h": 124
+          },
+          "rotated": false,
+          "trimmed": true,
+          "sourceSize": {
+            "w": 256,
+            "h": 256
+          },
+          "spriteSourceSize": {
+            "x": 77,
+            "y": 124,
+            "w": 98,
+            "h": 124
+          }
+        },
+        {
+          "filename": "bull_bull_walk_nw_0015",
+          "frame": {
+            "x": 1607,
+            "y": 4,
+            "w": 99,
+            "h": 124
+          },
+          "rotated": false,
+          "trimmed": true,
+          "sourceSize": {
+            "w": 256,
+            "h": 256
+          },
+          "spriteSourceSize": {
+            "x": 77,
+            "y": 124,
+            "w": 99,
+            "h": 124
+          }
+        },
+        {
+          "filename": "bull_bull_walk_nw_0016",
+          "frame": {
+            "x": 1714,
+            "y": 4,
+            "w": 98,
+            "h": 123
+          },
+          "rotated": false,
+          "trimmed": true,
+          "sourceSize": {
+            "w": 256,
+            "h": 256
+          },
+          "spriteSourceSize": {
+            "x": 78,
+            "y": 125,
+            "w": 98,
+            "h": 123
+          }
+        },
+        {
+          "filename": "bull_bull_walk_nw_0017",
+          "frame": {
+            "x": 1820,
+            "y": 4,
+            "w": 99,
+            "h": 123
+          },
+          "rotated": false,
+          "trimmed": true,
+          "sourceSize": {
+            "w": 256,
+            "h": 256
+          },
+          "spriteSourceSize": {
+            "x": 77,
+            "y": 125,
+            "w": 99,
+            "h": 123
+          }
+        },
+        {
+          "filename": "bull_bull_walk_nw_0018",
+          "frame": {
+            "x": 1927,
+            "y": 4,
+            "w": 101,
+            "h": 122
+          },
+          "rotated": false,
+          "trimmed": true,
+          "sourceSize": {
+            "w": 256,
+            "h": 256
+          },
+          "spriteSourceSize": {
+            "x": 77,
+            "y": 126,
+            "w": 101,
+            "h": 122
+          }
+        },
+        {
+          "filename": "bull_bull_walk_nw_0019",
+          "frame": {
+            "x": 2036,
+            "y": 4,
+            "w": 101,
+            "h": 122
+          },
+          "rotated": false,
+          "trimmed": true,
+          "sourceSize": {
+            "w": 256,
+            "h": 256
+          },
+          "spriteSourceSize": {
+            "x": 76,
+            "y": 126,
+            "w": 101,
+            "h": 122
+          }
+        },
+        {
+          "filename": "bull_bull_walk_nw_0020",
+          "frame": {
+            "x": 2145,
+            "y": 4,
+            "w": 100,
+            "h": 123
+          },
+          "rotated": false,
+          "trimmed": true,
+          "sourceSize": {
+            "w": 256,
+            "h": 256
+          },
+          "spriteSourceSize": {
+            "x": 75,
+            "y": 125,
+            "w": 100,
+            "h": 123
+          }
+        },
+        {
+          "filename": "bull_bull_walk_nw_0021",
+          "frame": {
+            "x": 2253,
+            "y": 4,
+            "w": 100,
+            "h": 122
+          },
+          "rotated": false,
+          "trimmed": true,
+          "sourceSize": {
+            "w": 256,
+            "h": 256
+          },
+          "spriteSourceSize": {
+            "x": 75,
+            "y": 124,
+            "w": 100,
+            "h": 122
+          }
+        },
+        {
+          "filename": "bull_bull_walk_nw_0022",
+          "frame": {
+            "x": 2361,
+            "y": 4,
+            "w": 100,
+            "h": 120
+          },
+          "rotated": false,
+          "trimmed": true,
+          "sourceSize": {
+            "w": 256,
+            "h": 256
+          },
+          "spriteSourceSize": {
+            "x": 75,
+            "y": 124,
+            "w": 100,
+            "h": 120
+          }
+        },
+        {
+          "filename": "bull_bull_walk_nw_0023",
+          "frame": {
+            "x": 2469,
+            "y": 4,
+            "w": 101,
+            "h": 120
+          },
+          "rotated": false,
+          "trimmed": true,
+          "sourceSize": {
+            "w": 256,
+            "h": 256
+          },
+          "spriteSourceSize": {
+            "x": 74,
+            "y": 123,
+            "w": 101,
+            "h": 120
+          }
+        },
+        {
+          "filename": "bull_bull_walk_nw_0024",
+          "frame": {
+            "x": 2578,
+            "y": 4,
+            "w": 101,
+            "h": 120
+          },
+          "rotated": false,
+          "trimmed": true,
+          "sourceSize": {
+            "w": 256,
+            "h": 256
+          },
+          "spriteSourceSize": {
+            "x": 74,
+            "y": 122,
+            "w": 101,
+            "h": 120
+          }
+        },
+        {
+          "filename": "bull_bull_walk_nw_0025",
+          "frame": {
+            "x": 2687,
+            "y": 4,
+            "w": 101,
+            "h": 120
+          },
+          "rotated": false,
+          "trimmed": true,
+          "sourceSize": {
+            "w": 256,
+            "h": 256
+          },
+          "spriteSourceSize": {
+            "x": 74,
+            "y": 122,
+            "w": 101,
+            "h": 120
+          }
+        },
+        {
+          "filename": "bull_bull_walk_nw_0026",
+          "frame": {
+            "x": 2796,
+            "y": 4,
+            "w": 101,
+            "h": 119
+          },
+          "rotated": false,
+          "trimmed": true,
+          "sourceSize": {
+            "w": 256,
+            "h": 256
+          },
+          "spriteSourceSize": {
+            "x": 74,
+            "y": 123,
+            "w": 101,
+            "h": 119
+          }
+        },
+        {
+          "filename": "bull_bull_walk_nw_0027",
+          "frame": {
+            "x": 2905,
+            "y": 4,
+            "w": 102,
+            "h": 120
+          },
+          "rotated": false,
+          "trimmed": true,
+          "sourceSize": {
+            "w": 256,
+            "h": 256
+          },
+          "spriteSourceSize": {
+            "x": 74,
+            "y": 123,
+            "w": 102,
+            "h": 120
+          }
+        },
+        {
+          "filename": "bull_bull_walk_nw_0028",
+          "frame": {
+            "x": 3015,
+            "y": 4,
+            "w": 104,
+            "h": 119
+          },
+          "rotated": false,
+          "trimmed": true,
+          "sourceSize": {
+            "w": 256,
+            "h": 256
+          },
+          "spriteSourceSize": {
+            "x": 74,
+            "y": 124,
+            "w": 104,
+            "h": 119
+          }
+        }
+      ]
+    }
+  ]
+}

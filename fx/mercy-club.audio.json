@@ -1,0 +1,155 @@
+{
+  "version": 1,
+  "mapId": "mercy-club",
+  "buses": {
+    "music": {
+      "volume": 1,
+      "wet": 0,
+      "decay": 1,
+      "lowpass": 22000,
+      "highpass": 20,
+      "bass": 0,
+      "mid": 0,
+      "treble": 0,
+      "delay": 0,
+      "delayMix": 0,
+      "feedback": 0,
+      "pan": 0
+    },
+    "sfx": {
+      "volume": 1,
+      "wet": 0.06,
+      "decay": 0.58,
+      "lowpass": 22000,
+      "highpass": 20,
+      "bass": 0,
+      "mid": 0,
+      "treble": 0,
+      "delay": 0,
+      "delayMix": 0,
+      "feedback": 0,
+      "pan": 0
+    },
+    "ambience": {
+      "volume": 1,
+      "wet": 0,
+      "decay": 1,
+      "lowpass": 2400,
+      "highpass": 20,
+      "bass": 0,
+      "mid": 0,
+      "treble": 0,
+      "delay": 0,
+      "delayMix": 0,
+      "feedback": 0,
+      "pan": 0
+    },
+    "dialogue": {
+      "volume": 1,
+      "wet": 0,
+      "decay": 1,
+      "lowpass": 22000,
+      "highpass": 20,
+      "bass": 0,
+      "mid": 0,
+      "treble": 0,
+      "delay": 0,
+      "delayMix": 0,
+      "feedback": 0,
+      "pan": 0
+    },
+    "ui": {
+      "volume": 1,
+      "wet": 0,
+      "decay": 1,
+      "lowpass": 22000,
+      "highpass": 20,
+      "bass": 0,
+      "mid": 0,
+      "treble": 0,
+      "delay": 0,
+      "delayMix": 0,
+      "feedback": 0,
+      "pan": 0
+    }
+  },
+  "duck": 0.28,
+  "sources": [
+    {
+      "id": "club-air",
+      "name": "Воздух клубного зала",
+      "asset": "assets/audio/sfx/game/sealed-room.ogg",
+      "bus": "ambience",
+      "enabled": true,
+      "masks": [],
+      "x": 0,
+      "y": 0,
+      "inner": 50,
+      "radius": 750,
+      "loop": true,
+      "volume": 0.27,
+      "fadeIn": 0.65,
+      "fadeOut": 0.5,
+      "pan": 0,
+      "global": true
+    },
+    {
+      "id": "club-vent",
+      "name": "Воздушный шум у служебного коридора",
+      "asset": "assets/audio/sfx/game/club-vent.ogg",
+      "bus": "ambience",
+      "enabled": true,
+      "masks": [],
+      "x": 1675,
+      "y": 530,
+      "inner": 95,
+      "radius": 580,
+      "loop": true,
+      "volume": 0.31,
+      "fadeIn": 0.65,
+      "fadeOut": 0.5,
+      "pan": 0,
+      "global": false
+    }
+  ],
+  "zones": [],
+  "events": {
+    "footstep": {
+      "enabled": true,
+      "bus": "sfx",
+      "files": [
+        "assets/audio/sfx/game/tile-step-1.ogg",
+        "assets/audio/sfx/game/tile-step-2.ogg",
+        "assets/audio/sfx/game/tile-step-3.ogg",
+        "assets/audio/sfx/game/tile-step-4.ogg"
+      ],
+      "volume": 0.38,
+      "rate": 0.96,
+      "loop": false,
+      "volumeJitter": 0.09,
+      "pitchJitter": 0.06,
+      "delayMs": 0,
+      "fadeIn": 0,
+      "fadeOut": 0.08,
+      "cooldownMs": 95,
+      "maxVoices": 2
+    },
+    "door": {
+      "enabled": true,
+      "bus": "sfx",
+      "files": [
+        "assets/audio/sfx/game/elevator-open.ogg"
+      ],
+      "volume": 0.36,
+      "rate": 1,
+      "loop": false,
+      "volumeJitter": 0.09,
+      "pitchJitter": 0.06,
+      "delayMs": 0,
+      "fadeIn": 0,
+      "fadeOut": 0.08,
+      "cooldownMs": 260,
+      "maxVoices": 1
+    }
+  }
+}

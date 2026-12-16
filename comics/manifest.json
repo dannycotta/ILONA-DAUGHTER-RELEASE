@@ -1,0 +1,20 @@
+{
+  "comics": [
+    "intro",
+    "miracle",
+    "opportunity",
+    "prologue"
+  ],
+  "links": {
+    "version": 1,
+    "afterMenu": "prologue",
+    "beforeEnding": "miracle",
+    "levels": {
+      "opportunity": {
+        "before": "opportunity"
+      }
+    },
+    "transitions": {},
+    "storyTriggers": {}
+  }
+}

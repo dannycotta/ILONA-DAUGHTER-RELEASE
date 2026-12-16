@@ -1,0 +1,17 @@
+{
+  "maps": [
+    "exterior",
+    "mercy",
+    "mercy-club"
+  ],
+  "audio": [
+    "common",
+    "elevator",
+    "exterior",
+    "final_computer",
+    "mercy",
+    "mercy-club",
+    "opportunity",
+    "secret"
+  ]
+}

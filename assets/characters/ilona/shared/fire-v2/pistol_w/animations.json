@@ -1,0 +1,50 @@
+{
+  "format": "MultiAtlas",
+  "frameWidth": 256,
+  "frameHeight": 256,
+  "animations": [
+    {
+      "character": "ilona",
+      "weapon": "pistol",
+      "kind": "FIRE",
+      "direction": "W",
+      "fps": 48,
+      "mode": "ONCE",
+      "anchor": [
+        0.5,
+        0.88
+      ],
+      "mirrors": {
+        "E": "W"
+      },
+      "sourceFrameStart": 0,
+      "sourceFrameEnd": 10,
+      "frames": [
+        "ilona_pistol_fire_w_00",
+        "ilona_pistol_fire_w_01",
+        "ilona_pistol_fire_w_02",
+        "ilona_pistol_fire_w_03",
+        "ilona_pistol_fire_w_04",
+        "ilona_pistol_fire_w_05",
+        "ilona_pistol_fire_w_06",
+        "ilona_pistol_fire_w_07",
+        "ilona_pistol_fire_w_08",
+        "ilona_pistol_fire_w_09",
+        "ilona_pistol_fire_w_10"
+      ],
+      "hairFrames": [
+        "ilona_pistol_fire_w_hair_00",
+        "ilona_pistol_fire_w_hair_01",
+        "ilona_pistol_fire_w_hair_02",
+        "ilona_pistol_fire_w_hair_03",
+        "ilona_pistol_fire_w_hair_04",
+        "ilona_pistol_fire_w_hair_05",
+        "ilona_pistol_fire_w_hair_06",
+        "ilona_pistol_fire_w_hair_07",
+        "ilona_pistol_fire_w_hair_08",
+        "ilona_pistol_fire_w_hair_09",
+        "ilona_pistol_fire_w_hair_10"
+      ]
+    }
+  ]
+}

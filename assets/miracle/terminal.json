@@ -1,0 +1,31 @@
+{
+  "background": "assets/comics/miracle/dfn-monitor.png",
+  "folder": "M.O.M.",
+  "document": "FOR ILONA.txt",
+  "message": "assets/miracle/for-ilona.txt",
+  "momMeaning": "",
+  "messageText": "",
+  "video": "ILONA.mp4",
+  "videoUrl": "https://youtu.be/cXEOMohOsSY",
+  "localVideo": null,
+  "desktopZoom": 1.155,
+  "clipTransitionMs": 640,
+  "introMs": 1,
+  "windowMs": 160,
+  "sfxVolume": 0.22,
+  "ambienceVolume": 0.18,
+  "sfx": {
+    "hover": "assets/audio/sfx/game/terminal-select.ogg",
+    "select": null,
+    "folder": "assets/audio/sfx/game/terminal-open.ogg",
+    "document": null,
+    "minimize": null,
+    "close": null,
+    "external": null
+  },
+  "ambience": {
+    "rain": "assets/audio/ambience/exterior/rain.ogg",
+    "city": null,
+    "room": null
+  }
+}

@@ -1,0 +1,563 @@
+{
+  "format": "MultiAtlas",
+  "frameWidth": 256,
+  "frameHeight": 256,
+  "animations": [
+    {
+      "character": "ilona",
+      "weapon": "uzi",
+      "kind": "WALK",
+      "direction": "N",
+      "fps": 24,
+      "mode": "LOOP",
+      "anchor": [
+        0.5,
+        0.88
+      ],
+      "mirrors": {},
+      "frames": [
+        "ilona_uzi_walk_n_0001",
+        "ilona_uzi_walk_n_0002",
+        "ilona_uzi_walk_n_0003",
+        "ilona_uzi_walk_n_0004",
+        "ilona_uzi_walk_n_0005",
+        "ilona_uzi_walk_n_0006",
+        "ilona_uzi_walk_n_0007",
+        "ilona_uzi_walk_n_0008",
+        "ilona_uzi_walk_n_0009",
+        "ilona_uzi_walk_n_0010",
+        "ilona_uzi_walk_n_0011",
+        "ilona_uzi_walk_n_0012",
+        "ilona_uzi_walk_n_0013",
+        "ilona_uzi_walk_n_0014",
+        "ilona_uzi_walk_n_0015",
+        "ilona_uzi_walk_n_0016",
+        "ilona_uzi_walk_n_0017",
+        "ilona_uzi_walk_n_0018",
+        "ilona_uzi_walk_n_0019",
+        "ilona_uzi_walk_n_0020",
+        "ilona_uzi_walk_n_0021",
+        "ilona_uzi_walk_n_0022",
+        "ilona_uzi_walk_n_0023",
+        "ilona_uzi_walk_n_0024"
+      ]
+    }
+  ],
+  "pages": [
+    {
+      "image": "atlas_01.png",
+      "format": "RGBA8888",
+      "size": {
+        "w": 1777,
+        "h": 146
+      },
+      "scale": 1,
+      "frames": [
+        {
+          "filename": "ilona_uzi_walk_n_0001",
+          "frame": {
+            "x": 4,
+            "y": 4,
+            "w": 66,
+            "h": 137
+          },
+          "rotated": false,
+          "trimmed": true,
+          "sourceSize": {
+            "w": 256,
+            "h": 256
+          },
+          "spriteSourceSize": {
+            "x": 95,
+            "y": 118,
+            "w": 66,
+            "h": 137
+          }
+        },
+        {
+          "filename": "ilona_uzi_walk_n_0002",
+          "frame": {
+            "x": 78,
+            "y": 4,
+            "w": 66,
+            "h": 134
+          },
+          "rotated": false,
+          "trimmed": true,
+          "sourceSize": {
+            "w": 256,
+            "h": 256
+          },
+          "spriteSourceSize": {
+            "x": 95,
+            "y": 118,
+            "w": 66,
+            "h": 134
+          }
+        },
+        {
+          "filename": "ilona_uzi_walk_n_0003",
+          "frame": {
+            "x": 152,
+            "y": 4,
+            "w": 66,
+            "h": 130
+          },
+          "rotated": false,
+          "trimmed": true,
+          "sourceSize": {
+            "w": 256,
+            "h": 256
+          },
+          "spriteSourceSize": {
+            "x": 95,
+            "y": 118,
+            "w": 66,
+            "h": 130
+          }
+        },
+        {
+          "filename": "ilona_uzi_walk_n_0004",
+          "frame": {
+            "x": 226,
+            "y": 4,
+            "w": 66,
+            "h": 127
+          },
+          "rotated": false,
+          "trimmed": true,
+          "sourceSize": {
+            "w": 256,
+            "h": 256
+          },
+          "spriteSourceSize": {
+            "x": 95,
+            "y": 117,
+            "w": 66,
+            "h": 127
+          }
+        },
+        {
+          "filename": "ilona_uzi_walk_n_0005",
+          "frame": {
+            "x": 300,
+            "y": 4,
+            "w": 66,
+            "h": 128
+          },
+          "rotated": false,
+          "trimmed": true,
+          "sourceSize": {
+            "w": 256,
+            "h": 256
+          },
+          "spriteSourceSize": {
+            "x": 95,
+            "y": 116,
+            "w": 66,
+            "h": 128
+          }
+        },
+        {
+          "filename": "ilona_uzi_walk_n_0006",
+          "frame": {
+            "x": 374,
+            "y": 4,
+            "w": 66,
+            "h": 131
+          },
+          "rotated": false,
+          "trimmed": true,
+          "sourceSize": {
+            "w": 256,
+            "h": 256
+          },
+          "spriteSourceSize": {
+            "x": 95,
+            "y": 115,
+            "w": 66,
+            "h": 131
+          }
+        },
+        {
+          "filename": "ilona_uzi_walk_n_0007",
+          "frame": {
+            "x": 448,
+            "y": 4,
+            "w": 66,
+            "h": 134
+          },
+          "rotated": false,
+          "trimmed": true,
+          "sourceSize": {
+            "w": 256,
+            "h": 256
+          },
+          "spriteSourceSize": {
+            "x": 95,
+            "y": 114,
+            "w": 66,
+            "h": 134
+          }
+        },
+        {
+          "filename": "ilona_uzi_walk_n_0008",
+          "frame": {
+            "x": 522,
+            "y": 4,
+            "w": 66,
+            "h": 136
+          },
+          "rotated": false,
+          "trimmed": true,
+          "sourceSize": {
+            "w": 256,
+            "h": 256
+          },
+          "spriteSourceSize": {
+            "x": 95,
+            "y": 114,
+            "w": 66,
+            "h": 136
+          }
+        },
+        {
+          "filename": "ilona_uzi_walk_n_0009",
+          "frame": {
+            "x": 596,
+            "y": 4,
+            "w": 66,
+            "h": 137
+          },
+          "rotated": false,
+          "trimmed": true,
+          "sourceSize": {
+            "w": 256,
+            "h": 256
+          },
+          "spriteSourceSize": {
+            "x": 95,
+            "y": 115,
+            "w": 66,
+            "h": 137
+          }
+        },
+        {
+          "filename": "ilona_uzi_walk_n_0010",
+          "frame": {
+            "x": 670,
+            "y": 4,
+            "w": 66,
+            "h": 138
+          },
+          "rotated": false,
+          "trimmed": true,
+          "sourceSize": {
+            "w": 256,
+            "h": 256
+          },
+          "spriteSourceSize": {
+            "x": 95,
+            "y": 115,
+            "w": 66,
+            "h": 138
+          }
+        },
+        {
+          "filename": "ilona_uzi_walk_n_0011",
+          "frame": {
+            "x": 744,
+            "y": 4,
+            "w": 67,
+            "h": 137
+          },
+          "rotated": false,
+          "trimmed": true,
+          "sourceSize": {
+            "w": 256,
+            "h": 256
+          },
+          "spriteSourceSize": {
+            "x": 95,
+            "y": 116,
+            "w": 67,
+            "h": 137
+          }
+        },
+        {
+          "filename": "ilona_uzi_walk_n_0012",
+          "frame": {
+            "x": 819,
+            "y": 4,
+            "w": 66,
+            "h": 138
+          },
+          "rotated": false,
+          "trimmed": true,
+          "sourceSize": {
+            "w": 256,
+            "h": 256
+          },
+          "spriteSourceSize": {
+            "x": 95,
+            "y": 117,
+            "w": 66,
+            "h": 138
+          }
+        },
+        {
+          "filename": "ilona_uzi_walk_n_0013",
+          "frame": {
+            "x": 893,
+            "y": 4,
+            "w": 66,
+            "h": 138
+          },
+          "rotated": false,
+          "trimmed": true,
+          "sourceSize": {
+            "w": 256,
+            "h": 256
+          },
+          "spriteSourceSize": {
+            "x": 95,
+            "y": 118,
+            "w": 66,
+            "h": 138
+          }
+        },
+        {
+          "filename": "ilona_uzi_walk_n_0014",
+          "frame": {
+            "x": 967,
+            "y": 4,
+            "w": 66,
+            "h": 137
+          },
+          "rotated": false,
+          "trimmed": true,
+          "sourceSize": {
+            "w": 256,
+            "h": 256
+          },
+          "spriteSourceSize": {
+            "x": 95,
+            "y": 117,
+            "w": 66,
+            "h": 137
+          }
+        },
+        {
+          "filename": "ilona_uzi_walk_n_0015",
+          "frame": {
+            "x": 1041,
+            "y": 4,
+            "w": 66,
+            "h": 133
+          },
+          "rotated": false,
+          "trimmed": true,
+          "sourceSize": {
+            "w": 256,
+            "h": 256
+          },
+          "spriteSourceSize": {
+            "x": 95,
+            "y": 117,
+            "w": 66,
+            "h": 133
+          }
+        },
+        {
+          "filename": "ilona_uzi_walk_n_0016",
+          "frame": {
+            "x": 1115,
+            "y": 4,
+            "w": 66,
+            "h": 128
+          },
+          "rotated": false,
+          "trimmed": true,
+          "sourceSize": {
+            "w": 256,
+            "h": 256
+          },
+          "spriteSourceSize": {
+            "x": 95,
+            "y": 117,
+            "w": 66,
+            "h": 128
+          }
+        },
+        {
+          "filename": "ilona_uzi_walk_n_0017",
+          "frame": {
+            "x": 1189,
+            "y": 4,
+            "w": 66,
+            "h": 128
+          },
+          "rotated": false,
+          "trimmed": true,
+          "sourceSize": {
+            "w": 256,
+            "h": 256
+          },
+          "spriteSourceSize": {
+            "x": 95,
+            "y": 116,
+            "w": 66,
+            "h": 128
+          }
+        },
+        {
+          "filename": "ilona_uzi_walk_n_0018",
+          "frame": {
+            "x": 1263,
+            "y": 4,
+            "w": 66,
+            "h": 130
+          },
+          "rotated": false,
+          "trimmed": true,
+          "sourceSize": {
+            "w": 256,
+            "h": 256
+          },
+          "spriteSourceSize": {
+            "x": 95,
+            "y": 116,
+            "w": 66,
+            "h": 130
+          }
+        },
+        {
+          "filename": "ilona_uzi_walk_n_0019",
+          "frame": {
+            "x": 1337,
+            "y": 4,
+            "w": 66,
+            "h": 134
+          },
+          "rotated": false,
+          "trimmed": true,
+          "sourceSize": {
+            "w": 256,
+            "h": 256
+          },
+          "spriteSourceSize": {
+            "x": 95,
+            "y": 115,
+            "w": 66,
+            "h": 134
+          }
+        },
+        {
+          "filename": "ilona_uzi_walk_n_0020",
+          "frame": {
+            "x": 1411,
+            "y": 4,
+            "w": 66,
+            "h": 136
+          },
+          "rotated": false,
+          "trimmed": true,
+          "sourceSize": {
+            "w": 256,
+            "h": 256
+          },
+          "spriteSourceSize": {
+            "x": 95,
+            "y": 116,
+            "w": 66,
+            "h": 136
+          }
+        },
+        {
+          "filename": "ilona_uzi_walk_n_0021",
+          "frame": {
+            "x": 1485,
+            "y": 4,
+            "w": 66,
+            "h": 137
+          },
+          "rotated": false,
+          "trimmed": true,
+          "sourceSize": {
+            "w": 256,
+            "h": 256
+          },
+          "spriteSourceSize": {
+            "x": 95,
+            "y": 116,
+            "w": 66,
+            "h": 137
+          }
+        },
+        {
+          "filename": "ilona_uzi_walk_n_0022",
+          "frame": {
+            "x": 1559,
+            "y": 4,
+            "w": 66,
+            "h": 138
+          },
+          "rotated": false,
+          "trimmed": true,
+          "sourceSize": {
+            "w": 256,
+            "h": 256
+          },
+          "spriteSourceSize": {
+            "x": 95,
+            "y": 116,
+            "w": 66,
+            "h": 138
+          }
+        },
+        {
+          "filename": "ilona_uzi_walk_n_0023",
+          "frame": {
+            "x": 1633,
+            "y": 4,
+            "w": 66,
+            "h": 137
+          },
+          "rotated": false,
+          "trimmed": true,
+          "sourceSize": {
+            "w": 256,
+            "h": 256
+          },
+          "spriteSourceSize": {
+            "x": 95,
+            "y": 117,
+            "w": 66,
+            "h": 137
+          }
+        },
+        {
+          "filename": "ilona_uzi_walk_n_0024",
+          "frame": {
+            "x": 1707,
+            "y": 4,
+            "w": 66,
+            "h": 137
+          },
+          "rotated": false,
+          "trimmed": true,
+          "sourceSize": {
+            "w": 256,
+            "h": 256
+          },
+          "spriteSourceSize": {
+            "x": 95,
+            "y": 118,
+            "w": 66,
+            "h": 137
+          }
+        }
+      ]
+    }
+  ]
+}

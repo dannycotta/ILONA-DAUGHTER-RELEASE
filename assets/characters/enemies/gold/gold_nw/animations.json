@@ -1,0 +1,629 @@
+{
+  "format": "MultiAtlas",
+  "frameWidth": 256,
+  "frameHeight": 256,
+  "animations": [
+    {
+      "character": "gold",
+      "weapon": "gold",
+      "kind": "WALK",
+      "direction": "NW",
+      "fps": 24,
+      "mode": "LOOP",
+      "anchor": [
+        0.5,
+        0.88
+      ],
+      "mirrors": {},
+      "frames": [
+        "gold_gold_walk_nw_0001",
+        "gold_gold_walk_nw_0002",
+        "gold_gold_walk_nw_0003",
+        "gold_gold_walk_nw_0004",
+        "gold_gold_walk_nw_0005",
+        "gold_gold_walk_nw_0006",
+        "gold_gold_walk_nw_0007",
+        "gold_gold_walk_nw_0008",
+        "gold_gold_walk_nw_0009",
+        "gold_gold_walk_nw_0010",
+        "gold_gold_walk_nw_0011",
+        "gold_gold_walk_nw_0012",
+        "gold_gold_walk_nw_0013",
+        "gold_gold_walk_nw_0014",
+        "gold_gold_walk_nw_0015",
+        "gold_gold_walk_nw_0016",
+        "gold_gold_walk_nw_0017",
+        "gold_gold_walk_nw_0018",
+        "gold_gold_walk_nw_0019",
+        "gold_gold_walk_nw_0020",
+        "gold_gold_walk_nw_0021",
+        "gold_gold_walk_nw_0022",
+        "gold_gold_walk_nw_0023",
+        "gold_gold_walk_nw_0024",
+        "gold_gold_walk_nw_0025",
+        "gold_gold_walk_nw_0026",
+        "gold_gold_walk_nw_0027"
+      ]
+    }
+  ],
+  "pages": [
+    {
+      "image": "atlas_01.png",
+      "format": "RGBA8888",
+      "size": {
+        "w": 3268,
+        "h": 153
+      },
+      "scale": 1,
+      "frames": [
+        {
+          "filename": "gold_gold_walk_nw_0001",
+          "frame": {
+            "x": 4,
+            "y": 4,
+            "w": 125,
+            "h": 138
+          },
+          "rotated": false,
+          "trimmed": true,
+          "sourceSize": {
+            "w": 256,
+            "h": 256
+          },
+          "spriteSourceSize": {
+            "x": 69,
+            "y": 109,
+            "w": 125,
+            "h": 138
+          }
+        },
+        {
+          "filename": "gold_gold_walk_nw_0002",
+          "frame": {
+            "x": 137,
+            "y": 4,
+            "w": 126,
+            "h": 138
+          },
+          "rotated": false,
+          "trimmed": true,
+          "sourceSize": {
+            "w": 256,
+            "h": 256
+          },
+          "spriteSourceSize": {
+            "x": 69,
+            "y": 109,
+            "w": 126,
+            "h": 138
+          }
+        },
+        {
+          "filename": "gold_gold_walk_nw_0003",
+          "frame": {
+            "x": 271,
+            "y": 4,
+            "w": 126,
+            "h": 139
+          },
+          "rotated": false,
+          "trimmed": true,
+          "sourceSize": {
+            "w": 256,
+            "h": 256
+          },
+          "spriteSourceSize": {
+            "x": 69,
+            "y": 108,
+            "w": 126,
+            "h": 139
+          }
+        },
+        {
+          "filename": "gold_gold_walk_nw_0004",
+          "frame": {
+            "x": 405,
+            "y": 4,
+            "w": 124,
+            "h": 140
+          },
+          "rotated": false,
+          "trimmed": true,
+          "sourceSize": {
+            "w": 256,
+            "h": 256
+          },
+          "spriteSourceSize": {
+            "x": 69,
+            "y": 107,
+            "w": 124,
+            "h": 140
+          }
+        },
+        {
+          "filename": "gold_gold_walk_nw_0005",
+          "frame": {
+            "x": 537,
+            "y": 4,
+            "w": 121,
+            "h": 141
+          },
+          "rotated": false,
+          "trimmed": true,
+          "sourceSize": {
+            "w": 256,
+            "h": 256
+          },
+          "spriteSourceSize": {
+            "x": 69,
+            "y": 107,
+            "w": 121,
+            "h": 141
+          }
+        },
+        {
+          "filename": "gold_gold_walk_nw_0006",
+          "frame": {
+            "x": 666,
+            "y": 4,
+            "w": 119,
+            "h": 142
+          },
+          "rotated": false,
+          "trimmed": true,
+          "sourceSize": {
+            "w": 256,
+            "h": 256
+          },
+          "spriteSourceSize": {
+            "x": 69,
+            "y": 106,
+            "w": 119,
+            "h": 142
+          }
+        },
+        {
+          "filename": "gold_gold_walk_nw_0007",
+          "frame": {
+            "x": 793,
+            "y": 4,
+            "w": 114,
+            "h": 143
+          },
+          "rotated": false,
+          "trimmed": true,
+          "sourceSize": {
+            "w": 256,
+            "h": 256
+          },
+          "spriteSourceSize": {
+            "x": 70,
+            "y": 105,
+            "w": 114,
+            "h": 143
+          }
+        },
+        {
+          "filename": "gold_gold_walk_nw_0008",
+          "frame": {
+            "x": 915,
+            "y": 4,
+            "w": 111,
+            "h": 144
+          },
+          "rotated": false,
+          "trimmed": true,
+          "sourceSize": {
+            "w": 256,
+            "h": 256
+          },
+          "spriteSourceSize": {
+            "x": 70,
+            "y": 105,
+            "w": 111,
+            "h": 144
+          }
+        },
+        {
+          "filename": "gold_gold_walk_nw_0009",
+          "frame": {
+            "x": 1034,
+            "y": 4,
+            "w": 108,
+            "h": 144
+          },
+          "rotated": false,
+          "trimmed": true,
+          "sourceSize": {
+            "w": 256,
+            "h": 256
+          },
+          "spriteSourceSize": {
+            "x": 71,
+            "y": 105,
+            "w": 108,
+            "h": 144
+          }
+        },
+        {
+          "filename": "gold_gold_walk_nw_0010",
+          "frame": {
+            "x": 1150,
+            "y": 4,
+            "w": 108,
+            "h": 144
+          },
+          "rotated": false,
+          "trimmed": true,
+          "sourceSize": {
+            "w": 256,
+            "h": 256
+          },
+          "spriteSourceSize": {
+            "x": 71,
+            "y": 105,
+            "w": 108,
+            "h": 144
+          }
+        },
+        {
+          "filename": "gold_gold_walk_nw_0011",
+          "frame": {
+            "x": 1266,
+            "y": 4,
+            "w": 108,
+            "h": 145
+          },
+          "rotated": false,
+          "trimmed": true,
+          "sourceSize": {
+            "w": 256,
+            "h": 256
+          },
+          "spriteSourceSize": {
+            "x": 72,
+            "y": 105,
+            "w": 108,
+            "h": 145
+          }
+        },
+        {
+          "filename": "gold_gold_walk_nw_0012",
+          "frame": {
+            "x": 1382,
+            "y": 4,
+            "w": 107,
+            "h": 144
+          },
+          "rotated": false,
+          "trimmed": true,
+          "sourceSize": {
+            "w": 256,
+            "h": 256
+          },
+          "spriteSourceSize": {
+            "x": 73,
+            "y": 106,
+            "w": 107,
+            "h": 144
+          }
+        },
+        {
+          "filename": "gold_gold_walk_nw_0013",
+          "frame": {
+            "x": 1497,
+            "y": 4,
+            "w": 107,
+            "h": 143
+          },
+          "rotated": false,
+          "trimmed": true,
+          "sourceSize": {
+            "w": 256,
+            "h": 256
+          },
+          "spriteSourceSize": {
+            "x": 73,
+            "y": 107,
+            "w": 107,
+            "h": 143
+          }
+        },
+        {
+          "filename": "gold_gold_walk_nw_0014",
+          "frame": {
+            "x": 1612,
+            "y": 4,
+            "w": 107,
+            "h": 143
+          },
+          "rotated": false,
+          "trimmed": true,
+          "sourceSize": {
+            "w": 256,
+            "h": 256
+          },
+          "spriteSourceSize": {
+            "x": 73,
+            "y": 107,
+            "w": 107,
+            "h": 143
+          }
+        },
+        {
+          "filename": "gold_gold_walk_nw_0015",
+          "frame": {
+            "x": 1727,
+            "y": 4,
+            "w": 107,
+            "h": 142
+          },
+          "rotated": false,
+          "trimmed": true,
+          "sourceSize": {
+            "w": 256,
+            "h": 256
+          },
+          "spriteSourceSize": {
+            "x": 73,
+            "y": 108,
+            "w": 107,
+            "h": 142
+          }
+        },
+        {
+          "filename": "gold_gold_walk_nw_0016",
+          "frame": {
+            "x": 1842,
+            "y": 4,
+            "w": 107,
+            "h": 142
+          },
+          "rotated": false,
+          "trimmed": true,
+          "sourceSize": {
+            "w": 256,
+            "h": 256
+          },
+          "spriteSourceSize": {
+            "x": 73,
+            "y": 108,
+            "w": 107,
+            "h": 142
+          }
+        },
+        {
+          "filename": "gold_gold_walk_nw_0017",
+          "frame": {
+            "x": 1957,
+            "y": 4,
+            "w": 108,
+            "h": 142
+          },
+          "rotated": false,
+          "trimmed": true,
+          "sourceSize": {
+            "w": 256,
+            "h": 256
+          },
+          "spriteSourceSize": {
+            "x": 72,
+            "y": 108,
+            "w": 108,
+            "h": 142
+          }
+        },
+        {
+          "filename": "gold_gold_walk_nw_0018",
+          "frame": {
+            "x": 2073,
+            "y": 4,
+            "w": 108,
+            "h": 144
+          },
+          "rotated": false,
+          "trimmed": true,
+          "sourceSize": {
+            "w": 256,
+            "h": 256
+          },
+          "spriteSourceSize": {
+            "x": 72,
+            "y": 107,
+            "w": 108,
+            "h": 144
+          }
+        },
+        {
+          "filename": "gold_gold_walk_nw_0019",
+          "frame": {
+            "x": 2189,
+            "y": 4,
+            "w": 109,
+            "h": 143
+          },
+          "rotated": false,
+          "trimmed": true,
+          "sourceSize": {
+            "w": 256,
+            "h": 256
+          },
+          "spriteSourceSize": {
+            "x": 71,
+            "y": 106,
+            "w": 109,
+            "h": 143
+          }
+        },
+        {
+          "filename": "gold_gold_walk_nw_0020",
+          "frame": {
+            "x": 2306,
+            "y": 4,
+            "w": 109,
+            "h": 142
+          },
+          "rotated": false,
+          "trimmed": true,
+          "sourceSize": {
+            "w": 256,
+            "h": 256
+          },
+          "spriteSourceSize": {
+            "x": 71,
+            "y": 105,
+            "w": 109,
+            "h": 142
+          }
+        },
+        {
+          "filename": "gold_gold_walk_nw_0021",
+          "frame": {
+            "x": 2423,
+            "y": 4,
+            "w": 109,
+            "h": 140
+          },
+          "rotated": false,
+          "trimmed": true,
+          "sourceSize": {
+            "w": 256,
+            "h": 256
+          },
+          "spriteSourceSize": {
+            "x": 71,
+            "y": 105,
+            "w": 109,
+            "h": 140
+          }
+        },
+        {
+          "filename": "gold_gold_walk_nw_0022",
+          "frame": {
+            "x": 2540,
+            "y": 4,
+            "w": 109,
+            "h": 139
+          },
+          "rotated": false,
+          "trimmed": true,
+          "sourceSize": {
+            "w": 256,
+            "h": 256
+          },
+          "spriteSourceSize": {
+            "x": 71,
+            "y": 105,
+            "w": 109,
+            "h": 139
+          }
+        },
+        {
+          "filename": "gold_gold_walk_nw_0023",
+          "frame": {
+            "x": 2657,
+            "y": 4,
+            "w": 110,
+            "h": 137
+          },
+          "rotated": false,
+          "trimmed": true,
+          "sourceSize": {
+            "w": 256,
+            "h": 256
+          },
+          "spriteSourceSize": {
+            "x": 71,
+            "y": 105,
+            "w": 110,
+            "h": 137
+          }
+        },
+        {
+          "filename": "gold_gold_walk_nw_0024",
+          "frame": {
+            "x": 2775,
+            "y": 4,
+            "w": 111,
+            "h": 136
+          },
+          "rotated": false,
+          "trimmed": true,
+          "sourceSize": {
+            "w": 256,
+            "h": 256
+          },
+          "spriteSourceSize": {
+            "x": 71,
+            "y": 106,
+            "w": 111,
+            "h": 136
+          }
+        },
+        {
+          "filename": "gold_gold_walk_nw_0025",
+          "frame": {
+            "x": 2894,
+            "y": 4,
+            "w": 115,
+            "h": 136
+          },
+          "rotated": false,
+          "trimmed": true,
+          "sourceSize": {
+            "w": 256,
+            "h": 256
+          },
+          "spriteSourceSize": {
+            "x": 70,
+            "y": 107,
+            "w": 115,
+            "h": 136
+          }
+        },
+        {
+          "filename": "gold_gold_walk_nw_0026",
+          "frame": {
+            "x": 3017,
+            "y": 4,
+            "w": 118,
+            "h": 137
+          },
+          "rotated": false,
+          "trimmed": true,
+          "sourceSize": {
+            "w": 256,
+            "h": 256
+          },
+          "spriteSourceSize": {
+            "x": 70,
+            "y": 108,
+            "w": 118,
+            "h": 137
+          }
+        },
+        {
+          "filename": "gold_gold_walk_nw_0027",
+          "frame": {
+            "x": 3143,
+            "y": 4,
+            "w": 121,
+            "h": 137
+          },
+          "rotated": false,
+          "trimmed": true,
+          "sourceSize": {
+            "w": 256,
+            "h": 256
+          },
+          "spriteSourceSize": {
+            "x": 70,
+            "y": 109,
+            "w": 121,
+            "h": 137
+          }
+        }
+      ]
+    }
+  ]
+}

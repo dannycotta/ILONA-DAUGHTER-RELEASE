@@ -1,0 +1,739 @@
+{
+  "format": "MultiAtlas",
+  "frameWidth": 256,
+  "frameHeight": 256,
+  "animations": [
+    {
+      "character": "ilona",
+      "weapon": "rifle",
+      "kind": "WALK",
+      "direction": "WNW",
+      "fps": 24,
+      "mode": "LOOP",
+      "anchor": [
+        0.5,
+        0.88
+      ],
+      "mirrors": {},
+      "frames": [
+        "ilona_rifle_walk_wnw_0001",
+        "ilona_rifle_walk_wnw_0002",
+        "ilona_rifle_walk_wnw_0003",
+        "ilona_rifle_walk_wnw_0004",
+        "ilona_rifle_walk_wnw_0005",
+        "ilona_rifle_walk_wnw_0006",
+        "ilona_rifle_walk_wnw_0007",
+        "ilona_rifle_walk_wnw_0008",
+        "ilona_rifle_walk_wnw_0009",
+        "ilona_rifle_walk_wnw_0010",
+        "ilona_rifle_walk_wnw_0011",
+        "ilona_rifle_walk_wnw_0012",
+        "ilona_rifle_walk_wnw_0013",
+        "ilona_rifle_walk_wnw_0014",
+        "ilona_rifle_walk_wnw_0015",
+        "ilona_rifle_walk_wnw_0016",
+        "ilona_rifle_walk_wnw_0017",
+        "ilona_rifle_walk_wnw_0018",
+        "ilona_rifle_walk_wnw_0019",
+        "ilona_rifle_walk_wnw_0020",
+        "ilona_rifle_walk_wnw_0021",
+        "ilona_rifle_walk_wnw_0022",
+        "ilona_rifle_walk_wnw_0023",
+        "ilona_rifle_walk_wnw_0024",
+        "ilona_rifle_walk_wnw_0025",
+        "ilona_rifle_walk_wnw_0026",
+        "ilona_rifle_walk_wnw_0027",
+        "ilona_rifle_walk_wnw_0028",
+        "ilona_rifle_walk_wnw_0029",
+        "ilona_rifle_walk_wnw_0030",
+        "ilona_rifle_walk_wnw_0031",
+        "ilona_rifle_walk_wnw_0032"
+      ]
+    }
+  ],
+  "pages": [
+    {
+      "image": "atlas_01.png",
+      "format": "RGBA8888",
+      "size": {
+        "w": 3877,
+        "h": 121
+      },
+      "scale": 1,
+      "frames": [
+        {
+          "filename": "ilona_rifle_walk_wnw_0001",
+          "frame": {
+            "x": 4,
+            "y": 4,
+            "w": 115,
+            "h": 109
+          },
+          "rotated": false,
+          "trimmed": true,
+          "sourceSize": {
+            "w": 256,
+            "h": 256
+          },
+          "spriteSourceSize": {
+            "x": 69,
+            "y": 137,
+            "w": 115,
+            "h": 109
+          }
+        },
+        {
+          "filename": "ilona_rifle_walk_wnw_0002",
+          "frame": {
+            "x": 127,
+            "y": 4,
+            "w": 115,
+            "h": 109
+          },
+          "rotated": false,
+          "trimmed": true,
+          "sourceSize": {
+            "w": 256,
+            "h": 256
+          },
+          "spriteSourceSize": {
+            "x": 69,
+            "y": 137,
+            "w": 115,
+            "h": 109
+          }
+        },
+        {
+          "filename": "ilona_rifle_walk_wnw_0003",
+          "frame": {
+            "x": 250,
+            "y": 4,
+            "w": 114,
+            "h": 109
+          },
+          "rotated": false,
+          "trimmed": true,
+          "sourceSize": {
+            "w": 256,
+            "h": 256
+          },
+          "spriteSourceSize": {
+            "x": 69,
+            "y": 137,
+            "w": 114,
+            "h": 109
+          }
+        },
+        {
+          "filename": "ilona_rifle_walk_wnw_0004",
+          "frame": {
+            "x": 372,
+            "y": 4,
+            "w": 113,
+            "h": 109
+          },
+          "rotated": false,
+          "trimmed": true,
+          "sourceSize": {
+            "w": 256,
+            "h": 256
+          },
+          "spriteSourceSize": {
+            "x": 69,
+            "y": 136,
+            "w": 113,
+            "h": 109
+          }
+        },
+        {
+          "filename": "ilona_rifle_walk_wnw_0005",
+          "frame": {
+            "x": 493,
+            "y": 4,
+            "w": 112,
+            "h": 110
+          },
+          "rotated": false,
+          "trimmed": true,
+          "sourceSize": {
+            "w": 256,
+            "h": 256
+          },
+          "spriteSourceSize": {
+            "x": 69,
+            "y": 135,
+            "w": 112,
+            "h": 110
+          }
+        },
+        {
+          "filename": "ilona_rifle_walk_wnw_0006",
+          "frame": {
+            "x": 613,
+            "y": 4,
+            "w": 112,
+            "h": 109
+          },
+          "rotated": false,
+          "trimmed": true,
+          "sourceSize": {
+            "w": 256,
+            "h": 256
+          },
+          "spriteSourceSize": {
+            "x": 69,
+            "y": 135,
+            "w": 112,
+            "h": 109
+          }
+        },
+        {
+          "filename": "ilona_rifle_walk_wnw_0007",
+          "frame": {
+            "x": 733,
+            "y": 4,
+            "w": 111,
+            "h": 109
+          },
+          "rotated": false,
+          "trimmed": true,
+          "sourceSize": {
+            "w": 256,
+            "h": 256
+          },
+          "spriteSourceSize": {
+            "x": 69,
+            "y": 134,
+            "w": 111,
+            "h": 109
+          }
+        },
+        {
+          "filename": "ilona_rifle_walk_wnw_0008",
+          "frame": {
+            "x": 852,
+            "y": 4,
+            "w": 111,
+            "h": 108
+          },
+          "rotated": false,
+          "trimmed": true,
+          "sourceSize": {
+            "w": 256,
+            "h": 256
+          },
+          "spriteSourceSize": {
+            "x": 69,
+            "y": 134,
+            "w": 111,
+            "h": 108
+          }
+        },
+        {
+          "filename": "ilona_rifle_walk_wnw_0009",
+          "frame": {
+            "x": 971,
+            "y": 4,
+            "w": 111,
+            "h": 108
+          },
+          "rotated": false,
+          "trimmed": true,
+          "sourceSize": {
+            "w": 256,
+            "h": 256
+          },
+          "spriteSourceSize": {
+            "x": 69,
+            "y": 134,
+            "w": 111,
+            "h": 108
+          }
+        },
+        {
+          "filename": "ilona_rifle_walk_wnw_0010",
+          "frame": {
+            "x": 1090,
+            "y": 4,
+            "w": 112,
+            "h": 108
+          },
+          "rotated": false,
+          "trimmed": true,
+          "sourceSize": {
+            "w": 256,
+            "h": 256
+          },
+          "spriteSourceSize": {
+            "x": 69,
+            "y": 134,
+            "w": 112,
+            "h": 108
+          }
+        },
+        {
+          "filename": "ilona_rifle_walk_wnw_0011",
+          "frame": {
+            "x": 1210,
+            "y": 4,
+            "w": 112,
+            "h": 108
+          },
+          "rotated": false,
+          "trimmed": true,
+          "sourceSize": {
+            "w": 256,
+            "h": 256
+          },
+          "spriteSourceSize": {
+            "x": 69,
+            "y": 134,
+            "w": 112,
+            "h": 108
+          }
+        },
+        {
+          "filename": "ilona_rifle_walk_wnw_0012",
+          "frame": {
+            "x": 1330,
+            "y": 4,
+            "w": 113,
+            "h": 108
+          },
+          "rotated": false,
+          "trimmed": true,
+          "sourceSize": {
+            "w": 256,
+            "h": 256
+          },
+          "spriteSourceSize": {
+            "x": 69,
+            "y": 134,
+            "w": 113,
+            "h": 108
+          }
+        },
+        {
+          "filename": "ilona_rifle_walk_wnw_0013",
+          "frame": {
+            "x": 1451,
+            "y": 4,
+            "w": 114,
+            "h": 108
+          },
+          "rotated": false,
+          "trimmed": true,
+          "sourceSize": {
+            "w": 256,
+            "h": 256
+          },
+          "spriteSourceSize": {
+            "x": 69,
+            "y": 134,
+            "w": 114,
+            "h": 108
+          }
+        },
+        {
+          "filename": "ilona_rifle_walk_wnw_0014",
+          "frame": {
+            "x": 1573,
+            "y": 4,
+            "w": 115,
+            "h": 107
+          },
+          "rotated": false,
+          "trimmed": true,
+          "sourceSize": {
+            "w": 256,
+            "h": 256
+          },
+          "spriteSourceSize": {
+            "x": 69,
+            "y": 135,
+            "w": 115,
+            "h": 107
+          }
+        },
+        {
+          "filename": "ilona_rifle_walk_wnw_0015",
+          "frame": {
+            "x": 1696,
+            "y": 4,
+            "w": 115,
+            "h": 107
+          },
+          "rotated": false,
+          "trimmed": true,
+          "sourceSize": {
+            "w": 256,
+            "h": 256
+          },
+          "spriteSourceSize": {
+            "x": 69,
+            "y": 136,
+            "w": 115,
+            "h": 107
+          }
+        },
+        {
+          "filename": "ilona_rifle_walk_wnw_0016",
+          "frame": {
+            "x": 1819,
+            "y": 4,
+            "w": 115,
+            "h": 107
+          },
+          "rotated": false,
+          "trimmed": true,
+          "sourceSize": {
+            "w": 256,
+            "h": 256
+          },
+          "spriteSourceSize": {
+            "x": 69,
+            "y": 137,
+            "w": 115,
+            "h": 107
+          }
+        },
+        {
+          "filename": "ilona_rifle_walk_wnw_0017",
+          "frame": {
+            "x": 1942,
+            "y": 4,
+            "w": 115,
+            "h": 108
+          },
+          "rotated": false,
+          "trimmed": true,
+          "sourceSize": {
+            "w": 256,
+            "h": 256
+          },
+          "spriteSourceSize": {
+            "x": 69,
+            "y": 137,
+            "w": 115,
+            "h": 108
+          }
+        },
+        {
+          "filename": "ilona_rifle_walk_wnw_0018",
+          "frame": {
+            "x": 2065,
+            "y": 4,
+            "w": 115,
+            "h": 108
+          },
+          "rotated": false,
+          "trimmed": true,
+          "sourceSize": {
+            "w": 256,
+            "h": 256
+          },
+          "spriteSourceSize": {
+            "x": 69,
+            "y": 137,
+            "w": 115,
+            "h": 108
+          }
+        },
+        {
+          "filename": "ilona_rifle_walk_wnw_0019",
+          "frame": {
+            "x": 2188,
+            "y": 4,
+            "w": 114,
+            "h": 108
+          },
+          "rotated": false,
+          "trimmed": true,
+          "sourceSize": {
+            "w": 256,
+            "h": 256
+          },
+          "spriteSourceSize": {
+            "x": 69,
+            "y": 137,
+            "w": 114,
+            "h": 108
+          }
+        },
+        {
+          "filename": "ilona_rifle_walk_wnw_0020",
+          "frame": {
+            "x": 2310,
+            "y": 4,
+            "w": 114,
+            "h": 109
+          },
+          "rotated": false,
+          "trimmed": true,
+          "sourceSize": {
+            "w": 256,
+            "h": 256
+          },
+          "spriteSourceSize": {
+            "x": 69,
+            "y": 136,
+            "w": 114,
+            "h": 109
+          }
+        },
+        {
+          "filename": "ilona_rifle_walk_wnw_0021",
+          "frame": {
+            "x": 2432,
+            "y": 4,
+            "w": 113,
+            "h": 110
+          },
+          "rotated": false,
+          "trimmed": true,
+          "sourceSize": {
+            "w": 256,
+            "h": 256
+          },
+          "spriteSourceSize": {
+            "x": 69,
+            "y": 135,
+            "w": 113,
+            "h": 110
+          }
+        },
+        {
+          "filename": "ilona_rifle_walk_wnw_0022",
+          "frame": {
+            "x": 2553,
+            "y": 4,
+            "w": 112,
+            "h": 110
+          },
+          "rotated": false,
+          "trimmed": true,
+          "sourceSize": {
+            "w": 256,
+            "h": 256
+          },
+          "spriteSourceSize": {
+            "x": 69,
+            "y": 135,
+            "w": 112,
+            "h": 110
+          }
+        },
+        {
+          "filename": "ilona_rifle_walk_wnw_0023",
+          "frame": {
+            "x": 2673,
+            "y": 4,
+            "w": 111,
+            "h": 111
+          },
+          "rotated": false,
+          "trimmed": true,
+          "sourceSize": {
+            "w": 256,
+            "h": 256
+          },
+          "spriteSourceSize": {
+            "x": 69,
+            "y": 134,
+            "w": 111,
+            "h": 111
+          }
+        },
+        {
+          "filename": "ilona_rifle_walk_wnw_0024",
+          "frame": {
+            "x": 2792,
+            "y": 4,
+            "w": 111,
+            "h": 112
+          },
+          "rotated": false,
+          "trimmed": true,
+          "sourceSize": {
+            "w": 256,
+            "h": 256
+          },
+          "spriteSourceSize": {
+            "x": 69,
+            "y": 134,
+            "w": 111,
+            "h": 112
+          }
+        },
+        {
+          "filename": "ilona_rifle_walk_wnw_0025",
+          "frame": {
+            "x": 2911,
+            "y": 4,
+            "w": 111,
+            "h": 112
+          },
+          "rotated": false,
+          "trimmed": true,
+          "sourceSize": {
+            "w": 256,
+            "h": 256
+          },
+          "spriteSourceSize": {
+            "x": 69,
+            "y": 134,
+            "w": 111,
+            "h": 112
+          }
+        },
+        {
+          "filename": "ilona_rifle_walk_wnw_0026",
+          "frame": {
+            "x": 3030,
+            "y": 4,
+            "w": 111,
+            "h": 113
+          },
+          "rotated": false,
+          "trimmed": true,
+          "sourceSize": {
+            "w": 256,
+            "h": 256
+          },
+          "spriteSourceSize": {
+            "x": 69,
+            "y": 133,
+            "w": 111,
+            "h": 113
+          }
+        },
+        {
+          "filename": "ilona_rifle_walk_wnw_0027",
+          "frame": {
+            "x": 3149,
+            "y": 4,
+            "w": 112,
+            "h": 112
+          },
+          "rotated": false,
+          "trimmed": true,
+          "sourceSize": {
+            "w": 256,
+            "h": 256
+          },
+          "spriteSourceSize": {
+            "x": 69,
+            "y": 134,
+            "w": 112,
+            "h": 112
+          }
+        },
+        {
+          "filename": "ilona_rifle_walk_wnw_0028",
+          "frame": {
+            "x": 3269,
+            "y": 4,
+            "w": 113,
+            "h": 112
+          },
+          "rotated": false,
+          "trimmed": true,
+          "sourceSize": {
+            "w": 256,
+            "h": 256
+          },
+          "spriteSourceSize": {
+            "x": 69,
+            "y": 134,
+            "w": 113,
+            "h": 112
+          }
+        },
+        {
+          "filename": "ilona_rifle_walk_wnw_0029",
+          "frame": {
+            "x": 3390,
+            "y": 4,
+            "w": 114,
+            "h": 112
+          },
+          "rotated": false,
+          "trimmed": true,
+          "sourceSize": {
+            "w": 256,
+            "h": 256
+          },
+          "spriteSourceSize": {
+            "x": 69,
+            "y": 134,
+            "w": 114,
+            "h": 112
+          }
+        },
+        {
+          "filename": "ilona_rifle_walk_wnw_0030",
+          "frame": {
+            "x": 3512,
+            "y": 4,
+            "w": 114,
+            "h": 111
+          },
+          "rotated": false,
+          "trimmed": true,
+          "sourceSize": {
+            "w": 256,
+            "h": 256
+          },
+          "spriteSourceSize": {
+            "x": 69,
+            "y": 135,
+            "w": 114,
+            "h": 111
+          }
+        },
+        {
+          "filename": "ilona_rifle_walk_wnw_0031",
+          "frame": {
+            "x": 3634,
+            "y": 4,
+            "w": 115,
+            "h": 110
+          },
+          "rotated": false,
+          "trimmed": true,
+          "sourceSize": {
+            "w": 256,
+            "h": 256
+          },
+          "spriteSourceSize": {
+            "x": 69,
+            "y": 136,
+            "w": 115,
+            "h": 110
+          }
+        },
+        {
+          "filename": "ilona_rifle_walk_wnw_0032",
+          "frame": {
+            "x": 3757,
+            "y": 4,
+            "w": 116,
+            "h": 110
+          },
+          "rotated": false,
+          "trimmed": true,
+          "sourceSize": {
+            "w": 256,
+            "h": 256
+          },
+          "spriteSourceSize": {
+            "x": 69,
+            "y": 136,
+            "w": 116,
+            "h": 110
+          }
+        }
+      ]
+    }
+  ]
+}

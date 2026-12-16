@@ -1,0 +1,717 @@
+{
+  "format": "MultiAtlas",
+  "frameWidth": 256,
+  "frameHeight": 256,
+  "animations": [
+    {
+      "character": "ilona",
+      "weapon": "shotgun",
+      "kind": "WALK",
+      "direction": "S",
+      "fps": 24,
+      "mode": "LOOP",
+      "anchor": [
+        0.5,
+        0.88
+      ],
+      "mirrors": {},
+      "frames": [
+        "ilona_shotgun_walk_s_0001",
+        "ilona_shotgun_walk_s_0002",
+        "ilona_shotgun_walk_s_0003",
+        "ilona_shotgun_walk_s_0004",
+        "ilona_shotgun_walk_s_0005",
+        "ilona_shotgun_walk_s_0006",
+        "ilona_shotgun_walk_s_0007",
+        "ilona_shotgun_walk_s_0008",
+        "ilona_shotgun_walk_s_0009",
+        "ilona_shotgun_walk_s_0010",
+        "ilona_shotgun_walk_s_0011",
+        "ilona_shotgun_walk_s_0012",
+        "ilona_shotgun_walk_s_0013",
+        "ilona_shotgun_walk_s_0014",
+        "ilona_shotgun_walk_s_0015",
+        "ilona_shotgun_walk_s_0016",
+        "ilona_shotgun_walk_s_0017",
+        "ilona_shotgun_walk_s_0018",
+        "ilona_shotgun_walk_s_0019",
+        "ilona_shotgun_walk_s_0020",
+        "ilona_shotgun_walk_s_0021",
+        "ilona_shotgun_walk_s_0022",
+        "ilona_shotgun_walk_s_0023",
+        "ilona_shotgun_walk_s_0024",
+        "ilona_shotgun_walk_s_0025",
+        "ilona_shotgun_walk_s_0026",
+        "ilona_shotgun_walk_s_0027",
+        "ilona_shotgun_walk_s_0028",
+        "ilona_shotgun_walk_s_0029",
+        "ilona_shotgun_walk_s_0030",
+        "ilona_shotgun_walk_s_0031"
+      ]
+    }
+  ],
+  "pages": [
+    {
+      "image": "atlas_01.png",
+      "format": "RGBA8888",
+      "size": {
+        "w": 2257,
+        "h": 133
+      },
+      "scale": 1,
+      "frames": [
+        {
+          "filename": "ilona_shotgun_walk_s_0001",
+          "frame": {
+            "x": 4,
+            "y": 4,
+            "w": 67,
+            "h": 120
+          },
+          "rotated": false,
+          "trimmed": true,
+          "sourceSize": {
+            "w": 256,
+            "h": 256
+          },
+          "spriteSourceSize": {
+            "x": 95,
+            "y": 121,
+            "w": 67,
+            "h": 120
+          }
+        },
+        {
+          "filename": "ilona_shotgun_walk_s_0002",
+          "frame": {
+            "x": 79,
+            "y": 4,
+            "w": 70,
+            "h": 122
+          },
+          "rotated": false,
+          "trimmed": true,
+          "sourceSize": {
+            "w": 256,
+            "h": 256
+          },
+          "spriteSourceSize": {
+            "x": 93,
+            "y": 123,
+            "w": 70,
+            "h": 122
+          }
+        },
+        {
+          "filename": "ilona_shotgun_walk_s_0003",
+          "frame": {
+            "x": 157,
+            "y": 4,
+            "w": 72,
+            "h": 123
+          },
+          "rotated": false,
+          "trimmed": true,
+          "sourceSize": {
+            "w": 256,
+            "h": 256
+          },
+          "spriteSourceSize": {
+            "x": 92,
+            "y": 123,
+            "w": 72,
+            "h": 123
+          }
+        },
+        {
+          "filename": "ilona_shotgun_walk_s_0004",
+          "frame": {
+            "x": 237,
+            "y": 4,
+            "w": 70,
+            "h": 122
+          },
+          "rotated": false,
+          "trimmed": true,
+          "sourceSize": {
+            "w": 256,
+            "h": 256
+          },
+          "spriteSourceSize": {
+            "x": 93,
+            "y": 124,
+            "w": 70,
+            "h": 122
+          }
+        },
+        {
+          "filename": "ilona_shotgun_walk_s_0005",
+          "frame": {
+            "x": 315,
+            "y": 4,
+            "w": 68,
+            "h": 125
+          },
+          "rotated": false,
+          "trimmed": true,
+          "sourceSize": {
+            "w": 256,
+            "h": 256
+          },
+          "spriteSourceSize": {
+            "x": 94,
+            "y": 124,
+            "w": 68,
+            "h": 125
+          }
+        },
+        {
+          "filename": "ilona_shotgun_walk_s_0006",
+          "frame": {
+            "x": 391,
+            "y": 4,
+            "w": 66,
+            "h": 124
+          },
+          "rotated": false,
+          "trimmed": true,
+          "sourceSize": {
+            "w": 256,
+            "h": 256
+          },
+          "spriteSourceSize": {
+            "x": 95,
+            "y": 124,
+            "w": 66,
+            "h": 124
+          }
+        },
+        {
+          "filename": "ilona_shotgun_walk_s_0007",
+          "frame": {
+            "x": 465,
+            "y": 4,
+            "w": 64,
+            "h": 124
+          },
+          "rotated": false,
+          "trimmed": true,
+          "sourceSize": {
+            "w": 256,
+            "h": 256
+          },
+          "spriteSourceSize": {
+            "x": 96,
+            "y": 123,
+            "w": 64,
+            "h": 124
+          }
+        },
+        {
+          "filename": "ilona_shotgun_walk_s_0008",
+          "frame": {
+            "x": 537,
+            "y": 4,
+            "w": 62,
+            "h": 123
+          },
+          "rotated": false,
+          "trimmed": true,
+          "sourceSize": {
+            "w": 256,
+            "h": 256
+          },
+          "spriteSourceSize": {
+            "x": 97,
+            "y": 123,
+            "w": 62,
+            "h": 123
+          }
+        },
+        {
+          "filename": "ilona_shotgun_walk_s_0009",
+          "frame": {
+            "x": 607,
+            "y": 4,
+            "w": 62,
+            "h": 123
+          },
+          "rotated": false,
+          "trimmed": true,
+          "sourceSize": {
+            "w": 256,
+            "h": 256
+          },
+          "spriteSourceSize": {
+            "x": 97,
+            "y": 122,
+            "w": 62,
+            "h": 123
+          }
+        },
+        {
+          "filename": "ilona_shotgun_walk_s_0010",
+          "frame": {
+            "x": 677,
+            "y": 4,
+            "w": 60,
+            "h": 124
+          },
+          "rotated": false,
+          "trimmed": true,
+          "sourceSize": {
+            "w": 256,
+            "h": 256
+          },
+          "spriteSourceSize": {
+            "x": 98,
+            "y": 121,
+            "w": 60,
+            "h": 124
+          }
+        },
+        {
+          "filename": "ilona_shotgun_walk_s_0011",
+          "frame": {
+            "x": 745,
+            "y": 4,
+            "w": 60,
+            "h": 123
+          },
+          "rotated": false,
+          "trimmed": true,
+          "sourceSize": {
+            "w": 256,
+            "h": 256
+          },
+          "spriteSourceSize": {
+            "x": 98,
+            "y": 121,
+            "w": 60,
+            "h": 123
+          }
+        },
+        {
+          "filename": "ilona_shotgun_walk_s_0012",
+          "frame": {
+            "x": 813,
+            "y": 4,
+            "w": 60,
+            "h": 123
+          },
+          "rotated": false,
+          "trimmed": true,
+          "sourceSize": {
+            "w": 256,
+            "h": 256
+          },
+          "spriteSourceSize": {
+            "x": 98,
+            "y": 120,
+            "w": 60,
+            "h": 123
+          }
+        },
+        {
+          "filename": "ilona_shotgun_walk_s_0013",
+          "frame": {
+            "x": 881,
+            "y": 4,
+            "w": 62,
+            "h": 122
+          },
+          "rotated": false,
+          "trimmed": true,
+          "sourceSize": {
+            "w": 256,
+            "h": 256
+          },
+          "spriteSourceSize": {
+            "x": 97,
+            "y": 120,
+            "w": 62,
+            "h": 122
+          }
+        },
+        {
+          "filename": "ilona_shotgun_walk_s_0014",
+          "frame": {
+            "x": 951,
+            "y": 4,
+            "w": 64,
+            "h": 121
+          },
+          "rotated": false,
+          "trimmed": true,
+          "sourceSize": {
+            "w": 256,
+            "h": 256
+          },
+          "spriteSourceSize": {
+            "x": 96,
+            "y": 120,
+            "w": 64,
+            "h": 121
+          }
+        },
+        {
+          "filename": "ilona_shotgun_walk_s_0015",
+          "frame": {
+            "x": 1023,
+            "y": 4,
+            "w": 66,
+            "h": 120
+          },
+          "rotated": false,
+          "trimmed": true,
+          "sourceSize": {
+            "w": 256,
+            "h": 256
+          },
+          "spriteSourceSize": {
+            "x": 95,
+            "y": 121,
+            "w": 66,
+            "h": 120
+          }
+        },
+        {
+          "filename": "ilona_shotgun_walk_s_0016",
+          "frame": {
+            "x": 1097,
+            "y": 4,
+            "w": 67,
+            "h": 119
+          },
+          "rotated": false,
+          "trimmed": true,
+          "sourceSize": {
+            "w": 256,
+            "h": 256
+          },
+          "spriteSourceSize": {
+            "x": 95,
+            "y": 121,
+            "w": 67,
+            "h": 119
+          }
+        },
+        {
+          "filename": "ilona_shotgun_walk_s_0017",
+          "frame": {
+            "x": 1172,
+            "y": 4,
+            "w": 68,
+            "h": 120
+          },
+          "rotated": false,
+          "trimmed": true,
+          "sourceSize": {
+            "w": 256,
+            "h": 256
+          },
+          "spriteSourceSize": {
+            "x": 94,
+            "y": 122,
+            "w": 68,
+            "h": 120
+          }
+        },
+        {
+          "filename": "ilona_shotgun_walk_s_0018",
+          "frame": {
+            "x": 1248,
+            "y": 4,
+            "w": 70,
+            "h": 122
+          },
+          "rotated": false,
+          "trimmed": true,
+          "sourceSize": {
+            "w": 256,
+            "h": 256
+          },
+          "spriteSourceSize": {
+            "x": 93,
+            "y": 123,
+            "w": 70,
+            "h": 122
+          }
+        },
+        {
+          "filename": "ilona_shotgun_walk_s_0019",
+          "frame": {
+            "x": 1326,
+            "y": 4,
+            "w": 72,
+            "h": 123
+          },
+          "rotated": false,
+          "trimmed": true,
+          "sourceSize": {
+            "w": 256,
+            "h": 256
+          },
+          "spriteSourceSize": {
+            "x": 92,
+            "y": 123,
+            "w": 72,
+            "h": 123
+          }
+        },
+        {
+          "filename": "ilona_shotgun_walk_s_0020",
+          "frame": {
+            "x": 1406,
+            "y": 4,
+            "w": 70,
+            "h": 125
+          },
+          "rotated": false,
+          "trimmed": true,
+          "sourceSize": {
+            "w": 256,
+            "h": 256
+          },
+          "spriteSourceSize": {
+            "x": 93,
+            "y": 124,
+            "w": 70,
+            "h": 125
+          }
+        },
+        {
+          "filename": "ilona_shotgun_walk_s_0021",
+          "frame": {
+            "x": 1484,
+            "y": 4,
+            "w": 66,
+            "h": 123
+          },
+          "rotated": false,
+          "trimmed": true,
+          "sourceSize": {
+            "w": 256,
+            "h": 256
+          },
+          "spriteSourceSize": {
+            "x": 95,
+            "y": 124,
+            "w": 66,
+            "h": 123
+          }
+        },
+        {
+          "filename": "ilona_shotgun_walk_s_0022",
+          "frame": {
+            "x": 1558,
+            "y": 4,
+            "w": 64,
+            "h": 124
+          },
+          "rotated": false,
+          "trimmed": true,
+          "sourceSize": {
+            "w": 256,
+            "h": 256
+          },
+          "spriteSourceSize": {
+            "x": 96,
+            "y": 123,
+            "w": 64,
+            "h": 124
+          }
+        },
+        {
+          "filename": "ilona_shotgun_walk_s_0023",
+          "frame": {
+            "x": 1630,
+            "y": 4,
+            "w": 62,
+            "h": 123
+          },
+          "rotated": false,
+          "trimmed": true,
+          "sourceSize": {
+            "w": 256,
+            "h": 256
+          },
+          "spriteSourceSize": {
+            "x": 97,
+            "y": 123,
+            "w": 62,
+            "h": 123
+          }
+        },
+        {
+          "filename": "ilona_shotgun_walk_s_0024",
+          "frame": {
+            "x": 1700,
+            "y": 4,
+            "w": 62,
+            "h": 122
+          },
+          "rotated": false,
+          "trimmed": true,
+          "sourceSize": {
+            "w": 256,
+            "h": 256
+          },
+          "spriteSourceSize": {
+            "x": 97,
+            "y": 122,
+            "w": 62,
+            "h": 122
+          }
+        },
+        {
+          "filename": "ilona_shotgun_walk_s_0025",
+          "frame": {
+            "x": 1770,
+            "y": 4,
+            "w": 60,
+            "h": 122
+          },
+          "rotated": false,
+          "trimmed": true,
+          "sourceSize": {
+            "w": 256,
+            "h": 256
+          },
+          "spriteSourceSize": {
+            "x": 98,
+            "y": 121,
+            "w": 60,
+            "h": 122
+          }
+        },
+        {
+          "filename": "ilona_shotgun_walk_s_0026",
+          "frame": {
+            "x": 1838,
+            "y": 4,
+            "w": 58,
+            "h": 122
+          },
+          "rotated": false,
+          "trimmed": true,
+          "sourceSize": {
+            "w": 256,
+            "h": 256
+          },
+          "spriteSourceSize": {
+            "x": 99,
+            "y": 121,
+            "w": 58,
+            "h": 122
+          }
+        },
+        {
+          "filename": "ilona_shotgun_walk_s_0027",
+          "frame": {
+            "x": 1904,
+            "y": 4,
+            "w": 60,
+            "h": 122
+          },
+          "rotated": false,
+          "trimmed": true,
+          "sourceSize": {
+            "w": 256,
+            "h": 256
+          },
+          "spriteSourceSize": {
+            "x": 98,
+            "y": 120,
+            "w": 60,
+            "h": 122
+          }
+        },
+        {
+          "filename": "ilona_shotgun_walk_s_0028",
+          "frame": {
+            "x": 1972,
+            "y": 4,
+            "w": 62,
+            "h": 121
+          },
+          "rotated": false,
+          "trimmed": true,
+          "sourceSize": {
+            "w": 256,
+            "h": 256
+          },
+          "spriteSourceSize": {
+            "x": 97,
+            "y": 120,
+            "w": 62,
+            "h": 121
+          }
+        },
+        {
+          "filename": "ilona_shotgun_walk_s_0029",
+          "frame": {
+            "x": 2042,
+            "y": 4,
+            "w": 64,
+            "h": 120
+          },
+          "rotated": false,
+          "trimmed": true,
+          "sourceSize": {
+            "w": 256,
+            "h": 256
+          },
+          "spriteSourceSize": {
+            "x": 96,
+            "y": 120,
+            "w": 64,
+            "h": 120
+          }
+        },
+        {
+          "filename": "ilona_shotgun_walk_s_0030",
+          "frame": {
+            "x": 2114,
+            "y": 4,
+            "w": 65,
+            "h": 121
+          },
+          "rotated": false,
+          "trimmed": true,
+          "sourceSize": {
+            "w": 256,
+            "h": 256
+          },
+          "spriteSourceSize": {
+            "x": 96,
+            "y": 120,
+            "w": 65,
+            "h": 121
+          }
+        },
+        {
+          "filename": "ilona_shotgun_walk_s_0031",
+          "frame": {
+            "x": 2187,
+            "y": 4,
+            "w": 66,
+            "h": 120
+          },
+          "rotated": false,
+          "trimmed": true,
+          "sourceSize": {
+            "w": 256,
+            "h": 256
+          },
+          "spriteSourceSize": {
+            "x": 95,
+            "y": 121,
+            "w": 66,
+            "h": 120
+          }
+        }
+      ]
+    }
+  ]
+}

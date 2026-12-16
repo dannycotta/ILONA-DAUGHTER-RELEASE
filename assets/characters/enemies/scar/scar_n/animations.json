@@ -1,0 +1,739 @@
+{
+  "format": "MultiAtlas",
+  "frameWidth": 256,
+  "frameHeight": 256,
+  "animations": [
+    {
+      "character": "scar",
+      "weapon": "scar",
+      "kind": "WALK",
+      "direction": "N",
+      "fps": 24,
+      "mode": "LOOP",
+      "anchor": [
+        0.5,
+        0.88
+      ],
+      "mirrors": {},
+      "frames": [
+        "scar_scar_walk_n_0001",
+        "scar_scar_walk_n_0002",
+        "scar_scar_walk_n_0003",
+        "scar_scar_walk_n_0004",
+        "scar_scar_walk_n_0005",
+        "scar_scar_walk_n_0006",
+        "scar_scar_walk_n_0007",
+        "scar_scar_walk_n_0008",
+        "scar_scar_walk_n_0009",
+        "scar_scar_walk_n_0010",
+        "scar_scar_walk_n_0011",
+        "scar_scar_walk_n_0012",
+        "scar_scar_walk_n_0013",
+        "scar_scar_walk_n_0014",
+        "scar_scar_walk_n_0015",
+        "scar_scar_walk_n_0016",
+        "scar_scar_walk_n_0017",
+        "scar_scar_walk_n_0018",
+        "scar_scar_walk_n_0019",
+        "scar_scar_walk_n_0020",
+        "scar_scar_walk_n_0021",
+        "scar_scar_walk_n_0022",
+        "scar_scar_walk_n_0023",
+        "scar_scar_walk_n_0024",
+        "scar_scar_walk_n_0025",
+        "scar_scar_walk_n_0026",
+        "scar_scar_walk_n_0027",
+        "scar_scar_walk_n_0028",
+        "scar_scar_walk_n_0029",
+        "scar_scar_walk_n_0030",
+        "scar_scar_walk_n_0031",
+        "scar_scar_walk_n_0032"
+      ]
+    }
+  ],
+  "pages": [
+    {
+      "image": "atlas_01.png",
+      "format": "RGBA8888",
+      "size": {
+        "w": 2272,
+        "h": 157
+      },
+      "scale": 1,
+      "frames": [
+        {
+          "filename": "scar_scar_walk_n_0001",
+          "frame": {
+            "x": 4,
+            "y": 4,
+            "w": 63,
+            "h": 148
+          },
+          "rotated": false,
+          "trimmed": true,
+          "sourceSize": {
+            "w": 256,
+            "h": 256
+          },
+          "spriteSourceSize": {
+            "x": 99,
+            "y": 101,
+            "w": 63,
+            "h": 148
+          }
+        },
+        {
+          "filename": "scar_scar_walk_n_0002",
+          "frame": {
+            "x": 75,
+            "y": 4,
+            "w": 62,
+            "h": 148
+          },
+          "rotated": false,
+          "trimmed": true,
+          "sourceSize": {
+            "w": 256,
+            "h": 256
+          },
+          "spriteSourceSize": {
+            "x": 99,
+            "y": 102,
+            "w": 62,
+            "h": 148
+          }
+        },
+        {
+          "filename": "scar_scar_walk_n_0003",
+          "frame": {
+            "x": 145,
+            "y": 4,
+            "w": 63,
+            "h": 149
+          },
+          "rotated": false,
+          "trimmed": true,
+          "sourceSize": {
+            "w": 256,
+            "h": 256
+          },
+          "spriteSourceSize": {
+            "x": 98,
+            "y": 102,
+            "w": 63,
+            "h": 149
+          }
+        },
+        {
+          "filename": "scar_scar_walk_n_0004",
+          "frame": {
+            "x": 216,
+            "y": 4,
+            "w": 62,
+            "h": 148
+          },
+          "rotated": false,
+          "trimmed": true,
+          "sourceSize": {
+            "w": 256,
+            "h": 256
+          },
+          "spriteSourceSize": {
+            "x": 98,
+            "y": 103,
+            "w": 62,
+            "h": 148
+          }
+        },
+        {
+          "filename": "scar_scar_walk_n_0005",
+          "frame": {
+            "x": 286,
+            "y": 4,
+            "w": 63,
+            "h": 147
+          },
+          "rotated": false,
+          "trimmed": true,
+          "sourceSize": {
+            "w": 256,
+            "h": 256
+          },
+          "spriteSourceSize": {
+            "x": 97,
+            "y": 103,
+            "w": 63,
+            "h": 147
+          }
+        },
+        {
+          "filename": "scar_scar_walk_n_0006",
+          "frame": {
+            "x": 357,
+            "y": 4,
+            "w": 62,
+            "h": 145
+          },
+          "rotated": false,
+          "trimmed": true,
+          "sourceSize": {
+            "w": 256,
+            "h": 256
+          },
+          "spriteSourceSize": {
+            "x": 97,
+            "y": 104,
+            "w": 62,
+            "h": 145
+          }
+        },
+        {
+          "filename": "scar_scar_walk_n_0007",
+          "frame": {
+            "x": 427,
+            "y": 4,
+            "w": 62,
+            "h": 144
+          },
+          "rotated": false,
+          "trimmed": true,
+          "sourceSize": {
+            "w": 256,
+            "h": 256
+          },
+          "spriteSourceSize": {
+            "x": 97,
+            "y": 104,
+            "w": 62,
+            "h": 144
+          }
+        },
+        {
+          "filename": "scar_scar_walk_n_0008",
+          "frame": {
+            "x": 497,
+            "y": 4,
+            "w": 63,
+            "h": 143
+          },
+          "rotated": false,
+          "trimmed": true,
+          "sourceSize": {
+            "w": 256,
+            "h": 256
+          },
+          "spriteSourceSize": {
+            "x": 96,
+            "y": 104,
+            "w": 63,
+            "h": 143
+          }
+        },
+        {
+          "filename": "scar_scar_walk_n_0009",
+          "frame": {
+            "x": 568,
+            "y": 4,
+            "w": 63,
+            "h": 145
+          },
+          "rotated": false,
+          "trimmed": true,
+          "sourceSize": {
+            "w": 256,
+            "h": 256
+          },
+          "spriteSourceSize": {
+            "x": 96,
+            "y": 103,
+            "w": 63,
+            "h": 145
+          }
+        },
+        {
+          "filename": "scar_scar_walk_n_0010",
+          "frame": {
+            "x": 639,
+            "y": 4,
+            "w": 64,
+            "h": 141
+          },
+          "rotated": false,
+          "trimmed": true,
+          "sourceSize": {
+            "w": 256,
+            "h": 256
+          },
+          "spriteSourceSize": {
+            "x": 95,
+            "y": 103,
+            "w": 64,
+            "h": 141
+          }
+        },
+        {
+          "filename": "scar_scar_walk_n_0011",
+          "frame": {
+            "x": 711,
+            "y": 4,
+            "w": 64,
+            "h": 137
+          },
+          "rotated": false,
+          "trimmed": true,
+          "sourceSize": {
+            "w": 256,
+            "h": 256
+          },
+          "spriteSourceSize": {
+            "x": 95,
+            "y": 103,
+            "w": 64,
+            "h": 137
+          }
+        },
+        {
+          "filename": "scar_scar_walk_n_0012",
+          "frame": {
+            "x": 783,
+            "y": 4,
+            "w": 64,
+            "h": 138
+          },
+          "rotated": false,
+          "trimmed": true,
+          "sourceSize": {
+            "w": 256,
+            "h": 256
+          },
+          "spriteSourceSize": {
+            "x": 95,
+            "y": 103,
+            "w": 64,
+            "h": 138
+          }
+        },
+        {
+          "filename": "scar_scar_walk_n_0013",
+          "frame": {
+            "x": 855,
+            "y": 4,
+            "w": 64,
+            "h": 138
+          },
+          "rotated": false,
+          "trimmed": true,
+          "sourceSize": {
+            "w": 256,
+            "h": 256
+          },
+          "spriteSourceSize": {
+            "x": 95,
+            "y": 104,
+            "w": 64,
+            "h": 138
+          }
+        },
+        {
+          "filename": "scar_scar_walk_n_0014",
+          "frame": {
+            "x": 927,
+            "y": 4,
+            "w": 63,
+            "h": 139
+          },
+          "rotated": false,
+          "trimmed": true,
+          "sourceSize": {
+            "w": 256,
+            "h": 256
+          },
+          "spriteSourceSize": {
+            "x": 96,
+            "y": 105,
+            "w": 63,
+            "h": 139
+          }
+        },
+        {
+          "filename": "scar_scar_walk_n_0015",
+          "frame": {
+            "x": 998,
+            "y": 4,
+            "w": 64,
+            "h": 140
+          },
+          "rotated": false,
+          "trimmed": true,
+          "sourceSize": {
+            "w": 256,
+            "h": 256
+          },
+          "spriteSourceSize": {
+            "x": 96,
+            "y": 106,
+            "w": 64,
+            "h": 140
+          }
+        },
+        {
+          "filename": "scar_scar_walk_n_0016",
+          "frame": {
+            "x": 1070,
+            "y": 4,
+            "w": 63,
+            "h": 140
+          },
+          "rotated": false,
+          "trimmed": true,
+          "sourceSize": {
+            "w": 256,
+            "h": 256
+          },
+          "spriteSourceSize": {
+            "x": 97,
+            "y": 107,
+            "w": 63,
+            "h": 140
+          }
+        },
+        {
+          "filename": "scar_scar_walk_n_0017",
+          "frame": {
+            "x": 1141,
+            "y": 4,
+            "w": 63,
+            "h": 140
+          },
+          "rotated": false,
+          "trimmed": true,
+          "sourceSize": {
+            "w": 256,
+            "h": 256
+          },
+          "spriteSourceSize": {
+            "x": 97,
+            "y": 109,
+            "w": 63,
+            "h": 140
+          }
+        },
+        {
+          "filename": "scar_scar_walk_n_0018",
+          "frame": {
+            "x": 1212,
+            "y": 4,
+            "w": 63,
+            "h": 141
+          },
+          "rotated": false,
+          "trimmed": true,
+          "sourceSize": {
+            "w": 256,
+            "h": 256
+          },
+          "spriteSourceSize": {
+            "x": 97,
+            "y": 109,
+            "w": 63,
+            "h": 141
+          }
+        },
+        {
+          "filename": "scar_scar_walk_n_0019",
+          "frame": {
+            "x": 1283,
+            "y": 4,
+            "w": 63,
+            "h": 140
+          },
+          "rotated": false,
+          "trimmed": true,
+          "sourceSize": {
+            "w": 256,
+            "h": 256
+          },
+          "spriteSourceSize": {
+            "x": 98,
+            "y": 111,
+            "w": 63,
+            "h": 140
+          }
+        },
+        {
+          "filename": "scar_scar_walk_n_0020",
+          "frame": {
+            "x": 1354,
+            "y": 4,
+            "w": 63,
+            "h": 141
+          },
+          "rotated": false,
+          "trimmed": true,
+          "sourceSize": {
+            "w": 256,
+            "h": 256
+          },
+          "spriteSourceSize": {
+            "x": 98,
+            "y": 111,
+            "w": 63,
+            "h": 141
+          }
+        },
+        {
+          "filename": "scar_scar_walk_n_0021",
+          "frame": {
+            "x": 1425,
+            "y": 4,
+            "w": 62,
+            "h": 140
+          },
+          "rotated": false,
+          "trimmed": true,
+          "sourceSize": {
+            "w": 256,
+            "h": 256
+          },
+          "spriteSourceSize": {
+            "x": 99,
+            "y": 111,
+            "w": 62,
+            "h": 140
+          }
+        },
+        {
+          "filename": "scar_scar_walk_n_0022",
+          "frame": {
+            "x": 1495,
+            "y": 4,
+            "w": 63,
+            "h": 138
+          },
+          "rotated": false,
+          "trimmed": true,
+          "sourceSize": {
+            "w": 256,
+            "h": 256
+          },
+          "spriteSourceSize": {
+            "x": 99,
+            "y": 111,
+            "w": 63,
+            "h": 138
+          }
+        },
+        {
+          "filename": "scar_scar_walk_n_0023",
+          "frame": {
+            "x": 1566,
+            "y": 4,
+            "w": 62,
+            "h": 138
+          },
+          "rotated": false,
+          "trimmed": true,
+          "sourceSize": {
+            "w": 256,
+            "h": 256
+          },
+          "spriteSourceSize": {
+            "x": 100,
+            "y": 110,
+            "w": 62,
+            "h": 138
+          }
+        },
+        {
+          "filename": "scar_scar_walk_n_0024",
+          "frame": {
+            "x": 1636,
+            "y": 4,
+            "w": 63,
+            "h": 139
+          },
+          "rotated": false,
+          "trimmed": true,
+          "sourceSize": {
+            "w": 256,
+            "h": 256
+          },
+          "spriteSourceSize": {
+            "x": 100,
+            "y": 109,
+            "w": 63,
+            "h": 139
+          }
+        },
+        {
+          "filename": "scar_scar_walk_n_0025",
+          "frame": {
+            "x": 1707,
+            "y": 4,
+            "w": 63,
+            "h": 140
+          },
+          "rotated": false,
+          "trimmed": true,
+          "sourceSize": {
+            "w": 256,
+            "h": 256
+          },
+          "spriteSourceSize": {
+            "x": 100,
+            "y": 107,
+            "w": 63,
+            "h": 140
+          }
+        },
+        {
+          "filename": "scar_scar_walk_n_0026",
+          "frame": {
+            "x": 1778,
+            "y": 4,
+            "w": 63,
+            "h": 137
+          },
+          "rotated": false,
+          "trimmed": true,
+          "sourceSize": {
+            "w": 256,
+            "h": 256
+          },
+          "spriteSourceSize": {
+            "x": 100,
+            "y": 106,
+            "w": 63,
+            "h": 137
+          }
+        },
+        {
+          "filename": "scar_scar_walk_n_0027",
+          "frame": {
+            "x": 1849,
+            "y": 4,
+            "w": 63,
+            "h": 135
+          },
+          "rotated": false,
+          "trimmed": true,
+          "sourceSize": {
+            "w": 256,
+            "h": 256
+          },
+          "spriteSourceSize": {
+            "x": 100,
+            "y": 104,
+            "w": 63,
+            "h": 135
+          }
+        },
+        {
+          "filename": "scar_scar_walk_n_0028",
+          "frame": {
+            "x": 1920,
+            "y": 4,
+            "w": 63,
+            "h": 138
+          },
+          "rotated": false,
+          "trimmed": true,
+          "sourceSize": {
+            "w": 256,
+            "h": 256
+          },
+          "spriteSourceSize": {
+            "x": 100,
+            "y": 103,
+            "w": 63,
+            "h": 138
+          }
+        },
+        {
+          "filename": "scar_scar_walk_n_0029",
+          "frame": {
+            "x": 1991,
+            "y": 4,
+            "w": 63,
+            "h": 141
+          },
+          "rotated": false,
+          "trimmed": true,
+          "sourceSize": {
+            "w": 256,
+            "h": 256
+          },
+          "spriteSourceSize": {
+            "x": 100,
+            "y": 102,
+            "w": 63,
+            "h": 141
+          }
+        },
+        {
+          "filename": "scar_scar_walk_n_0030",
+          "frame": {
+            "x": 2062,
+            "y": 4,
+            "w": 64,
+            "h": 142
+          },
+          "rotated": false,
+          "trimmed": true,
+          "sourceSize": {
+            "w": 256,
+            "h": 256
+          },
+          "spriteSourceSize": {
+            "x": 99,
+            "y": 102,
+            "w": 64,
+            "h": 142
+          }
+        },
+        {
+          "filename": "scar_scar_walk_n_0031",
+          "frame": {
+            "x": 2134,
+            "y": 4,
+            "w": 63,
+            "h": 144
+          },
+          "rotated": false,
+          "trimmed": true,
+          "sourceSize": {
+            "w": 256,
+            "h": 256
+          },
+          "spriteSourceSize": {
+            "x": 99,
+            "y": 101,
+            "w": 63,
+            "h": 144
+          }
+        },
+        {
+          "filename": "scar_scar_walk_n_0032",
+          "frame": {
+            "x": 2205,
+            "y": 4,
+            "w": 63,
+            "h": 146
+          },
+          "rotated": false,
+          "trimmed": true,
+          "sourceSize": {
+            "w": 256,
+            "h": 256
+          },
+          "spriteSourceSize": {
+            "x": 99,
+            "y": 101,
+            "w": 63,
+            "h": 146
+          }
+        }
+      ]
+    }
+  ]
+}

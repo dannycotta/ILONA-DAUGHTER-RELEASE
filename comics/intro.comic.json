@@ -1,0 +1,210 @@
+{
+  "version": 1,
+  "id": "intro",
+  "title": "Вступление",
+  "createdAt": "2026-12-15T21:23:16.866Z",
+  "updatedAt": "2026-12-15T21:27:01.018Z",
+  "settings": {
+    "width": 1920,
+    "height": 1080,
+    "skipEnabled": true,
+    "showControlsHint": true,
+    "customFonts": [],
+    "customPresets": [],
+    "nextButton": {
+      "enabled": true,
+      "text": "Далее",
+      "position": "bottom-right",
+      "bgColor": "#16151b",
+      "textColor": "#f5e5c9",
+      "borderColor": "#b48b54",
+      "fontSize": 18,
+      "borderRadius": 5,
+      "offsetX": 32,
+      "offsetY": 28,
+      "sound": "assets/audio/sfx/game/terminal-select.ogg",
+      "soundVolume": 0.16
+    },
+    "chapterTitle": {
+      "text": "INTRO",
+      "start": 0.36,
+      "duration": 1.8
+    }
+  },
+  "completion": {
+    "action": "return",
+    "targetMap": "",
+    "targetScene": "",
+    "spawnName": "",
+    "comicId": ""
+  },
+  "pages": [
+    {
+      "id": "page_5ytsrwkj5u",
+      "name": "Кадр 1",
+      "duration": 3,
+      "backgroundColor": "#0b0a10",
+      "splitPreset": "single",
+      "frameStyle": {
+        "thickness": 0,
+        "color": "#0e0c14",
+        "gap": 18,
+        "shadow": 0,
+        "tilt": 0,
+        "raggedEdges": false
+      },
+      "transition": {
+        "type": "fadeBlack",
+        "duration": 0.45
+      },
+      "effects": {
+        "darken": 0,
+        "vignette": 0.35,
+        "grayscale": 0,
+        "tintColor": "#8b5cf6",
+        "tintAlpha": 0,
+        "blur": 0,
+        "grain": 0,
+        "rain": 0,
+        "flicker": 0,
+        "cameraShake": 0,
+        "slowZoom": 0
+      },
+      "panels": [
+        {
+          "id": "panel_1",
+          "name": "Кадр 1",
+          "sourceSrc": "",
+          "visible": true,
+          "opacity": 1,
+          "darken": 0,
+          "x": 0,
+          "y": 0,
+          "scaleX": 1,
+          "scaleY": 1,
+          "polygon": [
+            {
+              "x": 18,
+              "y": 18
+            },
+            {
+              "x": 1902,
+              "y": 18
+            },
+            {
+              "x": 1902,
+              "y": 1062
+            },
+            {
+              "x": 18,
+              "y": 1062
+            }
+          ],
+          "animation": {
+            "type": "instant",
+            "startTime": 0,
+            "duration": 0,
+            "delay": 0,
+            "intensity": 1,
+            "easing": "easeOut",
+            "repeat": 1,
+            "loop": false,
+            "fromState": {
+              "opacity": 0,
+              "scale": 1,
+              "offsetX": 0,
+              "offsetY": 0,
+              "rotation": 0
+            },
+            "toState": {
+              "opacity": 1,
+              "scale": 1,
+              "offsetX": 0,
+              "offsetY": 0,
+              "rotation": 0
+            }
+          },
+          "animations": []
+        }
+      ],
+      "layers": [
+        {
+          "id": "vid_3yjizmo74q",
+          "type": "video",
+          "name": "1-kunj.mp4",
+          "src": "assets/comics/intro/1-kunj.mp4",
+          "panelId": null,
+          "x": 960,
+          "y": 540,
+          "width": 1920,
+          "height": 1080,
+          "anchorX": 0.5,
+          "anchorY": 0.5,
+          "scaleX": 1,
+          "scaleY": 1,
+          "rotation": 0,
+          "opacity": 1,
+          "visible": true,
+          "locked": false,
+          "autoplay": true,
+          "muted": false,
+          "volume": 0.85,
+          "loop": false,
+          "continueAfterEnd": false,
+          "mask": {
+            "type": "none",
+            "inverted": false,
+            "points": [
+              {
+                "x": 0.1,
+                "y": 0.1
+              },
+              {
+                "x": 0.9,
+                "y": 0.1
+              },
+              {
+                "x": 0.9,
+                "y": 0.9
+              },
+              {
+                "x": 0.1,
+                "y": 0.9
+              }
+            ]
+          },
+          "animation": {
+            "type": "fadeIn",
+            "startTime": 0,
+            "duration": 1,
+            "delay": 0,
+            "intensity": 1,
+            "easing": "easeInOut",
+            "repeat": 1,
+            "loop": false
+          },
+          "animations": [
+            {
+              "type": "fadeOut",
+              "startTime": 2.3,
+              "duration": 0.7,
+              "delay": 0,
+              "intensity": 1,
+              "easing": "easeInOut",
+              "repeat": 1,
+              "loop": false
+            }
+          ]
+        }
+      ],
+      "audio": [],
+      "steps": [],
+      "waitMarkers": [],
+      "advance": {
+        "mode": "click",
+        "waitForVoice": false,
+        "finishAnimationsFirst": true
+      }
+    }
+  ]
+}

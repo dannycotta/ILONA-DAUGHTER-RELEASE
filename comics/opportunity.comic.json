@@ -1,0 +1,6503 @@
+{
+  "version": 1,
+  "id": "opportunity",
+  "title": "OPPORTUNITY",
+  "createdAt": "2026-12-16T01:57:38.315Z",
+  "updatedAt": "2026-12-16T02:56:20.505Z",
+  "settings": {
+    "width": 1920,
+    "height": 1080,
+    "skipEnabled": true,
+    "showControlsHint": true,
+    "customFonts": [],
+    "customPresets": [],
+    "nextButton": {
+      "enabled": true,
+      "text": "Далее",
+      "position": "bottom-right",
+      "bgColor": "#16151b",
+      "textColor": "#f5e5c9",
+      "borderColor": "#b48b54",
+      "fontSize": 18,
+      "borderRadius": 5,
+      "offsetX": 32,
+      "offsetY": 28,
+      "sound": "assets/audio/sfx/game/terminal-select.ogg",
+      "soundVolume": 0.16
+    },
+    "soundtrack": {
+      "src": "assets/audio/music/opportunity-shadow-protocol-loop.ogg",
+      "volume": 0.25,
+      "dialogueVolume": 0.15,
+      "fadeIn": 3,
+      "fadeOut": 1.35,
+      "duckIn": 0.45,
+      "duckOut": 0.65,
+      "loop": true
+    },
+    "chapterTitle": {
+      "text": "OPPORTUNITY",
+      "start": 1.08,
+      "duration": 2.75
+    }
+  },
+  "completion": {
+    "action": "return",
+    "targetMap": "",
+    "targetScene": "",
+    "spawnName": "",
+    "comicId": ""
+  },
+  "pages": [
+    {
+      "id": "page_8fqx02dcwo",
+      "name": "Кадр 01 · У панорамного окна",
+      "duration": 8,
+      "backgroundColor": "#000000",
+      "splitPreset": "single",
+      "frameStyle": {
+        "thickness": 0,
+        "color": "#0e0c14",
+        "gap": 18,
+        "shadow": 0.45,
+        "tilt": 0,
+        "raggedEdges": false
+      },
+      "transition": {
+        "type": "fadeBlack",
+        "duration": 1.35
+      },
+      "effects": {
+        "darken": 0,
+        "vignette": 0,
+        "grayscale": 0,
+        "tintColor": "#8b5cf6",
+        "tintAlpha": 0,
+        "blur": 0,
+        "grain": 0,
+        "rain": 0,
+        "flicker": 0,
+        "cameraShake": 0,
+        "slowZoom": 0,
+        "proceduralRain": {
+          "enabled": true,
+          "density": 230,
+          "speed": 234,
+          "length": 15,
+          "slant": -0.17,
+          "opacity": 0.22,
+          "runoff": 53,
+          "runoffSpeed": 17,
+          "refraction": 0.38,
+          "seed": 317,
+          "regions": [
+            [
+              [
+                0.536,
+                0
+              ],
+              [
+                0.641,
+                0
+              ],
+              [
+                0.641,
+                0.809
+              ],
+              [
+                0.625,
+                0.811
+              ],
+              [
+                0.574,
+                0.83
+              ],
+              [
+                0.538,
+                0.773
+              ],
+              [
+                0.554,
+                0.623
+              ],
+              [
+                0.534,
+                0.418
+              ],
+              [
+                0.559,
+                0.303
+              ],
+              [
+                0.567,
+                0.175
+              ],
+              [
+                0.555,
+                0.089
+              ]
+            ],
+            [
+              [
+                0.689,
+                0
+              ],
+              [
+                0.89,
+                0
+              ],
+              [
+                0.891,
+                0.882
+              ],
+              [
+                0.69,
+                0.873
+              ]
+            ],
+            [
+              [
+                0.946,
+                0
+              ],
+              [
+                1,
+                0
+              ],
+              [
+                1,
+                0.764
+              ],
+              [
+                0.967,
+                0.777
+              ],
+              [
+                0.946,
+                0.795
+              ]
+            ]
+          ]
+        }
+      },
+      "panels": [
+        {
+          "id": "panel_1",
+          "name": "Кадр 1",
+          "sourceSrc": "",
+          "visible": true,
+          "opacity": 1,
+          "darken": 0,
+          "x": 0,
+          "y": 0,
+          "scaleX": 1,
+          "scaleY": 1,
+          "polygon": [
+            {
+              "x": 18,
+              "y": 18
+            },
+            {
+              "x": 1902,
+              "y": 18
+            },
+            {
+              "x": 1902,
+              "y": 1062
+            },
+            {
+              "x": 18,
+              "y": 1062
+            }
+          ],
+          "animation": {
+            "type": "instant",
+            "startTime": 0,
+            "duration": 0,
+            "delay": 0,
+            "intensity": 1,
+            "easing": "easeOut",
+            "repeat": 1,
+            "loop": false,
+            "fromState": {
+              "opacity": 0,
+              "scale": 1,
+              "offsetX": 0,
+              "offsetY": 0,
+              "rotation": 0
+            },
+            "toState": {
+              "opacity": 1,
+              "scale": 1,
+              "offsetX": 0,
+              "offsetY": 0,
+              "rotation": 0
+            }
+          },
+          "animations": []
+        }
+      ],
+      "layers": [
+        {
+          "id": "img_6z53m0dcwp",
+          "type": "image",
+          "name": "Илона у окна · плавный наезд",
+          "src": "assets/comics/opportunity/ilona-at-the-window.png",
+          "panelId": null,
+          "x": 960,
+          "y": 540,
+          "width": 1920,
+          "height": 1080.5741626794259,
+          "naturalWidth": 1672,
+          "naturalHeight": 941,
+          "anchorX": 0.5,
+          "anchorY": 0.5,
+          "scaleX": 1,
+          "scaleY": 1,
+          "rotation": 0,
+          "crop": {
+            "x": 0,
+            "y": 0,
+            "w": 1,
+            "h": 1
+          },
+          "mask": {
+            "type": "none",
+            "inverted": false,
+            "points": [
+              {
+                "x": 0.1,
+                "y": 0.1
+              },
+              {
+                "x": 0.9,
+                "y": 0.1
+              },
+              {
+                "x": 0.9,
+                "y": 0.9
+              },
+              {
+                "x": 0.1,
+                "y": 0.9
+              }
+            ]
+          },
+          "panelOffset": {
+            "x": 0,
+            "y": 0,
+            "scale": 1
+          },
+          "opacity": 1,
+          "visible": true,
+          "locked": true,
+          "colorCorrection": {
+            "brightness": 1,
+            "contrast": 1,
+            "saturate": 1,
+            "hueRotate": 0,
+            "sepia": 0,
+            "grayscale": 0
+          },
+          "effects": {
+            "darken": 0,
+            "vignette": 0,
+            "grayscale": 0,
+            "tintColor": "#8b5cf6",
+            "tintAlpha": 0,
+            "blur": 0,
+            "grain": 0,
+            "rain": 0,
+            "flicker": 0,
+            "cameraShake": 0,
+            "slowZoom": 0,
+            "localLights": [
+              {
+                "x": 0.8,
+                "y": 0.66,
+                "width": 0.18,
+                "height": 0.2,
+                "color": "#63bcf4",
+                "opacity": 0.035,
+                "period": 7
+              },
+              {
+                "x": 0.507,
+                "y": 0.272,
+                "start": 3.2,
+                "duration": 1.1,
+                "color": "#bcf3ff",
+                "width": 0.055,
+                "height": 0.11,
+                "opacity": 0.07,
+                "kind": "light",
+                "driftX": 0,
+                "driftY": 0
+              }
+            ]
+          },
+          "animation": {
+            "type": "fadeIn",
+            "startTime": 0,
+            "duration": 2,
+            "delay": 0,
+            "intensity": 1,
+            "easing": "easeInOut",
+            "repeat": 1,
+            "loop": false,
+            "fromState": {
+              "opacity": 0,
+              "scale": 1,
+              "offsetX": 0,
+              "offsetY": 0,
+              "rotation": 0
+            },
+            "toState": {
+              "opacity": 1,
+              "scale": 1,
+              "offsetX": 0,
+              "offsetY": 0,
+              "rotation": 0
+            }
+          },
+          "animations": [
+            {
+              "type": "slowZoom",
+              "startTime": 0,
+              "duration": 8,
+              "delay": 0,
+              "intensity": 0.5714285714285714,
+              "easing": "easeInOut",
+              "repeat": 1,
+              "loop": false,
+              "fromState": {
+                "opacity": 0,
+                "scale": 1,
+                "offsetX": 0,
+                "offsetY": 0,
+                "rotation": 0
+              },
+              "toState": {
+                "opacity": 1,
+                "scale": 1,
+                "offsetX": 0,
+                "offsetY": 0,
+                "rotation": 0
+              }
+            },
+            {
+              "type": "smoothMove",
+              "startTime": 0,
+              "duration": 8,
+              "delay": 0,
+              "intensity": 1,
+              "easing": "easeInOut",
+              "repeat": 1,
+              "loop": false,
+              "fromState": {
+                "opacity": 0,
+                "scale": 1,
+                "offsetX": 0,
+                "offsetY": 0,
+                "rotation": 0
+              },
+              "toState": {
+                "opacity": 1,
+                "scale": 1,
+                "offsetX": 4,
+                "offsetY": 22,
+                "rotation": 0
+              }
+            },
+            {
+              "type": "fadeOut",
+              "startTime": 6.65,
+              "duration": 1.35,
+              "delay": 0,
+              "intensity": 1,
+              "easing": "easeInOut",
+              "repeat": 1,
+              "loop": false,
+              "fromState": {
+                "opacity": 0,
+                "scale": 1,
+                "offsetX": 0,
+                "offsetY": 0,
+                "rotation": 0
+              },
+              "toState": {
+                "opacity": 1,
+                "scale": 1,
+                "offsetX": 0,
+                "offsetY": 0,
+                "rotation": 0
+              }
+            }
+          ]
+        }
+      ],
+      "audio": [
+        {
+          "id": "opportunity-window-rain",
+          "name": "Приглушённый дождь за стеклом",
+          "src": "assets/audio/ambience/exterior/rain.ogg",
+          "category": "ambience",
+          "volume": 0.17,
+          "fadeIn": 1.25,
+          "fadeOut": 0,
+          "startTime": 0,
+          "trimStart": 0,
+          "trimEnd": 0,
+          "loop": true,
+          "persistAcrossPages": true,
+          "stopOnPageEnd": false
+        },
+        {
+          "id": "opportunity-distant-city",
+          "name": "Далёкий ночной город",
+          "src": "assets/audio/ambience/exterior/night-city.ogg",
+          "category": "ambience",
+          "volume": 0.11,
+          "fadeIn": 2,
+          "fadeOut": 0,
+          "startTime": 0,
+          "trimStart": 0,
+          "trimEnd": 0,
+          "loop": true,
+          "persistAcrossPages": true,
+          "stopOnPageEnd": false
+        }
+      ],
+      "steps": [],
+      "waitMarkers": [],
+      "advance": {
+        "mode": "timer",
+        "waitForVoice": false,
+        "finishAnimationsFirst": true
+      }
+    },
+    {
+      "id": "page_p00081ls15",
+      "name": "Кадр 02A · Входящий вызов",
+      "duration": 5,
+      "backgroundColor": "#000000",
+      "splitPreset": "single",
+      "frameStyle": {
+        "thickness": 0,
+        "color": "#0e0c14",
+        "gap": 18,
+        "shadow": 0.45,
+        "tilt": 0,
+        "raggedEdges": false
+      },
+      "transition": {
+        "type": "fadeBlack",
+        "duration": 1.35
+      },
+      "effects": {
+        "darken": 0,
+        "vignette": 0,
+        "grayscale": 0,
+        "tintColor": "#8b5cf6",
+        "tintAlpha": 0,
+        "blur": 0,
+        "grain": 0,
+        "rain": 0,
+        "flicker": 0,
+        "cameraShake": 0,
+        "slowZoom": 0,
+        "proceduralRain": {
+          "enabled": true,
+          "density": 220,
+          "speed": 260,
+          "length": 15,
+          "slant": -0.14,
+          "opacity": 0.2,
+          "runoff": 48,
+          "runoffSpeed": 17,
+          "refraction": 0.41,
+          "seed": 322,
+          "regions": [
+            [
+              [
+                0.598,
+                0
+              ],
+              [
+                0.904,
+                0
+              ],
+              [
+                0.903,
+                1
+              ],
+              [
+                0.66,
+                1
+              ],
+              [
+                0.626,
+                0.713
+              ],
+              [
+                0.648,
+                0.394
+              ],
+              [
+                0.613,
+                0.172
+              ]
+            ],
+            [
+              [
+                0.955,
+                0
+              ],
+              [
+                1,
+                0
+              ],
+              [
+                1,
+                1
+              ],
+              [
+                0.957,
+                1
+              ]
+            ]
+          ]
+        }
+      },
+      "panels": [
+        {
+          "id": "panel_1",
+          "name": "Кадр 1",
+          "sourceSrc": "",
+          "visible": true,
+          "opacity": 1,
+          "darken": 0,
+          "x": 0,
+          "y": 0,
+          "scaleX": 1,
+          "scaleY": 1,
+          "polygon": [
+            {
+              "x": 18,
+              "y": 18
+            },
+            {
+              "x": 1902,
+              "y": 18
+            },
+            {
+              "x": 1902,
+              "y": 1062
+            },
+            {
+              "x": 18,
+              "y": 1062
+            }
+          ],
+          "animation": {
+            "type": "instant",
+            "startTime": 0,
+            "duration": 0,
+            "delay": 0,
+            "intensity": 1,
+            "easing": "easeOut",
+            "repeat": 1,
+            "loop": false,
+            "fromState": {
+              "opacity": 0,
+              "scale": 1,
+              "offsetX": 0,
+              "offsetY": 0,
+              "rotation": 0
+            },
+            "toState": {
+              "opacity": 1,
+              "scale": 1,
+              "offsetX": 0,
+              "offsetY": 0,
+              "rotation": 0
+            }
+          },
+          "animations": []
+        }
+      ],
+      "layers": [
+        {
+          "id": "img_peqtbpls16",
+          "type": "image",
+          "name": "Наушник · медленный наезд",
+          "src": "assets/comics/opportunity/incoming-headset.png",
+          "panelId": null,
+          "x": 960,
+          "y": 540,
+          "width": 1920,
+          "height": 1081.868263473054,
+          "naturalWidth": 1670,
+          "naturalHeight": 941,
+          "anchorX": 0.5,
+          "anchorY": 0.5,
+          "scaleX": 1,
+          "scaleY": 1,
+          "rotation": 0,
+          "crop": {
+            "x": 0,
+            "y": 0,
+            "w": 1,
+            "h": 1
+          },
+          "mask": {
+            "type": "none",
+            "inverted": false,
+            "points": [
+              {
+                "x": 0.1,
+                "y": 0.1
+              },
+              {
+                "x": 0.9,
+                "y": 0.1
+              },
+              {
+                "x": 0.9,
+                "y": 0.9
+              },
+              {
+                "x": 0.1,
+                "y": 0.9
+              }
+            ]
+          },
+          "panelOffset": {
+            "x": 0,
+            "y": 0,
+            "scale": 1
+          },
+          "opacity": 1,
+          "visible": true,
+          "locked": true,
+          "colorCorrection": {
+            "brightness": 1,
+            "contrast": 1,
+            "saturate": 1,
+            "hueRotate": 0,
+            "sepia": 0,
+            "grayscale": 0
+          },
+          "effects": {
+            "darken": 0,
+            "vignette": 0,
+            "grayscale": 0,
+            "tintColor": "#8b5cf6",
+            "tintAlpha": 0,
+            "blur": 0,
+            "grain": 0,
+            "rain": 0,
+            "flicker": 0,
+            "cameraShake": 0,
+            "slowZoom": 0,
+            "localLights": [
+              {
+                "x": 0.77,
+                "y": 0.61,
+                "width": 0.22,
+                "height": 0.13,
+                "color": "#e056b7",
+                "opacity": 0.025,
+                "start": 0,
+                "duration": 0,
+                "period": 9,
+                "kind": "light",
+                "driftX": 22,
+                "driftY": 0
+              }
+            ]
+          },
+          "animation": {
+            "type": "slowZoom",
+            "startTime": 0,
+            "duration": 5,
+            "delay": 0,
+            "intensity": 0.5714285714285714,
+            "easing": "easeInOut",
+            "repeat": 1,
+            "loop": false,
+            "fromState": {
+              "opacity": 0,
+              "scale": 1,
+              "offsetX": 0,
+              "offsetY": 0,
+              "rotation": 0
+            },
+            "toState": {
+              "opacity": 1,
+              "scale": 1,
+              "offsetX": 0,
+              "offsetY": 0,
+              "rotation": 0
+            }
+          },
+          "animations": [
+            {
+              "type": "smoothMove",
+              "startTime": 0,
+              "duration": 5,
+              "delay": 0,
+              "intensity": 1,
+              "easing": "easeInOut",
+              "repeat": 1,
+              "loop": false,
+              "fromState": {
+                "opacity": 0,
+                "scale": 1,
+                "offsetX": 0,
+                "offsetY": 0,
+                "rotation": 0
+              },
+              "toState": {
+                "opacity": 1,
+                "scale": 1,
+                "offsetX": 7,
+                "offsetY": -1,
+                "rotation": 0
+              }
+            }
+          ]
+        },
+        {
+          "id": "img_v1kvddls16",
+          "type": "image",
+          "name": "Свечение исходных колец · импульс 1",
+          "src": "assets/comics/opportunity/headset-original-ring-light.png",
+          "panelId": null,
+          "x": 960,
+          "y": 540,
+          "width": 470.22754491017963,
+          "height": 557.6047904191616,
+          "naturalWidth": 409,
+          "naturalHeight": 485,
+          "anchorX": 0.6552567237163814,
+          "anchorY": 0.45670103092783504,
+          "scaleX": 1,
+          "scaleY": 1,
+          "rotation": 0,
+          "crop": {
+            "x": 0,
+            "y": 0,
+            "w": 1,
+            "h": 1
+          },
+          "mask": {
+            "type": "none",
+            "inverted": false,
+            "points": [
+              {
+                "x": 0.1,
+                "y": 0.1
+              },
+              {
+                "x": 0.9,
+                "y": 0.1
+              },
+              {
+                "x": 0.9,
+                "y": 0.9
+              },
+              {
+                "x": 0.1,
+                "y": 0.9
+              }
+            ]
+          },
+          "panelOffset": {
+            "x": 0,
+            "y": 0,
+            "scale": 1
+          },
+          "opacity": 1,
+          "visible": true,
+          "locked": true,
+          "colorCorrection": {
+            "brightness": 1,
+            "contrast": 1,
+            "saturate": 1,
+            "hueRotate": 0,
+            "sepia": 0,
+            "grayscale": 0
+          },
+          "effects": {
+            "darken": 0,
+            "vignette": 0,
+            "grayscale": 0,
+            "tintColor": "#8b5cf6",
+            "tintAlpha": 0,
+            "blur": 0,
+            "grain": 0,
+            "rain": 0,
+            "flicker": 0,
+            "cameraShake": 0,
+            "slowZoom": 0
+          },
+          "animation": {
+            "type": "fadeIn",
+            "startTime": 1,
+            "duration": 0.2,
+            "delay": 0,
+            "intensity": 1,
+            "easing": "easeInOut",
+            "repeat": 1,
+            "loop": false,
+            "fromState": {
+              "opacity": 0,
+              "scale": 1,
+              "offsetX": 0,
+              "offsetY": 0,
+              "rotation": 0
+            },
+            "toState": {
+              "opacity": 1,
+              "scale": 1,
+              "offsetX": 0,
+              "offsetY": 0,
+              "rotation": 0
+            }
+          },
+          "animations": [
+            {
+              "type": "slowZoom",
+              "startTime": 0,
+              "duration": 5,
+              "delay": 0,
+              "intensity": 0.5714285714285714,
+              "easing": "easeInOut",
+              "repeat": 1,
+              "loop": false,
+              "fromState": {
+                "opacity": 0,
+                "scale": 1,
+                "offsetX": 0,
+                "offsetY": 0,
+                "rotation": 0
+              },
+              "toState": {
+                "opacity": 1,
+                "scale": 1,
+                "offsetX": 0,
+                "offsetY": 0,
+                "rotation": 0
+              }
+            },
+            {
+              "type": "smoothMove",
+              "startTime": 0,
+              "duration": 5,
+              "delay": 0,
+              "intensity": 1,
+              "easing": "easeInOut",
+              "repeat": 1,
+              "loop": false,
+              "fromState": {
+                "opacity": 0,
+                "scale": 1,
+                "offsetX": 0,
+                "offsetY": 0,
+                "rotation": 0
+              },
+              "toState": {
+                "opacity": 1,
+                "scale": 1,
+                "offsetX": 7,
+                "offsetY": -1,
+                "rotation": 0
+              }
+            },
+            {
+              "type": "fadeOut",
+              "startTime": 1.2,
+              "duration": 0.38,
+              "delay": 0,
+              "intensity": 1,
+              "easing": "easeInOut",
+              "repeat": 1,
+              "loop": false,
+              "fromState": {
+                "opacity": 0,
+                "scale": 1,
+                "offsetX": 0,
+                "offsetY": 0,
+                "rotation": 0
+              },
+              "toState": {
+                "opacity": 1,
+                "scale": 1,
+                "offsetX": 0,
+                "offsetY": 0,
+                "rotation": 0
+              }
+            }
+          ]
+        },
+        {
+          "id": "img_6k4w5uls17",
+          "type": "image",
+          "name": "Свечение исходных колец · импульс 2",
+          "src": "assets/comics/opportunity/headset-original-ring-light.png",
+          "panelId": null,
+          "x": 960,
+          "y": 540,
+          "width": 470.22754491017963,
+          "height": 557.6047904191616,
+          "naturalWidth": 409,
+          "naturalHeight": 485,
+          "anchorX": 0.6552567237163814,
+          "anchorY": 0.45670103092783504,
+          "scaleX": 1,
+          "scaleY": 1,
+          "rotation": 0,
+          "crop": {
+            "x": 0,
+            "y": 0,
+            "w": 1,
+            "h": 1
+          },
+          "mask": {
+            "type": "none",
+            "inverted": false,
+            "points": [
+              {
+                "x": 0.1,
+                "y": 0.1
+              },
+              {
+                "x": 0.9,
+                "y": 0.1
+              },
+              {
+                "x": 0.9,
+                "y": 0.9
+              },
+              {
+                "x": 0.1,
+                "y": 0.9
+              }
+            ]
+          },
+          "panelOffset": {
+            "x": 0,
+            "y": 0,
+            "scale": 1
+          },
+          "opacity": 1,
+          "visible": true,
+          "locked": true,
+          "colorCorrection": {
+            "brightness": 1,
+            "contrast": 1,
+            "saturate": 1,
+            "hueRotate": 0,
+            "sepia": 0,
+            "grayscale": 0
+          },
+          "effects": {
+            "darken": 0,
+            "vignette": 0,
+            "grayscale": 0,
+            "tintColor": "#8b5cf6",
+            "tintAlpha": 0,
+            "blur": 0,
+            "grain": 0,
+            "rain": 0,
+            "flicker": 0,
+            "cameraShake": 0,
+            "slowZoom": 0
+          },
+          "animation": {
+            "type": "fadeIn",
+            "startTime": 1.62,
+            "duration": 0.2,
+            "delay": 0,
+            "intensity": 1,
+            "easing": "easeInOut",
+            "repeat": 1,
+            "loop": false,
+            "fromState": {
+              "opacity": 0,
+              "scale": 1,
+              "offsetX": 0,
+              "offsetY": 0,
+              "rotation": 0
+            },
+            "toState": {
+              "opacity": 1,
+              "scale": 1,
+              "offsetX": 0,
+              "offsetY": 0,
+              "rotation": 0
+            }
+          },
+          "animations": [
+            {
+              "type": "slowZoom",
+              "startTime": 0,
+              "duration": 5,
+              "delay": 0,
+              "intensity": 0.5714285714285714,
+              "easing": "easeInOut",
+              "repeat": 1,
+              "loop": false,
+              "fromState": {
+                "opacity": 0,
+                "scale": 1,
+                "offsetX": 0,
+                "offsetY": 0,
+                "rotation": 0
+              },
+              "toState": {
+                "opacity": 1,
+                "scale": 1,
+                "offsetX": 0,
+                "offsetY": 0,
+                "rotation": 0
+              }
+            },
+            {
+              "type": "smoothMove",
+              "startTime": 0,
+              "duration": 5,
+              "delay": 0,
+              "intensity": 1,
+              "easing": "easeInOut",
+              "repeat": 1,
+              "loop": false,
+              "fromState": {
+                "opacity": 0,
+                "scale": 1,
+                "offsetX": 0,
+                "offsetY": 0,
+                "rotation": 0
+              },
+              "toState": {
+                "opacity": 1,
+                "scale": 1,
+                "offsetX": 7,
+                "offsetY": -1,
+                "rotation": 0
+              }
+            },
+            {
+              "type": "fadeOut",
+              "startTime": 1.82,
+              "duration": 0.38,
+              "delay": 0,
+              "intensity": 1,
+              "easing": "easeInOut",
+              "repeat": 1,
+              "loop": false,
+              "fromState": {
+                "opacity": 0,
+                "scale": 1,
+                "offsetX": 0,
+                "offsetY": 0,
+                "rotation": 0
+              },
+              "toState": {
+                "opacity": 1,
+                "scale": 1,
+                "offsetX": 0,
+                "offsetY": 0,
+                "rotation": 0
+              }
+            }
+          ]
+        }
+      ],
+      "audio": [
+        {
+          "id": "opportunity-incoming-call",
+          "name": "Входящий вызов · два сигнала",
+          "src": "assets/audio/sfx/motion/line-alert.ogg",
+          "category": "sfx",
+          "volume": 0.34,
+          "fadeIn": 0,
+          "fadeOut": 0,
+          "startTime": 1,
+          "trimStart": 0,
+          "trimEnd": 0,
+          "loop": false,
+          "persistAcrossPages": false,
+          "stopOnPageEnd": false
+        }
+      ],
+      "steps": [],
+      "waitMarkers": [],
+      "advance": {
+        "mode": "timer",
+        "waitForVoice": false,
+        "finishAnimationsFirst": true
+      },
+      "incomingDissolve": 1.5,
+      "soundtrackDuck": {
+        "cueId": "opportunity-incoming-call",
+        "amount": 0.27,
+        "attack": 0.55,
+        "hold": 4.15,
+        "release": 0.7
+      }
+    },
+    {
+      "id": "page_y5l6uhls17",
+      "name": "Кадр 02B · Илона принимает вызов",
+      "duration": 4.1,
+      "backgroundColor": "#000000",
+      "splitPreset": "single",
+      "frameStyle": {
+        "thickness": 0,
+        "color": "#0e0c14",
+        "gap": 18,
+        "shadow": 0.45,
+        "tilt": 0,
+        "raggedEdges": false
+      },
+      "transition": {
+        "type": "fadeBlack",
+        "duration": 1.35
+      },
+      "effects": {
+        "darken": 0,
+        "vignette": 0,
+        "grayscale": 0,
+        "tintColor": "#8b5cf6",
+        "tintAlpha": 0,
+        "blur": 0,
+        "grain": 0,
+        "rain": 0,
+        "flicker": 0,
+        "cameraShake": 0,
+        "slowZoom": 0,
+        "proceduralRain": {
+          "enabled": true,
+          "density": 86,
+          "speed": 240,
+          "length": 14,
+          "slant": -0.15,
+          "opacity": 0.18,
+          "runoff": 72,
+          "runoffSpeed": 17,
+          "refraction": 0.42,
+          "seed": 781,
+          "bufferScale": 0.55,
+          "refreshRate": 25,
+          "regions": [
+            [
+              [
+                0.09,
+                0.02
+              ],
+              [
+                0.22,
+                0.02
+              ],
+              [
+                0.22,
+                0.58
+              ],
+              [
+                0.09,
+                0.58
+              ]
+            ],
+            [
+              [
+                0.71,
+                0.02
+              ],
+              [
+                0.82,
+                0.02
+              ],
+              [
+                0.83,
+                0.7
+              ],
+              [
+                0.76,
+                0.71
+              ],
+              [
+                0.71,
+                0.42
+              ]
+            ]
+          ]
+        }
+      },
+      "panels": [
+        {
+          "id": "panel_1",
+          "name": "Кадр 1",
+          "sourceSrc": "",
+          "visible": true,
+          "opacity": 1,
+          "darken": 0,
+          "x": 0,
+          "y": 0,
+          "scaleX": 1,
+          "scaleY": 1,
+          "polygon": [
+            {
+              "x": 18,
+              "y": 18
+            },
+            {
+              "x": 1902,
+              "y": 18
+            },
+            {
+              "x": 1902,
+              "y": 1062
+            },
+            {
+              "x": 18,
+              "y": 1062
+            }
+          ],
+          "animation": {
+            "type": "instant",
+            "startTime": 0,
+            "duration": 0,
+            "delay": 0,
+            "intensity": 1,
+            "easing": "easeOut",
+            "repeat": 1,
+            "loop": false,
+            "fromState": {
+              "opacity": 0,
+              "scale": 1,
+              "offsetX": 0,
+              "offsetY": 0,
+              "rotation": 0
+            },
+            "toState": {
+              "opacity": 1,
+              "scale": 1,
+              "offsetX": 0,
+              "offsetY": 0,
+              "rotation": 0
+            }
+          },
+          "animations": []
+        }
+      ],
+      "layers": [
+        {
+          "id": "img_ssa2hels17",
+          "type": "image",
+          "name": "Илона · приближение к лицу",
+          "src": "assets/comics/opportunity/ilona-answers-call-revised.png",
+          "panelId": null,
+          "x": 960,
+          "y": 540,
+          "width": 1920,
+          "height": 1081.868263473054,
+          "naturalWidth": 1670,
+          "naturalHeight": 941,
+          "anchorX": 0.5,
+          "anchorY": 0.5,
+          "scaleX": 1,
+          "scaleY": 1,
+          "rotation": 0,
+          "crop": {
+            "x": 0,
+            "y": 0,
+            "w": 1,
+            "h": 1
+          },
+          "mask": {
+            "type": "none",
+            "inverted": false,
+            "points": [
+              {
+                "x": 0.1,
+                "y": 0.1
+              },
+              {
+                "x": 0.9,
+                "y": 0.1
+              },
+              {
+                "x": 0.9,
+                "y": 0.9
+              },
+              {
+                "x": 0.1,
+                "y": 0.9
+              }
+            ]
+          },
+          "panelOffset": {
+            "x": 0,
+            "y": 0,
+            "scale": 1
+          },
+          "opacity": 1,
+          "visible": true,
+          "locked": true,
+          "colorCorrection": {
+            "brightness": 1,
+            "contrast": 1,
+            "saturate": 1,
+            "hueRotate": 0,
+            "sepia": 0,
+            "grayscale": 0
+          },
+          "effects": {
+            "darken": 0,
+            "vignette": 0,
+            "grayscale": 0,
+            "tintColor": "#8b5cf6",
+            "tintAlpha": 0,
+            "blur": 0,
+            "grain": 0,
+            "rain": 0,
+            "flicker": 0,
+            "cameraShake": 0,
+            "slowZoom": 0,
+            "localLights": [
+              {
+                "x": 0.2,
+                "y": 0.34,
+                "width": 0.13,
+                "height": 0.19,
+                "color": "#e8a858",
+                "opacity": 0.026,
+                "period": 8
+              },
+              {
+                "x": 0.568,
+                "y": 0.267,
+                "start": 1.25,
+                "duration": 0.46,
+                "color": "#bcf3ff",
+                "width": 0.035,
+                "height": 0.08,
+                "opacity": 0.075,
+                "kind": "light",
+                "driftX": 0,
+                "driftY": 0
+              },
+              {
+                "x": 0.442,
+                "y": 0.274,
+                "start": 1.6,
+                "duration": 0.38,
+                "color": "#bcf3ff",
+                "width": 0.016,
+                "height": 0.018,
+                "opacity": 0.115,
+                "kind": "light",
+                "driftX": 0,
+                "driftY": 0
+              },
+              {
+                "x": 0.77,
+                "y": 0.26,
+                "width": 0.16,
+                "height": 0.28,
+                "color": "#c17ed1",
+                "opacity": 0.022,
+                "start": 0,
+                "duration": 0,
+                "period": 10,
+                "kind": "light",
+                "driftX": 0,
+                "driftY": 12
+              }
+            ]
+          },
+          "animation": {
+            "type": "slowZoom",
+            "startTime": 0,
+            "duration": 3,
+            "delay": 0,
+            "intensity": 0.42857142857142855,
+            "easing": "easeInOut",
+            "repeat": 1,
+            "loop": false,
+            "fromState": {
+              "opacity": 0,
+              "scale": 1,
+              "offsetX": 0,
+              "offsetY": 0,
+              "rotation": 0
+            },
+            "toState": {
+              "opacity": 1,
+              "scale": 1,
+              "offsetX": 0,
+              "offsetY": 0,
+              "rotation": 0
+            }
+          },
+          "animations": [
+            {
+              "type": "smoothMove",
+              "startTime": 0,
+              "duration": 3,
+              "delay": 0,
+              "intensity": 1,
+              "easing": "easeInOut",
+              "repeat": 1,
+              "loop": false,
+              "fromState": {
+                "opacity": 0,
+                "scale": 1,
+                "offsetX": 0,
+                "offsetY": 0,
+                "rotation": 0
+              },
+              "toState": {
+                "opacity": 1,
+                "scale": 1,
+                "offsetX": 0,
+                "offsetY": 13,
+                "rotation": 0
+              }
+            }
+          ]
+        },
+        {
+          "id": "opportunity-02b-ilona-reply",
+          "type": "text",
+          "name": "Илона · ответ на вызов",
+          "speakerName": "",
+          "preset": "handdrawn-bubble",
+          "panelId": null,
+          "text": "Да, мам?",
+          "x": 1410,
+          "y": 640,
+          "width": 350,
+          "height": 100,
+          "anchorX": 0.5,
+          "anchorY": 0.5,
+          "autoSize": true,
+          "rotation": 0,
+          "visible": true,
+          "locked": false,
+          "typewriterSpeed": 38,
+          "displayRange": {
+            "startTime": 0.8,
+            "endTime": 3.15
+          },
+          "tail": {
+            "enabled": false,
+            "side": "bottom",
+            "angle": 196,
+            "length": 27,
+            "width": 22
+          },
+          "bubble": {
+            "shape": "handdrawn",
+            "cornerRadius": 26,
+            "roughness": 0.065,
+            "waveCount": 12,
+            "waveDepth": 10,
+            "spikeCount": 18,
+            "spikeDepth": 34,
+            "spikeSharpness": 0.68,
+            "slant": 14,
+            "secondaryStrokeColor": "#111217",
+            "secondaryStrokeWidth": 1.6,
+            "hatchColor": "#111217",
+            "shadowColor": "#111217",
+            "shadowOffsetX": 4,
+            "shadowOffsetY": 5,
+            "shadowOpacity": 0.21,
+            "accentColor": "#ff2a5f",
+            "halftone": {
+              "enabled": true,
+              "dotSize": 2.2,
+              "spacing": 8,
+              "density": 0.65,
+              "radius": 20,
+              "offsetX": 0,
+              "offsetY": 4,
+              "direction": -35,
+              "fade": 0.84,
+              "color": "#7b4563",
+              "opacity": 0.26,
+              "angle": 45,
+              "mode": "perimeter",
+              "side": "right"
+            },
+            "effects": {
+              "doubleContour": false,
+              "innerHatch": false,
+              "outerHatch": false,
+              "hardShadow": true,
+              "inkVariation": false,
+              "accentBurst": false,
+              "decorativeStars": false
+            }
+          },
+          "style": {
+            "fontFamily": "Roboto Condensed",
+            "fontSize": 32,
+            "lineHeight": 1.16,
+            "letterSpacing": 0,
+            "align": "center",
+            "color": "#251728",
+            "bgColor": "#f5e8d8",
+            "strokeColor": "#472338",
+            "strokeWidth": 3,
+            "shadow": 0.28,
+            "glowColor": "#8b5cf6",
+            "glowSize": 0,
+            "opacity": 1,
+            "padding": 23,
+            "paperTexture": "none",
+            "borderRadius": 24
+          },
+          "animation": {
+            "type": "fadeIn",
+            "startTime": 0.8,
+            "duration": 0.6,
+            "delay": 0,
+            "intensity": 1,
+            "easing": "easeInOut",
+            "repeat": 1,
+            "loop": false
+          },
+          "animations": [
+            {
+              "type": "fadeOut",
+              "startTime": 2.75,
+              "duration": 0.4,
+              "delay": 0,
+              "intensity": 1,
+              "easing": "easeInOut",
+              "repeat": 1,
+              "loop": false
+            }
+          ],
+          "character": "ilona"
+        }
+      ],
+      "audio": [
+        {
+          "id": "opportunity-call-connected",
+          "name": "Связь установлена",
+          "src": "assets/audio/sfx/motion/line-connect.ogg",
+          "category": "sfx",
+          "volume": 0.29,
+          "fadeIn": 0,
+          "fadeOut": 0,
+          "startTime": 0,
+          "trimStart": 0,
+          "trimEnd": 0,
+          "loop": false,
+          "persistAcrossPages": false,
+          "stopOnPageEnd": false
+        }
+      ],
+      "steps": [],
+      "waitMarkers": [
+        {
+          "id": "opportunity-02b-next",
+          "time": 2.75,
+          "label": "Далее · продолжить разговор"
+        }
+      ],
+      "advance": {
+        "mode": "timer",
+        "waitForVoice": false,
+        "finishAnimationsFirst": false,
+        "buttonOnly": true
+      },
+      "incomingDissolve": 1.25,
+      "soundtrackDuck": {
+        "cueId": "opportunity-call-connected",
+        "amount": 0.27,
+        "hold": 0.68,
+        "release": 0.65
+      }
+    },
+    {
+      "id": "page_4uqyfz5psz",
+      "name": "Кадр 02C · Телефонный разговор",
+      "duration": 5.57,
+      "backgroundColor": "#08060b",
+      "splitPreset": "free",
+      "frameStyle": {
+        "thickness": 0,
+        "color": "#0e0c14",
+        "gap": 18,
+        "shadow": 0,
+        "tilt": 0,
+        "raggedEdges": false
+      },
+      "transition": {
+        "type": "fadeBlack",
+        "duration": 0.45
+      },
+      "effects": {
+        "darken": 0,
+        "vignette": 0,
+        "grayscale": 0,
+        "tintColor": "#8b5cf6",
+        "tintAlpha": 0,
+        "blur": 0,
+        "grain": 0,
+        "rain": 0,
+        "flicker": 0,
+        "cameraShake": 0,
+        "slowZoom": 0,
+        "proceduralRain": {
+          "enabled": true,
+          "density": 76,
+          "speed": 147,
+          "length": 9,
+          "slant": -0.12,
+          "opacity": 0.16,
+          "runoff": 54,
+          "runoffSpeed": 17,
+          "refraction": 0.32,
+          "seed": 418,
+          "regions": [
+            [
+              [
+                0.538,
+                0
+              ],
+              [
+                0.625,
+                0
+              ],
+              [
+                0.614,
+                0.165
+              ],
+              [
+                0.596,
+                0.318
+              ],
+              [
+                0.49,
+                0.365
+              ],
+              [
+                0.506,
+                0.23
+              ]
+            ],
+            [
+              [
+                0.767,
+                0
+              ],
+              [
+                0.896,
+                0
+              ],
+              [
+                0.901,
+                0.295
+              ],
+              [
+                0.871,
+                0.353
+              ],
+              [
+                0.775,
+                0.321
+              ],
+              [
+                0.759,
+                0.193
+              ]
+            ],
+            [
+              [
+                0.955,
+                0
+              ],
+              [
+                1,
+                0
+              ],
+              [
+                1,
+                0.394
+              ],
+              [
+                0.954,
+                0.428
+              ]
+            ]
+          ]
+        }
+      },
+      "panels": [
+        {
+          "id": "opportunity-02c-ilona",
+          "name": "Илона · левый тайл",
+          "sourceSrc": "",
+          "visible": true,
+          "opacity": 1,
+          "darken": 0,
+          "x": 0,
+          "y": 0,
+          "scaleX": 1,
+          "scaleY": 1,
+          "polygon": [
+            {
+              "x": 0,
+              "y": 0
+            },
+            {
+              "x": 969.6,
+              "y": 0
+            },
+            {
+              "x": 554.88,
+              "y": 1080
+            },
+            {
+              "x": 0,
+              "y": 1080
+            }
+          ],
+          "animation": {
+            "type": "instant",
+            "startTime": 0,
+            "duration": 0,
+            "delay": 0,
+            "intensity": 1,
+            "easing": "easeOut",
+            "repeat": 1,
+            "loop": false,
+            "fromState": {
+              "opacity": 0,
+              "scale": 1,
+              "offsetX": 0,
+              "offsetY": 0,
+              "rotation": 0
+            },
+            "toState": {
+              "opacity": 1,
+              "scale": 1,
+              "offsetX": 0,
+              "offsetY": 0,
+              "rotation": 0
+            }
+          },
+          "animations": []
+        },
+        {
+          "id": "opportunity-02c-yana",
+          "name": "Яна · правый тайл",
+          "sourceSrc": "",
+          "visible": true,
+          "opacity": 1,
+          "darken": 0,
+          "x": 0,
+          "y": 0,
+          "scaleX": 1,
+          "scaleY": 1,
+          "polygon": [
+            {
+              "x": 969.6,
+              "y": 0
+            },
+            {
+              "x": 1920,
+              "y": 0
+            },
+            {
+              "x": 1920,
+              "y": 1080
+            },
+            {
+              "x": 554.88,
+              "y": 1080
+            }
+          ],
+          "animation": {
+            "type": "instant",
+            "startTime": 0,
+            "duration": 0,
+            "delay": 0,
+            "intensity": 1,
+            "easing": "easeOut",
+            "repeat": 1,
+            "loop": false,
+            "fromState": {
+              "opacity": 0,
+              "scale": 1,
+              "offsetX": 0,
+              "offsetY": 0,
+              "rotation": 0
+            },
+            "toState": {
+              "opacity": 1,
+              "scale": 1,
+              "offsetX": 0,
+              "offsetY": 0,
+              "rotation": 0
+            }
+          },
+          "animations": []
+        }
+      ],
+      "layers": [
+        {
+          "id": "img_dz9p015pt1",
+          "type": "image",
+          "name": "Яна · правый план",
+          "src": "assets/comics/opportunity/phone-call-diagonal-print-right.webp",
+          "panelId": "opportunity-02c-yana",
+          "x": 1363.1999999999998,
+          "y": 312.56622754491013,
+          "width": 1920,
+          "height": 1083.0179640718563,
+          "naturalWidth": 1670,
+          "naturalHeight": 942,
+          "anchorX": 0.71,
+          "anchorY": 0.29,
+          "scaleX": 1,
+          "scaleY": 1,
+          "rotation": 0,
+          "crop": {
+            "x": 0,
+            "y": 0,
+            "w": 1,
+            "h": 1
+          },
+          "mask": {
+            "type": "none",
+            "inverted": false,
+            "points": [
+              {
+                "x": 0.522,
+                "y": 0
+              },
+              {
+                "x": 1,
+                "y": 0
+              },
+              {
+                "x": 1,
+                "y": 1
+              },
+              {
+                "x": 0.306,
+                "y": 1
+              }
+            ]
+          },
+          "panelOffset": {
+            "x": 0,
+            "y": 0,
+            "scale": 1
+          },
+          "opacity": 1,
+          "visible": true,
+          "locked": true,
+          "colorCorrection": {
+            "brightness": 1,
+            "contrast": 1,
+            "saturate": 1,
+            "hueRotate": 0,
+            "sepia": 0,
+            "grayscale": 0
+          },
+          "effects": {
+            "darken": 0,
+            "vignette": 0,
+            "grayscale": 0,
+            "tintColor": "#8b5cf6",
+            "tintAlpha": 0,
+            "blur": 0,
+            "grain": 0,
+            "rain": 0,
+            "flicker": 0,
+            "cameraShake": 0,
+            "slowZoom": 0,
+            "localLights": [
+              {
+                "x": 0.85,
+                "y": 0.22,
+                "width": 0.13,
+                "height": 0.19,
+                "color": "#e15ba6",
+                "opacity": 0.029,
+                "period": 8
+              },
+              {
+                "x": 0.707,
+                "y": 0.304,
+                "start": 1.4,
+                "duration": 0.39,
+                "color": "#ffe9ba",
+                "width": 0.016,
+                "height": 0.018,
+                "opacity": 0.115,
+                "kind": "light",
+                "driftX": 0,
+                "driftY": 0
+              }
+            ]
+          },
+          "animation": {
+            "type": "fadeIn",
+            "startTime": 0.12,
+            "duration": 1.08,
+            "delay": 0,
+            "intensity": 1,
+            "easing": "easeInOut",
+            "repeat": 1,
+            "loop": false,
+            "fromState": {
+              "opacity": 0,
+              "scale": 1,
+              "offsetX": 0,
+              "offsetY": 0,
+              "rotation": 0
+            },
+            "toState": {
+              "opacity": 1,
+              "scale": 1,
+              "offsetX": 0,
+              "offsetY": 0,
+              "rotation": 0
+            }
+          },
+          "animations": [
+            {
+              "type": "slowZoom",
+              "startTime": 0.55,
+              "duration": 1.5,
+              "delay": 0,
+              "intensity": 0.17500000000000002,
+              "easing": "easeInOut",
+              "repeat": 1,
+              "loop": false,
+              "fromState": {
+                "opacity": 0,
+                "scale": 1,
+                "offsetX": 0,
+                "offsetY": 0,
+                "rotation": 0
+              },
+              "toState": {
+                "opacity": 1,
+                "scale": 1,
+                "offsetX": 0,
+                "offsetY": 0,
+                "rotation": 0
+              }
+            }
+          ]
+        },
+        {
+          "id": "img_lpvql25pt2",
+          "type": "image",
+          "name": "Илона · левый план",
+          "src": "assets/comics/opportunity/phone-call-diagonal-print-left.webp",
+          "panelId": "opportunity-02c-ilona",
+          "x": 460.79999999999995,
+          "y": 301.73604790419165,
+          "width": 1920,
+          "height": 1083.0179640718563,
+          "naturalWidth": 1670,
+          "naturalHeight": 942,
+          "anchorX": 0.24,
+          "anchorY": 0.28,
+          "scaleX": 1,
+          "scaleY": 1,
+          "rotation": 0,
+          "crop": {
+            "x": 0,
+            "y": 0,
+            "w": 1,
+            "h": 1
+          },
+          "mask": {
+            "type": "none",
+            "inverted": false,
+            "points": [
+              {
+                "x": 0,
+                "y": 0
+              },
+              {
+                "x": 0.488,
+                "y": 0
+              },
+              {
+                "x": 0.27199999999999996,
+                "y": 1
+              },
+              {
+                "x": 0,
+                "y": 1
+              }
+            ]
+          },
+          "panelOffset": {
+            "x": 0,
+            "y": 0,
+            "scale": 1
+          },
+          "opacity": 1,
+          "visible": true,
+          "locked": true,
+          "colorCorrection": {
+            "brightness": 1,
+            "contrast": 1,
+            "saturate": 1,
+            "hueRotate": 0,
+            "sepia": 0,
+            "grayscale": 0
+          },
+          "effects": {
+            "darken": 0,
+            "vignette": 0,
+            "grayscale": 0,
+            "tintColor": "#8b5cf6",
+            "tintAlpha": 0,
+            "blur": 0,
+            "grain": 0,
+            "rain": 0,
+            "flicker": 0,
+            "cameraShake": 0,
+            "slowZoom": 0,
+            "localLights": [
+              {
+                "x": 0.08,
+                "y": 0.55,
+                "width": 0.12,
+                "height": 0.17,
+                "color": "#e8a858",
+                "opacity": 0.023,
+                "period": 8
+              },
+              {
+                "x": 0.225,
+                "y": 0.28,
+                "start": 4.32,
+                "duration": 0.37,
+                "color": "#bcf3ff",
+                "width": 0.016,
+                "height": 0.018,
+                "opacity": 0.115,
+                "kind": "light",
+                "driftX": 0,
+                "driftY": 0
+              }
+            ]
+          },
+          "animation": {
+            "type": "fadeIn",
+            "startTime": 3.04,
+            "duration": 1.08,
+            "delay": 0,
+            "intensity": 1,
+            "easing": "easeInOut",
+            "repeat": 1,
+            "loop": false,
+            "fromState": {
+              "opacity": 0,
+              "scale": 1,
+              "offsetX": 0,
+              "offsetY": 0,
+              "rotation": 0
+            },
+            "toState": {
+              "opacity": 1,
+              "scale": 1,
+              "offsetX": 0,
+              "offsetY": 0,
+              "rotation": 0
+            }
+          },
+          "animations": [
+            {
+              "type": "slowZoom",
+              "startTime": 3.48,
+              "duration": 1.44,
+              "delay": 0,
+              "intensity": 0.18928571428571428,
+              "easing": "easeInOut",
+              "repeat": 1,
+              "loop": false,
+              "fromState": {
+                "opacity": 0,
+                "scale": 1,
+                "offsetX": 0,
+                "offsetY": 0,
+                "rotation": 0
+              },
+              "toState": {
+                "opacity": 1,
+                "scale": 1,
+                "offsetX": 0,
+                "offsetY": 0,
+                "rotation": 0
+              }
+            }
+          ]
+        },
+        {
+          "id": "opportunity-02c-reply-1",
+          "type": "text",
+          "name": "Яна · реплика 1",
+          "speakerName": "",
+          "preset": "handdrawn-bubble",
+          "panelId": null,
+          "text": "Красивый вид, правда?",
+          "x": 1425,
+          "y": 704,
+          "width": 420,
+          "height": 104,
+          "anchorX": 0.5,
+          "anchorY": 0.5,
+          "autoSize": true,
+          "rotation": 0,
+          "visible": true,
+          "locked": false,
+          "typewriterSpeed": 38,
+          "displayRange": {
+            "startTime": 1.42,
+            "endTime": 2.89
+          },
+          "tail": {
+            "enabled": false,
+            "side": "bottom",
+            "angle": 247,
+            "length": 27,
+            "width": 22
+          },
+          "bubble": {
+            "shape": "handdrawn",
+            "cornerRadius": 26,
+            "roughness": 0.065,
+            "waveCount": 12,
+            "waveDepth": 10,
+            "spikeCount": 18,
+            "spikeDepth": 34,
+            "spikeSharpness": 0.68,
+            "slant": 14,
+            "secondaryStrokeColor": "#111217",
+            "secondaryStrokeWidth": 1.6,
+            "hatchColor": "#111217",
+            "shadowColor": "#111217",
+            "shadowOffsetX": 4,
+            "shadowOffsetY": 5,
+            "shadowOpacity": 0.21,
+            "accentColor": "#ff2a5f",
+            "halftone": {
+              "enabled": true,
+              "dotSize": 2.2,
+              "spacing": 8,
+              "density": 0.65,
+              "radius": 20,
+              "offsetX": 0,
+              "offsetY": 4,
+              "direction": -35,
+              "fade": 0.84,
+              "color": "#7b4563",
+              "opacity": 0.26,
+              "angle": 45,
+              "mode": "perimeter",
+              "side": "right"
+            },
+            "effects": {
+              "doubleContour": false,
+              "innerHatch": false,
+              "outerHatch": false,
+              "hardShadow": true,
+              "inkVariation": false,
+              "accentBurst": false,
+              "decorativeStars": false
+            }
+          },
+          "style": {
+            "fontFamily": "Roboto Condensed",
+            "fontSize": 32,
+            "lineHeight": 1.16,
+            "letterSpacing": 0,
+            "align": "center",
+            "color": "#251728",
+            "bgColor": "#f5e8d8",
+            "strokeColor": "#472338",
+            "strokeWidth": 3,
+            "shadow": 0.28,
+            "glowColor": "#8b5cf6",
+            "glowSize": 0,
+            "opacity": 1,
+            "padding": 23,
+            "paperTexture": "none",
+            "borderRadius": 24
+          },
+          "animation": {
+            "type": "fadeIn",
+            "startTime": 1.42,
+            "duration": 0.6,
+            "delay": 0,
+            "intensity": 1,
+            "easing": "easeInOut",
+            "repeat": 1,
+            "loop": false
+          },
+          "animations": [
+            {
+              "type": "fadeOut",
+              "startTime": 2.49,
+              "duration": 0.4,
+              "delay": 0,
+              "intensity": 1,
+              "easing": "easeInOut",
+              "repeat": 1,
+              "loop": false
+            }
+          ],
+          "character": "yana"
+        },
+        {
+          "id": "opportunity-02c-reply-2",
+          "type": "text",
+          "name": "Илона · реплика 2",
+          "speakerName": "",
+          "preset": "handdrawn-bubble",
+          "panelId": null,
+          "text": "Не жалуюсь.",
+          "x": 318,
+          "y": 680,
+          "width": 305,
+          "height": 102,
+          "anchorX": 0.5,
+          "anchorY": 0.5,
+          "autoSize": true,
+          "rotation": 0,
+          "visible": true,
+          "locked": false,
+          "typewriterSpeed": 38,
+          "displayRange": {
+            "startTime": 4.2,
+            "endTime": 5.46
+          },
+          "tail": {
+            "enabled": false,
+            "side": "bottom",
+            "angle": 278,
+            "length": 27,
+            "width": 22
+          },
+          "bubble": {
+            "shape": "handdrawn",
+            "cornerRadius": 26,
+            "roughness": 0.065,
+            "waveCount": 12,
+            "waveDepth": 10,
+            "spikeCount": 18,
+            "spikeDepth": 34,
+            "spikeSharpness": 0.68,
+            "slant": 14,
+            "secondaryStrokeColor": "#111217",
+            "secondaryStrokeWidth": 1.6,
+            "hatchColor": "#111217",
+            "shadowColor": "#111217",
+            "shadowOffsetX": 4,
+            "shadowOffsetY": 5,
+            "shadowOpacity": 0.21,
+            "accentColor": "#ff2a5f",
+            "halftone": {
+              "enabled": true,
+              "dotSize": 2.2,
+              "spacing": 8,
+              "density": 0.65,
+              "radius": 20,
+              "offsetX": 0,
+              "offsetY": 4,
+              "direction": -35,
+              "fade": 0.84,
+              "color": "#7b4563",
+              "opacity": 0.26,
+              "angle": 45,
+              "mode": "perimeter",
+              "side": "right"
+            },
+            "effects": {
+              "doubleContour": false,
+              "innerHatch": false,
+              "outerHatch": false,
+              "hardShadow": true,
+              "inkVariation": false,
+              "accentBurst": false,
+              "decorativeStars": false
+            }
+          },
+          "style": {
+            "fontFamily": "Roboto Condensed",
+            "fontSize": 32,
+            "lineHeight": 1.16,
+            "letterSpacing": 0,
+            "align": "center",
+            "color": "#251728",
+            "bgColor": "#f5e8d8",
+            "strokeColor": "#472338",
+            "strokeWidth": 3,
+            "shadow": 0.28,
+            "glowColor": "#8b5cf6",
+            "glowSize": 0,
+            "opacity": 1,
+            "padding": 23,
+            "paperTexture": "none",
+            "borderRadius": 24
+          },
+          "animation": {
+            "type": "fadeIn",
+            "startTime": 4.2,
+            "duration": 0.6,
+            "delay": 0,
+            "intensity": 1,
+            "easing": "easeInOut",
+            "repeat": 1,
+            "loop": false
+          },
+          "animations": [
+            {
+              "type": "fadeOut",
+              "startTime": 5.06,
+              "duration": 0.4,
+              "delay": 0,
+              "intensity": 1,
+              "easing": "easeInOut",
+              "repeat": 1,
+              "loop": false
+            }
+          ],
+          "character": "ilona"
+        }
+      ],
+      "audio": [],
+      "steps": [],
+      "waitMarkers": [
+        {
+          "id": "opportunity-02c-next-1",
+          "time": 2.49,
+          "label": "Далее · следующая реплика"
+        },
+        {
+          "id": "opportunity-02c-next-2",
+          "time": 5.06,
+          "label": "Далее · панорама"
+        }
+      ],
+      "advance": {
+        "mode": "timer",
+        "waitForVoice": false,
+        "finishAnimationsFirst": false,
+        "buttonOnly": true
+      },
+      "incomingDissolve": 1.35,
+      "printDividers": [
+        {
+          "points": [
+            {
+              "x": 969.6,
+              "y": 0
+            },
+            {
+              "x": 554.88,
+              "y": 1080
+            }
+          ],
+          "tiles": [
+            "img_lpvql25pt2",
+            "img_dz9p015pt1"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "page_kjl5haythz",
+      "name": "Кадр 03 · Ночной Майами за окном",
+      "duration": 7.47,
+      "backgroundColor": "#08060b",
+      "splitPreset": "single",
+      "frameStyle": {
+        "thickness": 0,
+        "color": "#0e0c14",
+        "gap": 18,
+        "shadow": 0.45,
+        "tilt": 0,
+        "raggedEdges": false
+      },
+      "transition": {
+        "type": "fadeBlack",
+        "duration": 1.35
+      },
+      "effects": {
+        "darken": 0,
+        "vignette": 0,
+        "grayscale": 0,
+        "tintColor": "#8b5cf6",
+        "tintAlpha": 0,
+        "blur": 0,
+        "grain": 0,
+        "rain": 0,
+        "flicker": 0,
+        "cameraShake": 0,
+        "slowZoom": 0,
+        "proceduralRain": {
+          "enabled": true,
+          "density": 108,
+          "speed": 168,
+          "length": 11,
+          "slant": -0.13,
+          "opacity": 0.19,
+          "runoff": 123,
+          "runoffSpeed": 17,
+          "refraction": 0.38,
+          "seed": 425,
+          "regions": [
+            [
+              [
+                0,
+                0
+              ],
+              [
+                0.025,
+                0
+              ],
+              [
+                0.022,
+                0.86
+              ],
+              [
+                0,
+                0.875
+              ]
+            ],
+            [
+              [
+                0.076,
+                0
+              ],
+              [
+                0.94,
+                0
+              ],
+              [
+                0.94,
+                0.81
+              ],
+              [
+                0.883,
+                0.874
+              ],
+              [
+                0.151,
+                0.874
+              ],
+              [
+                0.073,
+                0.82
+              ]
+            ],
+            [
+              [
+                0.984,
+                0
+              ],
+              [
+                1,
+                0
+              ],
+              [
+                1,
+                0.88
+              ],
+              [
+                0.98,
+                0.86
+              ]
+            ]
+          ]
+        }
+      },
+      "panels": [
+        {
+          "id": "panel_1",
+          "name": "Кадр 1",
+          "sourceSrc": "",
+          "visible": true,
+          "opacity": 1,
+          "darken": 0,
+          "x": 0,
+          "y": 0,
+          "scaleX": 1,
+          "scaleY": 1,
+          "polygon": [
+            {
+              "x": 18,
+              "y": 18
+            },
+            {
+              "x": 1902,
+              "y": 18
+            },
+            {
+              "x": 1902,
+              "y": 1062
+            },
+            {
+              "x": 18,
+              "y": 1062
+            }
+          ],
+          "animation": {
+            "type": "instant",
+            "startTime": 0,
+            "duration": 0,
+            "delay": 0,
+            "intensity": 1,
+            "easing": "easeOut",
+            "repeat": 1,
+            "loop": false,
+            "fromState": {
+              "opacity": 0,
+              "scale": 1,
+              "offsetX": 0,
+              "offsetY": 0,
+              "rotation": 0
+            },
+            "toState": {
+              "opacity": 1,
+              "scale": 1,
+              "offsetX": 0,
+              "offsetY": 0,
+              "rotation": 0
+            }
+          },
+          "animations": []
+        }
+      ],
+      "layers": [
+        {
+          "id": "img_a6xwfayti0",
+          "type": "image",
+          "name": "Панорама Майами · медленный проход",
+          "src": "assets/comics/opportunity/miami-through-rainy-window.png",
+          "panelId": null,
+          "x": 960,
+          "y": 540,
+          "width": 2006.3999999999999,
+          "height": 1129.2,
+          "naturalWidth": 1672,
+          "naturalHeight": 941,
+          "anchorX": 0.5,
+          "anchorY": 0.5,
+          "scaleX": 1,
+          "scaleY": 1,
+          "rotation": 0,
+          "crop": {
+            "x": 0,
+            "y": 0,
+            "w": 1,
+            "h": 1
+          },
+          "mask": {
+            "type": "none",
+            "inverted": false,
+            "points": [
+              {
+                "x": 0.1,
+                "y": 0.1
+              },
+              {
+                "x": 0.9,
+                "y": 0.1
+              },
+              {
+                "x": 0.9,
+                "y": 0.9
+              },
+              {
+                "x": 0.1,
+                "y": 0.9
+              }
+            ]
+          },
+          "panelOffset": {
+            "x": 0,
+            "y": 0,
+            "scale": 1
+          },
+          "opacity": 1,
+          "visible": true,
+          "locked": true,
+          "colorCorrection": {
+            "brightness": 1,
+            "contrast": 1,
+            "saturate": 1,
+            "hueRotate": 0,
+            "sepia": 0,
+            "grayscale": 0
+          },
+          "effects": {
+            "darken": 0,
+            "vignette": 0,
+            "grayscale": 0,
+            "tintColor": "#8b5cf6",
+            "tintAlpha": 0,
+            "blur": 0,
+            "grain": 0,
+            "rain": 0,
+            "flicker": 0,
+            "cameraShake": 0,
+            "slowZoom": 0,
+            "localLights": [
+              {
+                "x": 0.7,
+                "y": 0.69,
+                "width": 0.31,
+                "height": 0.15,
+                "color": "#e15ba6",
+                "opacity": 0.039,
+                "period": 7.4
+              },
+              {
+                "x": 0.752,
+                "y": 0.268,
+                "start": 2.2,
+                "duration": 1.1,
+                "color": "#ff98a8",
+                "width": 0.06,
+                "height": 0.05,
+                "opacity": 0.068,
+                "kind": "light",
+                "driftX": 0,
+                "driftY": 0
+              },
+              {
+                "x": 0.57,
+                "y": 0.77,
+                "width": 0.34,
+                "height": 0.1,
+                "color": "#49cbe9",
+                "opacity": 0.035,
+                "start": 0,
+                "duration": 0,
+                "period": 10,
+                "kind": "light",
+                "driftX": 39,
+                "driftY": 7
+              }
+            ]
+          },
+          "animation": {
+            "type": "smoothMove",
+            "startTime": 0,
+            "duration": 6.95,
+            "delay": 0,
+            "intensity": 1,
+            "easing": "easeInOut",
+            "repeat": 1,
+            "loop": false,
+            "fromState": {
+              "opacity": 0,
+              "scale": 1,
+              "offsetX": 30,
+              "offsetY": 0,
+              "rotation": 0
+            },
+            "toState": {
+              "opacity": 1,
+              "scale": 1,
+              "offsetX": -46,
+              "offsetY": 5,
+              "rotation": 0
+            }
+          },
+          "animations": [
+            {
+              "type": "slowZoom",
+              "startTime": 0,
+              "duration": 6.95,
+              "delay": 0,
+              "intensity": 0.32142857142857145,
+              "easing": "easeInOut",
+              "repeat": 1,
+              "loop": false,
+              "fromState": {
+                "opacity": 0,
+                "scale": 1,
+                "offsetX": 0,
+                "offsetY": 0,
+                "rotation": 0
+              },
+              "toState": {
+                "opacity": 1,
+                "scale": 1,
+                "offsetX": 0,
+                "offsetY": 0,
+                "rotation": 0
+              }
+            }
+          ]
+        },
+        {
+          "id": "opportunity-02c-reply-3",
+          "type": "text",
+          "name": "Яна за кадром · реплика 1",
+          "speakerName": "",
+          "preset": "handdrawn-bubble",
+          "panelId": null,
+          "text": "Посмотри, доченька. Этот город полон возможностей.",
+          "x": 575,
+          "y": 873,
+          "width": 825,
+          "height": 122,
+          "anchorX": 0.5,
+          "anchorY": 0.5,
+          "autoSize": true,
+          "rotation": 0,
+          "visible": true,
+          "locked": false,
+          "typewriterSpeed": 38,
+          "displayRange": {
+            "startTime": 1.75,
+            "endTime": 3.19
+          },
+          "tail": {
+            "enabled": false,
+            "side": "bottom",
+            "angle": 167,
+            "length": 27,
+            "width": 22
+          },
+          "bubble": {
+            "shape": "handdrawn",
+            "cornerRadius": 26,
+            "roughness": 0.065,
+            "waveCount": 12,
+            "waveDepth": 10,
+            "spikeCount": 18,
+            "spikeDepth": 34,
+            "spikeSharpness": 0.68,
+            "slant": 14,
+            "secondaryStrokeColor": "#111217",
+            "secondaryStrokeWidth": 1.6,
+            "hatchColor": "#111217",
+            "shadowColor": "#111217",
+            "shadowOffsetX": 4,
+            "shadowOffsetY": 5,
+            "shadowOpacity": 0.21,
+            "accentColor": "#ff2a5f",
+            "halftone": {
+              "enabled": true,
+              "dotSize": 2.2,
+              "spacing": 8,
+              "density": 0.65,
+              "radius": 20,
+              "offsetX": 0,
+              "offsetY": 4,
+              "direction": -35,
+              "fade": 0.84,
+              "color": "#7b4563",
+              "opacity": 0.26,
+              "angle": 45,
+              "mode": "perimeter",
+              "side": "right"
+            },
+            "effects": {
+              "doubleContour": false,
+              "innerHatch": false,
+              "outerHatch": false,
+              "hardShadow": true,
+              "inkVariation": false,
+              "accentBurst": false,
+              "decorativeStars": false
+            }
+          },
+          "style": {
+            "fontFamily": "Roboto Condensed",
+            "fontSize": 32,
+            "lineHeight": 1.16,
+            "letterSpacing": 0,
+            "align": "center",
+            "color": "#251728",
+            "bgColor": "#f5e8d8",
+            "strokeColor": "#472338",
+            "strokeWidth": 3,
+            "shadow": 0.28,
+            "glowColor": "#8b5cf6",
+            "glowSize": 0,
+            "opacity": 1,
+            "padding": 23,
+            "paperTexture": "none",
+            "borderRadius": 24
+          },
+          "animation": {
+            "type": "fadeIn",
+            "startTime": 1.75,
+            "duration": 0.6,
+            "delay": 0,
+            "intensity": 1,
+            "easing": "easeInOut",
+            "repeat": 1,
+            "loop": false
+          },
+          "animations": [
+            {
+              "type": "fadeOut",
+              "startTime": 2.79,
+              "duration": 0.4,
+              "delay": 0,
+              "intensity": 1,
+              "easing": "easeInOut",
+              "repeat": 1,
+              "loop": false
+            }
+          ],
+          "character": "yana"
+        },
+        {
+          "id": "opportunity-02c-reply-gain-and-loss",
+          "type": "text",
+          "name": "Яна за кадром · реплика 2",
+          "speakerName": "",
+          "preset": "handdrawn-bubble",
+          "panelId": null,
+          "text": "Каждый день кто-то получает всё, о чём мечтал.",
+          "x": 575,
+          "y": 873,
+          "width": 825,
+          "height": 122,
+          "anchorX": 0.5,
+          "anchorY": 0.5,
+          "autoSize": true,
+          "rotation": 0,
+          "visible": true,
+          "locked": false,
+          "typewriterSpeed": 38,
+          "displayRange": {
+            "startTime": 3.34,
+            "endTime": 4.67
+          },
+          "tail": {
+            "enabled": false,
+            "side": "bottom",
+            "angle": 167,
+            "length": 27,
+            "width": 22
+          },
+          "bubble": {
+            "shape": "handdrawn",
+            "cornerRadius": 26,
+            "roughness": 0.065,
+            "waveCount": 12,
+            "waveDepth": 10,
+            "spikeCount": 18,
+            "spikeDepth": 34,
+            "spikeSharpness": 0.68,
+            "slant": 14,
+            "secondaryStrokeColor": "#111217",
+            "secondaryStrokeWidth": 1.6,
+            "hatchColor": "#111217",
+            "shadowColor": "#111217",
+            "shadowOffsetX": 4,
+            "shadowOffsetY": 5,
+            "shadowOpacity": 0.21,
+            "accentColor": "#ff2a5f",
+            "halftone": {
+              "enabled": true,
+              "dotSize": 2.2,
+              "spacing": 8,
+              "density": 0.65,
+              "radius": 20,
+              "offsetX": 0,
+              "offsetY": 4,
+              "direction": -35,
+              "fade": 0.84,
+              "color": "#7b4563",
+              "opacity": 0.26,
+              "angle": 45,
+              "mode": "perimeter",
+              "side": "right"
+            },
+            "effects": {
+              "doubleContour": false,
+              "innerHatch": false,
+              "outerHatch": false,
+              "hardShadow": true,
+              "inkVariation": false,
+              "accentBurst": false,
+              "decorativeStars": false
+            }
+          },
+          "style": {
+            "fontFamily": "Roboto Condensed",
+            "fontSize": 32,
+            "lineHeight": 1.16,
+            "letterSpacing": 0,
+            "align": "center",
+            "color": "#251728",
+            "bgColor": "#f5e8d8",
+            "strokeColor": "#472338",
+            "strokeWidth": 3,
+            "shadow": 0.28,
+            "glowColor": "#8b5cf6",
+            "glowSize": 0,
+            "opacity": 1,
+            "padding": 23,
+            "paperTexture": "none",
+            "borderRadius": 24
+          },
+          "animation": {
+            "type": "fadeIn",
+            "startTime": 3.34,
+            "duration": 0.6,
+            "delay": 0,
+            "intensity": 1,
+            "easing": "easeInOut",
+            "repeat": 1,
+            "loop": false
+          },
+          "animations": [
+            {
+              "type": "fadeOut",
+              "startTime": 4.27,
+              "duration": 0.4,
+              "delay": 0,
+              "intensity": 1,
+              "easing": "easeInOut",
+              "repeat": 1,
+              "loop": false
+            }
+          ],
+          "character": "yana"
+        },
+        {
+          "id": "opportunity-03-reply-loss",
+          "type": "text",
+          "name": "Яна за кадром · реплика 3",
+          "speakerName": "",
+          "preset": "handdrawn-bubble",
+          "panelId": null,
+          "text": "А кто-то теряет всё, что имел.",
+          "x": 575,
+          "y": 873,
+          "width": 825,
+          "height": 122,
+          "anchorX": 0.5,
+          "anchorY": 0.5,
+          "autoSize": true,
+          "rotation": 0,
+          "visible": true,
+          "locked": false,
+          "typewriterSpeed": 38,
+          "displayRange": {
+            "startTime": 4.82,
+            "endTime": 6.05
+          },
+          "tail": {
+            "enabled": false,
+            "side": "bottom",
+            "angle": 167,
+            "length": 27,
+            "width": 22
+          },
+          "bubble": {
+            "shape": "handdrawn",
+            "cornerRadius": 26,
+            "roughness": 0.065,
+            "waveCount": 12,
+            "waveDepth": 10,
+            "spikeCount": 18,
+            "spikeDepth": 34,
+            "spikeSharpness": 0.68,
+            "slant": 14,
+            "secondaryStrokeColor": "#111217",
+            "secondaryStrokeWidth": 1.6,
+            "hatchColor": "#111217",
+            "shadowColor": "#111217",
+            "shadowOffsetX": 4,
+            "shadowOffsetY": 5,
+            "shadowOpacity": 0.21,
+            "accentColor": "#ff2a5f",
+            "halftone": {
+              "enabled": true,
+              "dotSize": 2.2,
+              "spacing": 8,
+              "density": 0.65,
+              "radius": 20,
+              "offsetX": 0,
+              "offsetY": 4,
+              "direction": -35,
+              "fade": 0.84,
+              "color": "#7b4563",
+              "opacity": 0.26,
+              "angle": 45,
+              "mode": "perimeter",
+              "side": "right"
+            },
+            "effects": {
+              "doubleContour": false,
+              "innerHatch": false,
+              "outerHatch": false,
+              "hardShadow": true,
+              "inkVariation": false,
+              "accentBurst": false,
+              "decorativeStars": false
+            }
+          },
+          "style": {
+            "fontFamily": "Roboto Condensed",
+            "fontSize": 32,
+            "lineHeight": 1.16,
+            "letterSpacing": 0,
+            "align": "center",
+            "color": "#251728",
+            "bgColor": "#f5e8d8",
+            "strokeColor": "#472338",
+            "strokeWidth": 3,
+            "shadow": 0.28,
+            "glowColor": "#8b5cf6",
+            "glowSize": 0,
+            "opacity": 1,
+            "padding": 23,
+            "paperTexture": "none",
+            "borderRadius": 24
+          },
+          "animation": {
+            "type": "fadeIn",
+            "startTime": 4.82,
+            "duration": 0.6,
+            "delay": 0,
+            "intensity": 1,
+            "easing": "easeInOut",
+            "repeat": 1,
+            "loop": false
+          },
+          "animations": [
+            {
+              "type": "fadeOut",
+              "startTime": 5.65,
+              "duration": 0.4,
+              "delay": 0,
+              "intensity": 1,
+              "easing": "easeInOut",
+              "repeat": 1,
+              "loop": false
+            }
+          ],
+          "character": "yana"
+        },
+        {
+          "id": "opportunity-02c-reply-difference",
+          "type": "text",
+          "name": "Яна за кадром · реплика 4",
+          "speakerName": "",
+          "preset": "handdrawn-bubble",
+          "panelId": null,
+          "text": "И знаешь, в чём между ними разница?",
+          "x": 575,
+          "y": 873,
+          "width": 825,
+          "height": 122,
+          "anchorX": 0.5,
+          "anchorY": 0.5,
+          "autoSize": true,
+          "rotation": 0,
+          "visible": true,
+          "locked": false,
+          "typewriterSpeed": 38,
+          "displayRange": {
+            "startTime": 6.2,
+            "endTime": 7.38
+          },
+          "tail": {
+            "enabled": false,
+            "side": "bottom",
+            "angle": 167,
+            "length": 27,
+            "width": 22
+          },
+          "bubble": {
+            "shape": "handdrawn",
+            "cornerRadius": 26,
+            "roughness": 0.065,
+            "waveCount": 12,
+            "waveDepth": 10,
+            "spikeCount": 18,
+            "spikeDepth": 34,
+            "spikeSharpness": 0.68,
+            "slant": 14,
+            "secondaryStrokeColor": "#111217",
+            "secondaryStrokeWidth": 1.6,
+            "hatchColor": "#111217",
+            "shadowColor": "#111217",
+            "shadowOffsetX": 4,
+            "shadowOffsetY": 5,
+            "shadowOpacity": 0.21,
+            "accentColor": "#ff2a5f",
+            "halftone": {
+              "enabled": true,
+              "dotSize": 2.2,
+              "spacing": 8,
+              "density": 0.65,
+              "radius": 20,
+              "offsetX": 0,
+              "offsetY": 4,
+              "direction": -35,
+              "fade": 0.84,
+              "color": "#7b4563",
+              "opacity": 0.26,
+              "angle": 45,
+              "mode": "perimeter",
+              "side": "right"
+            },
+            "effects": {
+              "doubleContour": false,
+              "innerHatch": false,
+              "outerHatch": false,
+              "hardShadow": true,
+              "inkVariation": false,
+              "accentBurst": false,
+              "decorativeStars": false
+            }
+          },
+          "style": {
+            "fontFamily": "Roboto Condensed",
+            "fontSize": 32,
+            "lineHeight": 1.16,
+            "letterSpacing": 0,
+            "align": "center",
+            "color": "#251728",
+            "bgColor": "#f5e8d8",
+            "strokeColor": "#472338",
+            "strokeWidth": 3,
+            "shadow": 0.28,
+            "glowColor": "#8b5cf6",
+            "glowSize": 0,
+            "opacity": 1,
+            "padding": 23,
+            "paperTexture": "none",
+            "borderRadius": 24
+          },
+          "animation": {
+            "type": "fadeIn",
+            "startTime": 6.2,
+            "duration": 0.6,
+            "delay": 0,
+            "intensity": 1,
+            "easing": "easeInOut",
+            "repeat": 1,
+            "loop": false
+          },
+          "animations": [
+            {
+              "type": "fadeOut",
+              "startTime": 6.98,
+              "duration": 0.4,
+              "delay": 0,
+              "intensity": 1,
+              "easing": "easeInOut",
+              "repeat": 1,
+              "loop": false
+            }
+          ],
+          "character": "yana"
+        }
+      ],
+      "audio": [],
+      "steps": [],
+      "waitMarkers": [
+        {
+          "id": "opportunity-02c-reply-3-next",
+          "time": 2.79,
+          "label": "Далее · следующая реплика"
+        },
+        {
+          "id": "opportunity-02c-reply-gain-and-loss-next",
+          "time": 4.27,
+          "label": "Далее · следующая реплика"
+        },
+        {
+          "id": "opportunity-03-reply-loss-next",
+          "time": 5.65,
+          "label": "Далее · следующая реплика"
+        },
+        {
+          "id": "opportunity-02c-reply-difference-next",
+          "time": 6.98,
+          "label": "Далее · сплит"
+        }
+      ],
+      "advance": {
+        "mode": "timer",
+        "waitForVoice": false,
+        "finishAnimationsFirst": false,
+        "buttonOnly": true
+      },
+      "incomingDissolve": 1.5
+    },
+    {
+      "id": "page_z91xrryti1",
+      "name": "Кадр 04 · Яна и Илона у окна",
+      "duration": 4.97,
+      "backgroundColor": "#08060b",
+      "splitPreset": "single",
+      "frameStyle": {
+        "thickness": 0,
+        "color": "#0e0c14",
+        "gap": 18,
+        "shadow": 0,
+        "tilt": 0,
+        "raggedEdges": false
+      },
+      "transition": {
+        "type": "fadeBlack",
+        "duration": 1.35
+      },
+      "effects": {
+        "darken": 0,
+        "vignette": 0,
+        "grayscale": 0,
+        "tintColor": "#8b5cf6",
+        "tintAlpha": 0,
+        "blur": 0,
+        "grain": 0,
+        "rain": 0,
+        "flicker": 0,
+        "cameraShake": 0,
+        "slowZoom": 0,
+        "proceduralRain": {
+          "enabled": true,
+          "density": 68,
+          "speed": 151,
+          "length": 9,
+          "slant": -0.12,
+          "opacity": 0.15,
+          "runoff": 48,
+          "runoffSpeed": 15,
+          "refraction": 0.33,
+          "seed": 439,
+          "regions": [
+            [
+              [
+                0.629,
+                0
+              ],
+              [
+                0.98,
+                0
+              ],
+              [
+                0.98,
+                0.154
+              ],
+              [
+                0.65,
+                0.146
+              ]
+            ],
+            [
+              [
+                0.834,
+                0.165
+              ],
+              [
+                0.98,
+                0.159
+              ],
+              [
+                0.98,
+                0.696
+              ],
+              [
+                0.907,
+                0.696
+              ],
+              [
+                0.863,
+                0.493
+              ]
+            ],
+            [
+              [
+                0.551,
+                0.268
+              ],
+              [
+                0.641,
+                0.204
+              ],
+              [
+                0.641,
+                0.449
+              ],
+              [
+                0.571,
+                0.574
+              ],
+              [
+                0.501,
+                0.588
+              ]
+            ]
+          ]
+        }
+      },
+      "panels": [
+        {
+          "id": "opportunity-04-yana",
+          "name": "Яна",
+          "sourceSrc": "",
+          "visible": true,
+          "opacity": 1,
+          "darken": 0,
+          "x": 0,
+          "y": 0,
+          "scaleX": 1,
+          "scaleY": 1,
+          "polygon": [
+            {
+              "x": 0,
+              "y": 0
+            },
+            {
+              "x": 1075.2,
+              "y": 0
+            },
+            {
+              "x": 731.52,
+              "y": 1080
+            },
+            {
+              "x": 0,
+              "y": 1080
+            }
+          ],
+          "animation": {
+            "type": "instant",
+            "startTime": 0,
+            "duration": 0,
+            "delay": 0,
+            "intensity": 1,
+            "easing": "easeOut",
+            "repeat": 1,
+            "loop": false,
+            "fromState": {
+              "opacity": 0,
+              "scale": 1,
+              "offsetX": 0,
+              "offsetY": 0,
+              "rotation": 0
+            },
+            "toState": {
+              "opacity": 1,
+              "scale": 1,
+              "offsetX": 0,
+              "offsetY": 0,
+              "rotation": 0
+            }
+          },
+          "animations": []
+        },
+        {
+          "id": "opportunity-04-ilona",
+          "name": "Илона",
+          "sourceSrc": "",
+          "visible": true,
+          "opacity": 1,
+          "darken": 0,
+          "x": 0,
+          "y": 0,
+          "scaleX": 1,
+          "scaleY": 1,
+          "polygon": [
+            {
+              "x": 1075.2,
+              "y": 0
+            },
+            {
+              "x": 1920,
+              "y": 0
+            },
+            {
+              "x": 1920,
+              "y": 1080
+            },
+            {
+              "x": 731.52,
+              "y": 1080
+            }
+          ],
+          "animation": {
+            "type": "instant",
+            "startTime": 0,
+            "duration": 0,
+            "delay": 0,
+            "intensity": 1,
+            "easing": "easeOut",
+            "repeat": 1,
+            "loop": false,
+            "fromState": {
+              "opacity": 0,
+              "scale": 1,
+              "offsetX": 0,
+              "offsetY": 0,
+              "rotation": 0
+            },
+            "toState": {
+              "opacity": 1,
+              "scale": 1,
+              "offsetX": 0,
+              "offsetY": 0,
+              "rotation": 0
+            }
+          },
+          "animations": []
+        }
+      ],
+      "layers": [
+        {
+          "id": "opportunity-04-ilona-image",
+          "type": "image",
+          "name": "Илона",
+          "src": "assets/comics/opportunity/phone-call-yana-ilona-rear-print-right.webp",
+          "panelId": "opportunity-04-ilona",
+          "x": 1420.8,
+          "y": 540,
+          "width": 1920,
+          "height": 1080,
+          "naturalWidth": 1920,
+          "naturalHeight": 1080,
+          "anchorX": 0.74,
+          "anchorY": 0.5,
+          "scaleX": 1,
+          "scaleY": 1,
+          "rotation": 0,
+          "crop": {
+            "x": 0,
+            "y": 0,
+            "w": 1,
+            "h": 1
+          },
+          "mask": {
+            "type": "none",
+            "inverted": false,
+            "points": [
+              {
+                "x": 0.1,
+                "y": 0.1
+              },
+              {
+                "x": 0.9,
+                "y": 0.1
+              },
+              {
+                "x": 0.9,
+                "y": 0.9
+              },
+              {
+                "x": 0.1,
+                "y": 0.9
+              }
+            ]
+          },
+          "panelOffset": {
+            "x": 0,
+            "y": 0,
+            "scale": 1
+          },
+          "opacity": 1,
+          "visible": true,
+          "locked": true,
+          "colorCorrection": {
+            "brightness": 1,
+            "contrast": 1,
+            "saturate": 1,
+            "hueRotate": 0,
+            "sepia": 0,
+            "grayscale": 0
+          },
+          "effects": {
+            "darken": 0,
+            "vignette": 0,
+            "grayscale": 0,
+            "tintColor": "#8b5cf6",
+            "tintAlpha": 0,
+            "blur": 0,
+            "grain": 0,
+            "rain": 0,
+            "flicker": 0,
+            "cameraShake": 0,
+            "slowZoom": 0,
+            "localLights": [
+              {
+                "x": 0.84,
+                "y": 0.28,
+                "width": 0.19,
+                "height": 0.24,
+                "color": "#63bcf4",
+                "opacity": 0.027,
+                "period": 8
+              },
+              {
+                "x": 0.79,
+                "y": 0.33,
+                "start": 1.26,
+                "duration": 0.61,
+                "color": "#bcf3ff",
+                "width": 0.038,
+                "height": 0.084,
+                "opacity": 0.078,
+                "kind": "light",
+                "driftX": 0,
+                "driftY": 0
+              }
+            ]
+          },
+          "animation": {
+            "type": "fadeIn",
+            "startTime": 0,
+            "duration": 1,
+            "delay": 0,
+            "intensity": 1,
+            "easing": "easeInOut",
+            "repeat": 1,
+            "loop": false
+          },
+          "animations": []
+        },
+        {
+          "id": "opportunity-04-yana-image",
+          "type": "image",
+          "name": "Яна",
+          "src": "assets/comics/opportunity/phone-call-yana-ilona-rear-print-left.webp",
+          "panelId": "opportunity-04-yana",
+          "x": 518.4000000000001,
+          "y": 540,
+          "width": 1920,
+          "height": 1080,
+          "naturalWidth": 1920,
+          "naturalHeight": 1080,
+          "anchorX": 0.27,
+          "anchorY": 0.5,
+          "scaleX": 1,
+          "scaleY": 1,
+          "rotation": 0,
+          "crop": {
+            "x": 0,
+            "y": 0,
+            "w": 1,
+            "h": 1
+          },
+          "mask": {
+            "type": "none",
+            "inverted": false,
+            "points": [
+              {
+                "x": 0.1,
+                "y": 0.1
+              },
+              {
+                "x": 0.9,
+                "y": 0.1
+              },
+              {
+                "x": 0.9,
+                "y": 0.9
+              },
+              {
+                "x": 0.1,
+                "y": 0.9
+              }
+            ]
+          },
+          "panelOffset": {
+            "x": 0,
+            "y": 0,
+            "scale": 1
+          },
+          "opacity": 1,
+          "visible": true,
+          "locked": true,
+          "colorCorrection": {
+            "brightness": 1,
+            "contrast": 1,
+            "saturate": 1,
+            "hueRotate": 0,
+            "sepia": 0,
+            "grayscale": 0
+          },
+          "effects": {
+            "darken": 0,
+            "vignette": 0,
+            "grayscale": 0,
+            "tintColor": "#8b5cf6",
+            "tintAlpha": 0,
+            "blur": 0,
+            "grain": 0,
+            "rain": 0,
+            "flicker": 0,
+            "cameraShake": 0,
+            "slowZoom": 0,
+            "localLights": [
+              {
+                "x": 0.277,
+                "y": 0.265,
+                "start": 2.96,
+                "duration": 0.41,
+                "color": "#ffe9ba",
+                "width": 0.016,
+                "height": 0.018,
+                "opacity": 0.115,
+                "kind": "light",
+                "driftX": 0,
+                "driftY": 0
+              }
+            ]
+          },
+          "animation": {
+            "type": "fadeIn",
+            "startTime": 0,
+            "duration": 1,
+            "delay": 0,
+            "intensity": 1,
+            "easing": "easeInOut",
+            "repeat": 1,
+            "loop": false
+          },
+          "animations": []
+        },
+        {
+          "id": "opportunity-02c-reply-4",
+          "type": "text",
+          "name": "Илона · «В удаче?»",
+          "speakerName": "",
+          "preset": "handdrawn-bubble",
+          "panelId": null,
+          "text": "В удаче?",
+          "x": 1650,
+          "y": 605,
+          "width": 286,
+          "height": 100,
+          "anchorX": 0.5,
+          "anchorY": 0.5,
+          "autoSize": true,
+          "rotation": 0,
+          "visible": true,
+          "locked": false,
+          "typewriterSpeed": 38,
+          "displayRange": {
+            "startTime": 1.41,
+            "endTime": 2.73
+          },
+          "tail": {
+            "enabled": false,
+            "side": "bottom",
+            "angle": 21,
+            "length": 27,
+            "width": 22
+          },
+          "bubble": {
+            "shape": "handdrawn",
+            "cornerRadius": 26,
+            "roughness": 0.065,
+            "waveCount": 12,
+            "waveDepth": 10,
+            "spikeCount": 18,
+            "spikeDepth": 34,
+            "spikeSharpness": 0.68,
+            "slant": 14,
+            "secondaryStrokeColor": "#111217",
+            "secondaryStrokeWidth": 1.6,
+            "hatchColor": "#111217",
+            "shadowColor": "#111217",
+            "shadowOffsetX": 4,
+            "shadowOffsetY": 5,
+            "shadowOpacity": 0.21,
+            "accentColor": "#ff2a5f",
+            "halftone": {
+              "enabled": true,
+              "dotSize": 2.2,
+              "spacing": 8,
+              "density": 0.65,
+              "radius": 20,
+              "offsetX": 0,
+              "offsetY": 4,
+              "direction": -35,
+              "fade": 0.84,
+              "color": "#7b4563",
+              "opacity": 0.26,
+              "angle": 45,
+              "mode": "perimeter",
+              "side": "right"
+            },
+            "effects": {
+              "doubleContour": false,
+              "innerHatch": false,
+              "outerHatch": false,
+              "hardShadow": true,
+              "inkVariation": false,
+              "accentBurst": false,
+              "decorativeStars": false
+            }
+          },
+          "style": {
+            "fontFamily": "Roboto Condensed",
+            "fontSize": 32,
+            "lineHeight": 1.16,
+            "letterSpacing": 0,
+            "align": "center",
+            "color": "#251728",
+            "bgColor": "#f5e8d8",
+            "strokeColor": "#472338",
+            "strokeWidth": 3,
+            "shadow": 0.28,
+            "glowColor": "#8b5cf6",
+            "glowSize": 0,
+            "opacity": 1,
+            "padding": 23,
+            "paperTexture": "none",
+            "borderRadius": 24
+          },
+          "animation": {
+            "type": "fadeIn",
+            "startTime": 1.41,
+            "duration": 0.6,
+            "delay": 0,
+            "intensity": 1,
+            "easing": "easeInOut",
+            "repeat": 1,
+            "loop": false
+          },
+          "animations": [
+            {
+              "type": "fadeOut",
+              "startTime": 2.33,
+              "duration": 0.4,
+              "delay": 0,
+              "intensity": 1,
+              "easing": "easeInOut",
+              "repeat": 1,
+              "loop": false
+            }
+          ],
+          "character": "ilona"
+        },
+        {
+          "id": "opportunity-02c-reply-5",
+          "type": "text",
+          "name": "Яна · ответ",
+          "speakerName": "",
+          "preset": "handdrawn-bubble",
+          "panelId": null,
+          "text": "В умении воспользоваться моментом.",
+          "x": 430,
+          "y": 655,
+          "width": 505,
+          "height": 126,
+          "anchorX": 0.5,
+          "anchorY": 0.5,
+          "autoSize": true,
+          "rotation": 0,
+          "visible": true,
+          "locked": false,
+          "typewriterSpeed": 38,
+          "displayRange": {
+            "startTime": 2.88,
+            "endTime": 4.02
+          },
+          "tail": {
+            "enabled": false,
+            "side": "bottom",
+            "angle": 261,
+            "length": 27,
+            "width": 22
+          },
+          "bubble": {
+            "shape": "handdrawn",
+            "cornerRadius": 26,
+            "roughness": 0.065,
+            "waveCount": 12,
+            "waveDepth": 10,
+            "spikeCount": 18,
+            "spikeDepth": 34,
+            "spikeSharpness": 0.68,
+            "slant": 14,
+            "secondaryStrokeColor": "#111217",
+            "secondaryStrokeWidth": 1.6,
+            "hatchColor": "#111217",
+            "shadowColor": "#111217",
+            "shadowOffsetX": 4,
+            "shadowOffsetY": 5,
+            "shadowOpacity": 0.21,
+            "accentColor": "#ff2a5f",
+            "halftone": {
+              "enabled": true,
+              "dotSize": 2.2,
+              "spacing": 8,
+              "density": 0.65,
+              "radius": 20,
+              "offsetX": 0,
+              "offsetY": 4,
+              "direction": -35,
+              "fade": 0.84,
+              "color": "#7b4563",
+              "opacity": 0.26,
+              "angle": 45,
+              "mode": "perimeter",
+              "side": "right"
+            },
+            "effects": {
+              "doubleContour": false,
+              "innerHatch": false,
+              "outerHatch": false,
+              "hardShadow": true,
+              "inkVariation": false,
+              "accentBurst": false,
+              "decorativeStars": false
+            }
+          },
+          "style": {
+            "fontFamily": "Roboto Condensed",
+            "fontSize": 32,
+            "lineHeight": 1.16,
+            "letterSpacing": 0,
+            "align": "center",
+            "color": "#251728",
+            "bgColor": "#f5e8d8",
+            "strokeColor": "#472338",
+            "strokeWidth": 3,
+            "shadow": 0.28,
+            "glowColor": "#8b5cf6",
+            "glowSize": 0,
+            "opacity": 1,
+            "padding": 23,
+            "paperTexture": "none",
+            "borderRadius": 24
+          },
+          "animation": {
+            "type": "fadeIn",
+            "startTime": 2.88,
+            "duration": 0.6,
+            "delay": 0,
+            "intensity": 1,
+            "easing": "easeInOut",
+            "repeat": 1,
+            "loop": false
+          },
+          "animations": [
+            {
+              "type": "fadeOut",
+              "startTime": 3.62,
+              "duration": 0.4,
+              "delay": 0,
+              "intensity": 1,
+              "easing": "easeInOut",
+              "repeat": 1,
+              "loop": false
+            }
+          ],
+          "character": "yana"
+        }
+      ],
+      "audio": [],
+      "steps": [],
+      "waitMarkers": [
+        {
+          "id": "opportunity-02c-reply-4-next",
+          "time": 2.33,
+          "label": "Далее · следующая реплика"
+        },
+        {
+          "id": "opportunity-02c-reply-5-next",
+          "time": 3.62,
+          "label": "Далее · завершить разговор"
+        }
+      ],
+      "advance": {
+        "mode": "timer",
+        "waitForVoice": false,
+        "finishAnimationsFirst": false,
+        "buttonOnly": true
+      },
+      "incomingDissolve": 1.35,
+      "printDividers": [
+        {
+          "points": [
+            {
+              "x": 1075.2,
+              "y": 0
+            },
+            {
+              "x": 731.52,
+              "y": 1080
+            }
+          ],
+          "tiles": [
+            "opportunity-04-yana-image",
+            "opportunity-04-ilona-image"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "page_69vubvguh3",
+      "name": "Кадр 05 · Незваные гости",
+      "duration": 4.95,
+      "backgroundColor": "#09070c",
+      "splitPreset": "free",
+      "frameStyle": {
+        "thickness": 0,
+        "color": "#0e0c14",
+        "gap": 18,
+        "shadow": 0,
+        "tilt": 0,
+        "raggedEdges": false
+      },
+      "transition": {
+        "type": "fadeBlack",
+        "duration": 1.35
+      },
+      "effects": {
+        "darken": 0,
+        "vignette": 0,
+        "grayscale": 0,
+        "tintColor": "#8b5cf6",
+        "tintAlpha": 0,
+        "blur": 0,
+        "grain": 0,
+        "rain": 0,
+        "flicker": 0,
+        "cameraShake": 0,
+        "slowZoom": 0,
+        "proceduralRain": {
+          "enabled": true,
+          "density": 66,
+          "speed": 154,
+          "length": 9,
+          "slant": -0.1,
+          "opacity": 0.13,
+          "runoff": 37,
+          "runoffSpeed": 15,
+          "refraction": 0.28,
+          "seed": 512,
+          "regions": [
+            [
+              [
+                0.365,
+                0
+              ],
+              [
+                0.417,
+                0
+              ],
+              [
+                0.417,
+                0.742
+              ],
+              [
+                0.381,
+                0.756
+              ],
+              [
+                0.348,
+                0.562
+              ],
+              [
+                0.362,
+                0.313
+              ]
+            ],
+            [
+              [
+                0.448,
+                0
+              ],
+              [
+                0.514,
+                0
+              ],
+              [
+                0.459,
+                0.386
+              ],
+              [
+                0.43,
+                0.494
+              ],
+              [
+                0.438,
+                0.141
+              ]
+            ]
+          ]
+        }
+      },
+      "panels": [
+        {
+          "id": "page_69vubvguh3-panel-0",
+          "name": "Илона оборачивается",
+          "sourceSrc": "",
+          "visible": true,
+          "opacity": 1,
+          "darken": 0,
+          "x": 0,
+          "y": 0,
+          "scaleX": 1,
+          "scaleY": 1,
+          "polygon": [
+            {
+              "x": 0,
+              "y": 0
+            },
+            {
+              "x": 1031.04,
+              "y": 0
+            },
+            {
+              "x": 902.4,
+              "y": 477.36
+            },
+            {
+              "x": 758.4,
+              "y": 1080
+            },
+            {
+              "x": 0,
+              "y": 1080
+            }
+          ],
+          "animation": {
+            "type": "instant",
+            "startTime": 0,
+            "duration": 0,
+            "delay": 0,
+            "intensity": null,
+            "easing": "easeOut",
+            "repeat": 1,
+            "loop": false,
+            "fromState": {
+              "opacity": 0,
+              "scale": 1,
+              "offsetX": 0,
+              "offsetY": 0,
+              "rotation": 0
+            },
+            "toState": {
+              "opacity": 1,
+              "scale": 1,
+              "offsetX": 0,
+              "offsetY": 0,
+              "rotation": 0
+            }
+          },
+          "animations": []
+        },
+        {
+          "id": "page_69vubvguh3-panel-1",
+          "name": "Взгляд Илоны",
+          "sourceSrc": "",
+          "visible": true,
+          "opacity": 1,
+          "darken": 0,
+          "x": 0,
+          "y": 0,
+          "scaleX": 1,
+          "scaleY": 1,
+          "polygon": [
+            {
+              "x": 1031.04,
+              "y": 0
+            },
+            {
+              "x": 1920,
+              "y": 0
+            },
+            {
+              "x": 1920,
+              "y": 477.36
+            },
+            {
+              "x": 902.4,
+              "y": 477.36
+            }
+          ],
+          "animation": {
+            "type": "instant",
+            "startTime": 0,
+            "duration": 0,
+            "delay": 0,
+            "intensity": null,
+            "easing": "easeOut",
+            "repeat": 1,
+            "loop": false,
+            "fromState": {
+              "opacity": 0,
+              "scale": 1,
+              "offsetX": 0,
+              "offsetY": 0,
+              "rotation": 0
+            },
+            "toState": {
+              "opacity": 1,
+              "scale": 1,
+              "offsetX": 0,
+              "offsetY": 0,
+              "rotation": 0
+            }
+          },
+          "animations": []
+        },
+        {
+          "id": "page_69vubvguh3-panel-2",
+          "name": "Силуэты в коридоре",
+          "sourceSrc": "",
+          "visible": true,
+          "opacity": 1,
+          "darken": 0,
+          "x": 0,
+          "y": 0,
+          "scaleX": 1,
+          "scaleY": 1,
+          "polygon": [
+            {
+              "x": 902.4,
+              "y": 477.36
+            },
+            {
+              "x": 1920,
+              "y": 477.36
+            },
+            {
+              "x": 1920,
+              "y": 1080
+            },
+            {
+              "x": 758.4,
+              "y": 1080
+            }
+          ],
+          "animation": {
+            "type": "instant",
+            "startTime": 0,
+            "duration": 0,
+            "delay": 0,
+            "intensity": null,
+            "easing": "easeOut",
+            "repeat": 1,
+            "loop": false,
+            "fromState": {
+              "opacity": 0,
+              "scale": 1,
+              "offsetX": 0,
+              "offsetY": 0,
+              "rotation": 0
+            },
+            "toState": {
+              "opacity": 1,
+              "scale": 1,
+              "offsetX": 0,
+              "offsetY": 0,
+              "rotation": 0
+            }
+          },
+          "animations": []
+        }
+      ],
+      "layers": [
+        {
+          "id": "img_wupe4pguj0",
+          "type": "image",
+          "name": "Илона оборачивается",
+          "src": "assets/comics/opportunity/uninvited-guests-split-print-left.webp",
+          "panelId": "page_69vubvguh3-panel-0",
+          "x": 537.6,
+          "y": 410.2535008976661,
+          "width": 1920,
+          "height": 1081.2208258527828,
+          "naturalWidth": 1671,
+          "naturalHeight": 941,
+          "anchorX": 0.28,
+          "anchorY": 0.38,
+          "scaleX": 1,
+          "scaleY": 1,
+          "rotation": 0,
+          "crop": {
+            "x": 0,
+            "y": 0,
+            "w": 1,
+            "h": 1
+          },
+          "mask": {
+            "type": "none",
+            "inverted": false,
+            "points": [
+              {
+                "x": 0,
+                "y": 0
+              },
+              {
+                "x": 0.516,
+                "y": 0
+              },
+              {
+                "x": 0.44899999999999995,
+                "y": 0.442
+              },
+              {
+                "x": 0.374,
+                "y": 1
+              },
+              {
+                "x": 0,
+                "y": 1
+              }
+            ]
+          },
+          "panelOffset": {
+            "x": 0,
+            "y": 0,
+            "scale": 1
+          },
+          "opacity": 1,
+          "visible": true,
+          "locked": false,
+          "colorCorrection": {
+            "brightness": 1,
+            "contrast": 1,
+            "saturate": 1,
+            "hueRotate": 0,
+            "sepia": 0,
+            "grayscale": 0
+          },
+          "effects": {
+            "darken": 0,
+            "vignette": 0,
+            "grayscale": 0,
+            "tintColor": "#8b5cf6",
+            "tintAlpha": 0,
+            "blur": 0,
+            "grain": 0,
+            "rain": 0,
+            "flicker": 0,
+            "cameraShake": 0,
+            "slowZoom": 0,
+            "localLights": [
+              {
+                "x": 0.38,
+                "y": 0.73,
+                "width": 0.24,
+                "height": 0.11,
+                "color": "#ee549d",
+                "opacity": 0.026,
+                "start": 0,
+                "duration": 0,
+                "period": 7.4,
+                "kind": "light",
+                "driftX": 0,
+                "driftY": 14
+              }
+            ]
+          },
+          "animation": {
+            "type": "fadeIn",
+            "startTime": 0.12,
+            "duration": 1.02,
+            "delay": 0,
+            "intensity": 1,
+            "easing": "easeInOut",
+            "repeat": 1,
+            "loop": false,
+            "fromState": {
+              "opacity": 0,
+              "scale": 1,
+              "offsetX": 0,
+              "offsetY": 0,
+              "rotation": 0
+            },
+            "toState": {
+              "opacity": 1,
+              "scale": 1,
+              "offsetX": 0,
+              "offsetY": 0,
+              "rotation": 0
+            }
+          },
+          "animations": [
+            {
+              "type": "slowZoom",
+              "startTime": 0.55,
+              "duration": 2.3,
+              "delay": 0,
+              "intensity": 0.19999999999999998,
+              "easing": "easeInOut",
+              "repeat": 1,
+              "loop": false,
+              "fromState": {
+                "opacity": 0,
+                "scale": 1,
+                "offsetX": 0,
+                "offsetY": 0,
+                "rotation": 0
+              },
+              "toState": {
+                "opacity": 1,
+                "scale": 1,
+                "offsetX": 0,
+                "offsetY": 0,
+                "rotation": 0
+              }
+            }
+          ]
+        },
+        {
+          "id": "img_fd40c3guj1",
+          "type": "image",
+          "name": "Взгляд Илоны",
+          "src": "assets/comics/opportunity/uninvited-guests-split-print-upper.webp",
+          "panelId": "page_69vubvguh3-panel-1",
+          "x": 1440,
+          "y": 248.0703770197486,
+          "width": 1920,
+          "height": 1081.2208258527828,
+          "naturalWidth": 1671,
+          "naturalHeight": 941,
+          "anchorX": 0.75,
+          "anchorY": 0.23,
+          "scaleX": 1,
+          "scaleY": 1,
+          "rotation": 0,
+          "crop": {
+            "x": 0,
+            "y": 0,
+            "w": 1,
+            "h": 1
+          },
+          "mask": {
+            "type": "none",
+            "inverted": false,
+            "points": [
+              {
+                "x": 0.558,
+                "y": 0
+              },
+              {
+                "x": 1,
+                "y": 0
+              },
+              {
+                "x": 1,
+                "y": 0.426
+              },
+              {
+                "x": 0.49342533936651584,
+                "y": 0.426
+              }
+            ]
+          },
+          "panelOffset": {
+            "x": 0,
+            "y": 0,
+            "scale": 1
+          },
+          "opacity": 1,
+          "visible": true,
+          "locked": false,
+          "colorCorrection": {
+            "brightness": 1,
+            "contrast": 1,
+            "saturate": 1,
+            "hueRotate": 0,
+            "sepia": 0,
+            "grayscale": 0
+          },
+          "effects": {
+            "darken": 0,
+            "vignette": 0,
+            "grayscale": 0,
+            "tintColor": "#8b5cf6",
+            "tintAlpha": 0,
+            "blur": 0,
+            "grain": 0,
+            "rain": 0,
+            "flicker": 0,
+            "cameraShake": 0,
+            "slowZoom": 0,
+            "localLights": [
+              {
+                "x": 0.71,
+                "y": 0.236,
+                "start": 1.79,
+                "duration": 0.43,
+                "color": "#bcf3ff",
+                "width": 0.039,
+                "height": 0.045,
+                "opacity": 0.102,
+                "kind": "light",
+                "driftX": 0,
+                "driftY": 0
+              }
+            ]
+          },
+          "animation": {
+            "type": "fadeIn",
+            "startTime": 1.14,
+            "duration": 1.02,
+            "delay": 0,
+            "intensity": 1,
+            "easing": "easeInOut",
+            "repeat": 1,
+            "loop": false,
+            "fromState": {
+              "opacity": 0,
+              "scale": 1,
+              "offsetX": 0,
+              "offsetY": 0,
+              "rotation": 0
+            },
+            "toState": {
+              "opacity": 1,
+              "scale": 1,
+              "offsetX": 0,
+              "offsetY": 0,
+              "rotation": 0
+            }
+          },
+          "animations": [
+            {
+              "type": "slowZoom",
+              "startTime": 1.39,
+              "duration": 2.05,
+              "delay": 0,
+              "intensity": 0.19999999999999998,
+              "easing": "easeInOut",
+              "repeat": 1,
+              "loop": false,
+              "fromState": {
+                "opacity": 0,
+                "scale": 1,
+                "offsetX": 0,
+                "offsetY": 0,
+                "rotation": 0
+              },
+              "toState": {
+                "opacity": 1,
+                "scale": 1,
+                "offsetX": 0,
+                "offsetY": 0,
+                "rotation": 0
+              }
+            }
+          ]
+        },
+        {
+          "id": "img_b1efycguj2",
+          "type": "image",
+          "name": "Силуэты в коридоре",
+          "src": "assets/comics/opportunity/uninvited-guests-split-print-lower.webp",
+          "panelId": "page_69vubvguh3-panel-2",
+          "x": 1324.8,
+          "y": 777.8685816876122,
+          "width": 1920,
+          "height": 1081.2208258527828,
+          "naturalWidth": 1671,
+          "naturalHeight": 941,
+          "anchorX": 0.69,
+          "anchorY": 0.72,
+          "scaleX": 1,
+          "scaleY": 1,
+          "rotation": 0,
+          "crop": {
+            "x": 0,
+            "y": 0,
+            "w": 1,
+            "h": 1
+          },
+          "mask": {
+            "type": "none",
+            "inverted": false,
+            "points": [
+              {
+                "x": 0.4888494623655914,
+                "y": 0.458
+              },
+              {
+                "x": 1,
+                "y": 0.458
+              },
+              {
+                "x": 1,
+                "y": 1
+              },
+              {
+                "x": 0.41600000000000004,
+                "y": 1
+              }
+            ]
+          },
+          "panelOffset": {
+            "x": 0,
+            "y": 0,
+            "scale": 1
+          },
+          "opacity": 1,
+          "visible": true,
+          "locked": false,
+          "colorCorrection": {
+            "brightness": 1,
+            "contrast": 1,
+            "saturate": 1,
+            "hueRotate": 0,
+            "sepia": 0,
+            "grayscale": 0
+          },
+          "effects": {
+            "darken": 0,
+            "vignette": 0,
+            "grayscale": 0,
+            "tintColor": "#8b5cf6",
+            "tintAlpha": 0,
+            "blur": 0,
+            "grain": 0,
+            "rain": 0,
+            "flicker": 0,
+            "cameraShake": 0,
+            "slowZoom": 0,
+            "localLights": [
+              {
+                "x": 0.84,
+                "y": 0.66,
+                "width": 0.16,
+                "height": 0.14,
+                "color": "#63bcf4",
+                "opacity": 0.026,
+                "period": 8
+              },
+              {
+                "x": 0.86,
+                "y": 0.66,
+                "start": 2.63,
+                "duration": 1.05,
+                "color": "#bcf3ff",
+                "width": 0.14,
+                "height": 0.31,
+                "opacity": 0.052,
+                "kind": "light",
+                "driftX": 0,
+                "driftY": 0
+              }
+            ]
+          },
+          "animation": {
+            "type": "fadeIn",
+            "startTime": 2.17,
+            "duration": 1.02,
+            "delay": 0,
+            "intensity": 1,
+            "easing": "easeInOut",
+            "repeat": 1,
+            "loop": false,
+            "fromState": {
+              "opacity": 0,
+              "scale": 1,
+              "offsetX": 0,
+              "offsetY": 0,
+              "rotation": 0
+            },
+            "toState": {
+              "opacity": 1,
+              "scale": 1,
+              "offsetX": 0,
+              "offsetY": 0,
+              "rotation": 0
+            }
+          },
+          "animations": [
+            {
+              "type": "slowZoom",
+              "startTime": 2.43,
+              "duration": 1.92,
+              "delay": 0,
+              "intensity": 0.41428571428571426,
+              "easing": "easeInOut",
+              "repeat": 1,
+              "loop": false,
+              "fromState": {
+                "opacity": 0,
+                "scale": 1,
+                "offsetX": 0,
+                "offsetY": 0,
+                "rotation": 0
+              },
+              "toState": {
+                "opacity": 1,
+                "scale": 1,
+                "offsetX": 0,
+                "offsetY": 0,
+                "rotation": 0
+              }
+            }
+          ]
+        },
+        {
+          "id": "opportunity-05-ilona",
+          "type": "text",
+          "name": "Илона · реплика",
+          "speakerName": "",
+          "preset": "handdrawn-bubble",
+          "panelId": null,
+          "text": "Мам, кажется, меня встречают.",
+          "x": 359,
+          "y": 699,
+          "width": 470,
+          "height": 104,
+          "anchorX": 0.5,
+          "anchorY": 0.5,
+          "autoSize": true,
+          "rotation": 0,
+          "visible": true,
+          "locked": false,
+          "typewriterSpeed": 38,
+          "displayRange": {
+            "startTime": 3.34,
+            "endTime": 4.83
+          },
+          "tail": {
+            "enabled": false,
+            "side": "bottom",
+            "angle": 275,
+            "length": 27,
+            "width": 22
+          },
+          "bubble": {
+            "shape": "handdrawn",
+            "cornerRadius": 26,
+            "roughness": 0.065,
+            "waveCount": 12,
+            "waveDepth": 10,
+            "spikeCount": 18,
+            "spikeDepth": 34,
+            "spikeSharpness": 0.68,
+            "slant": 14,
+            "secondaryStrokeColor": "#111217",
+            "secondaryStrokeWidth": 1.6,
+            "hatchColor": "#111217",
+            "shadowColor": "#111217",
+            "shadowOffsetX": 4,
+            "shadowOffsetY": 5,
+            "shadowOpacity": 0.21,
+            "accentColor": "#ff2a5f",
+            "halftone": {
+              "enabled": true,
+              "dotSize": 2.2,
+              "spacing": 8,
+              "density": 0.65,
+              "radius": 20,
+              "offsetX": 0,
+              "offsetY": 4,
+              "direction": -35,
+              "fade": 0.84,
+              "color": "#7b4563",
+              "opacity": 0.26,
+              "angle": 45,
+              "mode": "perimeter",
+              "side": "right"
+            },
+            "effects": {
+              "doubleContour": false,
+              "innerHatch": false,
+              "outerHatch": false,
+              "hardShadow": true,
+              "inkVariation": false,
+              "accentBurst": false,
+              "decorativeStars": false
+            }
+          },
+          "style": {
+            "fontFamily": "Roboto Condensed",
+            "fontSize": 32,
+            "lineHeight": 1.16,
+            "letterSpacing": 0,
+            "align": "center",
+            "color": "#251728",
+            "bgColor": "#f5e8d8",
+            "strokeColor": "#472338",
+            "strokeWidth": 3,
+            "shadow": 0.28,
+            "glowColor": "#8b5cf6",
+            "glowSize": 0,
+            "opacity": 1,
+            "padding": 23,
+            "paperTexture": "none",
+            "borderRadius": 24
+          },
+          "animation": {
+            "type": "fadeIn",
+            "startTime": 3.34,
+            "duration": 0.6,
+            "delay": 0,
+            "intensity": 1,
+            "easing": "easeInOut",
+            "repeat": 1,
+            "loop": false
+          },
+          "animations": [
+            {
+              "type": "fadeOut",
+              "startTime": 4.43,
+              "duration": 0.4,
+              "delay": 0,
+              "intensity": 1,
+              "easing": "easeInOut",
+              "repeat": 1,
+              "loop": false
+            }
+          ],
+          "character": "ilona"
+        }
+      ],
+      "audio": [
+        {
+          "id": "opportunity-05-approach",
+          "name": "Приближающиеся шаги по мрамору",
+          "src": "assets/audio/sfx/motion/marble-walk.ogg",
+          "category": "sfx",
+          "volume": 0.7,
+          "fadeIn": 0.045,
+          "fadeOut": 0,
+          "startTime": 0.45,
+          "trimStart": 0,
+          "trimEnd": 0,
+          "loop": false,
+          "persistAcrossPages": false,
+          "stopOnPageEnd": false
+        }
+      ],
+      "steps": [],
+      "waitMarkers": [
+        {
+          "id": "opportunity-05-ilona-next",
+          "time": 4.43,
+          "label": "Далее · Яна"
+        }
+      ],
+      "advance": {
+        "mode": "timer",
+        "waitForVoice": false,
+        "finishAnimationsFirst": false,
+        "buttonOnly": true
+      },
+      "incomingDissolve": 1.35,
+      "soundtrackDuck": {
+        "cueId": "opportunity-05-approach",
+        "amount": 0.32,
+        "attack": 0.45,
+        "hold": 86400,
+        "release": 0.65
+      },
+      "printDividers": [
+        {
+          "points": [
+            {
+              "x": 1031.04,
+              "y": 0
+            },
+            {
+              "x": 902.4,
+              "y": 477.36
+            },
+            {
+              "x": 901.3919999999999,
+              "y": 481.57848
+            }
+          ],
+          "tiles": [
+            "img_wupe4pguj0",
+            "img_fd40c3guj1"
+          ]
+        },
+        {
+          "points": [
+            {
+              "x": 902.4,
+              "y": 477.36
+            },
+            {
+              "x": 758.4,
+              "y": 1080
+            }
+          ],
+          "tiles": [
+            "img_wupe4pguj0",
+            "img_b1efycguj2"
+          ]
+        },
+        {
+          "points": [
+            {
+              "x": 902.4,
+              "y": 477.36
+            },
+            {
+              "x": 1920,
+              "y": 477.36
+            }
+          ],
+          "tiles": [
+            "img_fd40c3guj1",
+            "img_b1efycguj2"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "page_2u0oqlgujj",
+      "name": "Кадр 06 · Разговор с Яной",
+      "duration": 7.28,
+      "backgroundColor": "#09070c",
+      "splitPreset": "free",
+      "frameStyle": {
+        "thickness": 0,
+        "color": "#0e0c14",
+        "gap": 18,
+        "shadow": 0,
+        "tilt": 0,
+        "raggedEdges": false
+      },
+      "transition": {
+        "type": "fadeBlack",
+        "duration": 1.35
+      },
+      "effects": {
+        "darken": 0,
+        "vignette": 0,
+        "grayscale": 0,
+        "tintColor": "#8b5cf6",
+        "tintAlpha": 0,
+        "blur": 0,
+        "grain": 0,
+        "rain": 0,
+        "flicker": 0,
+        "cameraShake": 0,
+        "slowZoom": 0
+      },
+      "panels": [
+        {
+          "id": "page_2u0oqlgujj-panel-0",
+          "name": "Илона · левый тайл",
+          "sourceSrc": "",
+          "visible": true,
+          "opacity": 1,
+          "darken": 0,
+          "x": 0,
+          "y": 0,
+          "scaleX": 1,
+          "scaleY": 1,
+          "polygon": [
+            {
+              "x": 0,
+              "y": 0
+            },
+            {
+              "x": 1105.92,
+              "y": 0
+            },
+            {
+              "x": 725.76,
+              "y": 1080
+            },
+            {
+              "x": 0,
+              "y": 1080
+            }
+          ],
+          "animation": {
+            "type": "instant",
+            "startTime": 0,
+            "duration": 0,
+            "delay": 0,
+            "intensity": null,
+            "easing": "easeOut",
+            "repeat": 1,
+            "loop": false,
+            "fromState": {
+              "opacity": 0,
+              "scale": 1,
+              "offsetX": 0,
+              "offsetY": 0,
+              "rotation": 0
+            },
+            "toState": {
+              "opacity": 1,
+              "scale": 1,
+              "offsetX": 0,
+              "offsetY": 0,
+              "rotation": 0
+            }
+          },
+          "animations": []
+        },
+        {
+          "id": "page_2u0oqlgujj-panel-1",
+          "name": "Яна · правый тайл",
+          "sourceSrc": "",
+          "visible": true,
+          "opacity": 1,
+          "darken": 0,
+          "x": 0,
+          "y": 0,
+          "scaleX": 1,
+          "scaleY": 1,
+          "polygon": [
+            {
+              "x": 1105.92,
+              "y": 0
+            },
+            {
+              "x": 1920,
+              "y": 0
+            },
+            {
+              "x": 1920,
+              "y": 1080
+            },
+            {
+              "x": 725.76,
+              "y": 1080
+            }
+          ],
+          "animation": {
+            "type": "instant",
+            "startTime": 0,
+            "duration": 0,
+            "delay": 0,
+            "intensity": null,
+            "easing": "easeOut",
+            "repeat": 1,
+            "loop": false,
+            "fromState": {
+              "opacity": 0,
+              "scale": 1,
+              "offsetX": 0,
+              "offsetY": 0,
+              "rotation": 0
+            },
+            "toState": {
+              "opacity": 1,
+              "scale": 1,
+              "offsetX": 0,
+              "offsetY": 0,
+              "rotation": 0
+            }
+          },
+          "animations": []
+        }
+      ],
+      "layers": [
+        {
+          "id": "img_dw750pguku",
+          "type": "image",
+          "name": "Илона · левый тайл",
+          "src": "assets/comics/opportunity/yana-on-the-phone-split-print-left.webp",
+          "panelId": "page_2u0oqlgujj-panel-0",
+          "x": 480,
+          "y": 367.10813397129186,
+          "width": 1920,
+          "height": 1080.5741626794259,
+          "naturalWidth": 1672,
+          "naturalHeight": 941,
+          "anchorX": 0.25,
+          "anchorY": 0.34,
+          "scaleX": 1,
+          "scaleY": 1,
+          "rotation": 0,
+          "crop": {
+            "x": 0,
+            "y": 0,
+            "w": 1,
+            "h": 1
+          },
+          "mask": {
+            "type": "none",
+            "inverted": false,
+            "points": [
+              {
+                "x": 0,
+                "y": 0
+              },
+              {
+                "x": 0.5569999999999999,
+                "y": 0
+              },
+              {
+                "x": 0.359,
+                "y": 1
+              },
+              {
+                "x": 0,
+                "y": 1
+              }
+            ]
+          },
+          "panelOffset": {
+            "x": 0,
+            "y": 0,
+            "scale": 1
+          },
+          "opacity": 1,
+          "visible": true,
+          "locked": false,
+          "colorCorrection": {
+            "brightness": 1,
+            "contrast": 1,
+            "saturate": 1,
+            "hueRotate": 0,
+            "sepia": 0,
+            "grayscale": 0
+          },
+          "effects": {
+            "darken": 0,
+            "vignette": 0,
+            "grayscale": 0,
+            "tintColor": "#8b5cf6",
+            "tintAlpha": 0,
+            "blur": 0,
+            "grain": 0,
+            "rain": 0,
+            "flicker": 0,
+            "cameraShake": 0,
+            "slowZoom": 0,
+            "localLights": [
+              {
+                "x": 0.237,
+                "y": 0.32,
+                "start": 1.51,
+                "duration": 0.35,
+                "color": "#bcf3ff",
+                "width": 0.016,
+                "height": 0.018,
+                "opacity": 0.115,
+                "kind": "light",
+                "driftX": 0,
+                "driftY": 0
+              },
+              {
+                "x": 0.16,
+                "y": 0.34,
+                "width": 0.075,
+                "height": 0.17,
+                "color": "#82ebff",
+                "opacity": 0.072,
+                "start": 0.64,
+                "duration": 1.75,
+                "period": 8.5,
+                "kind": "light",
+                "driftX": 0,
+                "driftY": 0
+              }
+            ]
+          },
+          "animation": {
+            "type": "fadeIn",
+            "startTime": 0.12,
+            "duration": 1.02,
+            "delay": 0,
+            "intensity": 1,
+            "easing": "easeInOut",
+            "repeat": 1,
+            "loop": false,
+            "fromState": {
+              "opacity": 0,
+              "scale": 1,
+              "offsetX": 0,
+              "offsetY": 0,
+              "rotation": 0
+            },
+            "toState": {
+              "opacity": 1,
+              "scale": 1,
+              "offsetX": 0,
+              "offsetY": 0,
+              "rotation": 0
+            }
+          },
+          "animations": [
+            {
+              "type": "slowZoom",
+              "startTime": 0.45,
+              "duration": 2.7,
+              "delay": 0,
+              "intensity": 0.17857142857142858,
+              "easing": "easeInOut",
+              "repeat": 1,
+              "loop": false,
+              "fromState": {
+                "opacity": 0,
+                "scale": 1,
+                "offsetX": 0,
+                "offsetY": 0,
+                "rotation": 0
+              },
+              "toState": {
+                "opacity": 1,
+                "scale": 1,
+                "offsetX": 0,
+                "offsetY": 0,
+                "rotation": 0
+              }
+            }
+          ]
+        },
+        {
+          "id": "img_fnyy1jguku",
+          "type": "image",
+          "name": "Яна · правый тайл",
+          "src": "assets/comics/opportunity/yana-on-the-phone-split-print-right.webp",
+          "panelId": "page_2u0oqlgujj-panel-1",
+          "x": 1478.4,
+          "y": 323.88516746411483,
+          "width": 1920,
+          "height": 1080.5741626794259,
+          "naturalWidth": 1672,
+          "naturalHeight": 941,
+          "anchorX": 0.77,
+          "anchorY": 0.3,
+          "scaleX": 1,
+          "scaleY": 1,
+          "rotation": 0,
+          "crop": {
+            "x": 0,
+            "y": 0,
+            "w": 1,
+            "h": 1
+          },
+          "mask": {
+            "type": "none",
+            "inverted": false,
+            "points": [
+              {
+                "x": 0.595,
+                "y": 0
+              },
+              {
+                "x": 1,
+                "y": 0
+              },
+              {
+                "x": 1,
+                "y": 1
+              },
+              {
+                "x": 0.397,
+                "y": 1
+              }
+            ]
+          },
+          "panelOffset": {
+            "x": 0,
+            "y": 0,
+            "scale": 1
+          },
+          "opacity": 1,
+          "visible": true,
+          "locked": false,
+          "colorCorrection": {
+            "brightness": 1,
+            "contrast": 1,
+            "saturate": 1,
+            "hueRotate": 0,
+            "sepia": 0,
+            "grayscale": 0
+          },
+          "effects": {
+            "darken": 0,
+            "vignette": 0,
+            "grayscale": 0,
+            "tintColor": "#8b5cf6",
+            "tintAlpha": 0,
+            "blur": 0,
+            "grain": 0,
+            "rain": 0,
+            "flicker": 0,
+            "cameraShake": 0,
+            "slowZoom": 0,
+            "localLights": [
+              {
+                "x": 0.75,
+                "y": 0.23,
+                "width": 0.14,
+                "height": 0.16,
+                "color": "#e15ba6",
+                "opacity": 0.025,
+                "period": 8
+              },
+              {
+                "x": 0.789,
+                "y": 0.271,
+                "start": 2.38,
+                "duration": 0.45,
+                "color": "#ffe9ba",
+                "width": 0.016,
+                "height": 0.018,
+                "opacity": 0.115,
+                "kind": "light",
+                "driftX": 0,
+                "driftY": 0
+              },
+              {
+                "x": 0.83,
+                "y": 0.52,
+                "width": 0.12,
+                "height": 0.23,
+                "color": "#d776bd",
+                "opacity": 0.028,
+                "start": 0,
+                "duration": 0,
+                "period": 9,
+                "kind": "light",
+                "driftX": 12,
+                "driftY": 0
+              }
+            ]
+          },
+          "animation": {
+            "type": "fadeIn",
+            "startTime": 1.09,
+            "duration": 1.02,
+            "delay": 0,
+            "intensity": 1,
+            "easing": "easeInOut",
+            "repeat": 1,
+            "loop": false,
+            "fromState": {
+              "opacity": 0,
+              "scale": 1,
+              "offsetX": 0,
+              "offsetY": 0,
+              "rotation": 0
+            },
+            "toState": {
+              "opacity": 1,
+              "scale": 1,
+              "offsetX": 0,
+              "offsetY": 0,
+              "rotation": 0
+            }
+          },
+          "animations": [
+            {
+              "type": "slowZoom",
+              "startTime": 1.42,
+              "duration": 3.5,
+              "delay": 0,
+              "intensity": 0.42142857142857143,
+              "easing": "easeInOut",
+              "repeat": 1,
+              "loop": false,
+              "fromState": {
+                "opacity": 0,
+                "scale": 1,
+                "offsetX": 0,
+                "offsetY": 0,
+                "rotation": 0
+              },
+              "toState": {
+                "opacity": 1,
+                "scale": 1,
+                "offsetX": 0,
+                "offsetY": 0,
+                "rotation": 0
+              }
+            }
+          ]
+        },
+        {
+          "id": "opportunity-06-yana-1",
+          "type": "text",
+          "name": "Яна · реплика",
+          "speakerName": "",
+          "preset": "handdrawn-bubble",
+          "panelId": null,
+          "text": "Сколько?",
+          "x": 1410,
+          "y": 753,
+          "width": 467,
+          "height": 114,
+          "anchorX": 0.5,
+          "anchorY": 0.5,
+          "autoSize": true,
+          "rotation": 0,
+          "visible": true,
+          "locked": false,
+          "typewriterSpeed": 38,
+          "displayRange": {
+            "startTime": 2.3,
+            "endTime": 3.78
+          },
+          "tail": {
+            "enabled": false,
+            "side": "bottom",
+            "angle": 263,
+            "length": 27,
+            "width": 22
+          },
+          "bubble": {
+            "shape": "handdrawn",
+            "cornerRadius": 26,
+            "roughness": 0.065,
+            "waveCount": 12,
+            "waveDepth": 10,
+            "spikeCount": 18,
+            "spikeDepth": 34,
+            "spikeSharpness": 0.68,
+            "slant": 14,
+            "secondaryStrokeColor": "#111217",
+            "secondaryStrokeWidth": 1.6,
+            "hatchColor": "#111217",
+            "shadowColor": "#111217",
+            "shadowOffsetX": 4,
+            "shadowOffsetY": 5,
+            "shadowOpacity": 0.21,
+            "accentColor": "#ff2a5f",
+            "halftone": {
+              "enabled": true,
+              "dotSize": 2.2,
+              "spacing": 8,
+              "density": 0.65,
+              "radius": 20,
+              "offsetX": 0,
+              "offsetY": 4,
+              "direction": -35,
+              "fade": 0.84,
+              "color": "#7b4563",
+              "opacity": 0.26,
+              "angle": 45,
+              "mode": "perimeter",
+              "side": "right"
+            },
+            "effects": {
+              "doubleContour": false,
+              "innerHatch": false,
+              "outerHatch": false,
+              "hardShadow": true,
+              "inkVariation": false,
+              "accentBurst": false,
+              "decorativeStars": false
+            }
+          },
+          "style": {
+            "fontFamily": "Roboto Condensed",
+            "fontSize": 32,
+            "lineHeight": 1.16,
+            "letterSpacing": 0,
+            "align": "center",
+            "color": "#251728",
+            "bgColor": "#f5e8d8",
+            "strokeColor": "#472338",
+            "strokeWidth": 3,
+            "shadow": 0.28,
+            "glowColor": "#8b5cf6",
+            "glowSize": 0,
+            "opacity": 1,
+            "padding": 23,
+            "paperTexture": "none",
+            "borderRadius": 24
+          },
+          "animation": {
+            "type": "fadeIn",
+            "startTime": 2.3,
+            "duration": 0.6,
+            "delay": 0,
+            "intensity": 1,
+            "easing": "easeInOut",
+            "repeat": 1,
+            "loop": false
+          },
+          "animations": [
+            {
+              "type": "fadeOut",
+              "startTime": 3.38,
+              "duration": 0.4,
+              "delay": 0,
+              "intensity": 1,
+              "easing": "easeInOut",
+              "repeat": 1,
+              "loop": false
+            }
+          ],
+          "character": "yana"
+        },
+        {
+          "id": "opportunity-06-ilona",
+          "type": "text",
+          "name": "Илона · реплика",
+          "speakerName": "",
+          "preset": "handdrawn-bubble",
+          "panelId": null,
+          "text": "Пока двое.",
+          "x": 405,
+          "y": 741,
+          "width": 340,
+          "height": 147,
+          "anchorX": 0.5,
+          "anchorY": 0.5,
+          "autoSize": true,
+          "rotation": 0,
+          "visible": true,
+          "locked": false,
+          "typewriterSpeed": 38,
+          "displayRange": {
+            "startTime": 3.93,
+            "endTime": 5.58
+          },
+          "tail": {
+            "enabled": false,
+            "side": "bottom",
+            "angle": 263,
+            "length": 27,
+            "width": 22
+          },
+          "bubble": {
+            "shape": "handdrawn",
+            "cornerRadius": 26,
+            "roughness": 0.065,
+            "waveCount": 12,
+            "waveDepth": 10,
+            "spikeCount": 18,
+            "spikeDepth": 34,
+            "spikeSharpness": 0.68,
+            "slant": 14,
+            "secondaryStrokeColor": "#111217",
+            "secondaryStrokeWidth": 1.6,
+            "hatchColor": "#111217",
+            "shadowColor": "#111217",
+            "shadowOffsetX": 4,
+            "shadowOffsetY": 5,
+            "shadowOpacity": 0.21,
+            "accentColor": "#ff2a5f",
+            "halftone": {
+              "enabled": true,
+              "dotSize": 2.2,
+              "spacing": 8,
+              "density": 0.65,
+              "radius": 20,
+              "offsetX": 0,
+              "offsetY": 4,
+              "direction": -35,
+              "fade": 0.84,
+              "color": "#7b4563",
+              "opacity": 0.26,
+              "angle": 45,
+              "mode": "perimeter",
+              "side": "right"
+            },
+            "effects": {
+              "doubleContour": false,
+              "innerHatch": false,
+              "outerHatch": false,
+              "hardShadow": true,
+              "inkVariation": false,
+              "accentBurst": false,
+              "decorativeStars": false
+            }
+          },
+          "style": {
+            "fontFamily": "Roboto Condensed",
+            "fontSize": 32,
+            "lineHeight": 1.16,
+            "letterSpacing": 0,
+            "align": "center",
+            "color": "#251728",
+            "bgColor": "#f5e8d8",
+            "strokeColor": "#472338",
+            "strokeWidth": 3,
+            "shadow": 0.28,
+            "glowColor": "#8b5cf6",
+            "glowSize": 0,
+            "opacity": 1,
+            "padding": 23,
+            "paperTexture": "none",
+            "borderRadius": 24
+          },
+          "animation": {
+            "type": "fadeIn",
+            "startTime": 3.93,
+            "duration": 0.6,
+            "delay": 0,
+            "intensity": 1,
+            "easing": "easeInOut",
+            "repeat": 1,
+            "loop": false
+          },
+          "animations": [
+            {
+              "type": "fadeOut",
+              "startTime": 5.18,
+              "duration": 0.4,
+              "delay": 0,
+              "intensity": 1,
+              "easing": "easeInOut",
+              "repeat": 1,
+              "loop": false
+            }
+          ],
+          "character": "ilona"
+        },
+        {
+          "id": "opportunity-06-yana-3",
+          "type": "text",
+          "name": "Яна · реплика",
+          "speakerName": "",
+          "preset": "handdrawn-bubble",
+          "panelId": null,
+          "text": "Не увлекайся. У тебя ещё планы на сегодня.",
+          "x": 1410,
+          "y": 778,
+          "width": 545,
+          "height": 147,
+          "anchorX": 0.5,
+          "anchorY": 0.5,
+          "autoSize": true,
+          "rotation": 0,
+          "visible": true,
+          "locked": false,
+          "typewriterSpeed": 38,
+          "displayRange": {
+            "startTime": 5.73,
+            "endTime": 7.18
+          },
+          "tail": {
+            "enabled": false,
+            "side": "bottom",
+            "angle": 263,
+            "length": 27,
+            "width": 22
+          },
+          "bubble": {
+            "shape": "handdrawn",
+            "cornerRadius": 26,
+            "roughness": 0.065,
+            "waveCount": 12,
+            "waveDepth": 10,
+            "spikeCount": 18,
+            "spikeDepth": 34,
+            "spikeSharpness": 0.68,
+            "slant": 14,
+            "secondaryStrokeColor": "#111217",
+            "secondaryStrokeWidth": 1.6,
+            "hatchColor": "#111217",
+            "shadowColor": "#111217",
+            "shadowOffsetX": 4,
+            "shadowOffsetY": 5,
+            "shadowOpacity": 0.21,
+            "accentColor": "#ff2a5f",
+            "halftone": {
+              "enabled": true,
+              "dotSize": 2.2,
+              "spacing": 8,
+              "density": 0.65,
+              "radius": 20,
+              "offsetX": 0,
+              "offsetY": 4,
+              "direction": -35,
+              "fade": 0.84,
+              "color": "#7b4563",
+              "opacity": 0.26,
+              "angle": 45,
+              "mode": "perimeter",
+              "side": "right"
+            },
+            "effects": {
+              "doubleContour": false,
+              "innerHatch": false,
+              "outerHatch": false,
+              "hardShadow": true,
+              "inkVariation": false,
+              "accentBurst": false,
+              "decorativeStars": false
+            }
+          },
+          "style": {
+            "fontFamily": "Roboto Condensed",
+            "fontSize": 32,
+            "lineHeight": 1.16,
+            "letterSpacing": 0,
+            "align": "center",
+            "color": "#251728",
+            "bgColor": "#f5e8d8",
+            "strokeColor": "#472338",
+            "strokeWidth": 3,
+            "shadow": 0.28,
+            "glowColor": "#8b5cf6",
+            "glowSize": 0,
+            "opacity": 1,
+            "padding": 23,
+            "paperTexture": "none",
+            "borderRadius": 24
+          },
+          "animation": {
+            "type": "fadeIn",
+            "startTime": 5.73,
+            "duration": 0.6,
+            "delay": 0,
+            "intensity": 1,
+            "easing": "easeInOut",
+            "repeat": 1,
+            "loop": false
+          },
+          "animations": [
+            {
+              "type": "fadeOut",
+              "startTime": 6.78,
+              "duration": 0.4,
+              "delay": 0,
+              "intensity": 1,
+              "easing": "easeInOut",
+              "repeat": 1,
+              "loop": false
+            }
+          ],
+          "character": "yana"
+        }
+      ],
+      "audio": [
+        {
+          "id": "opportunity-06-hold-duck",
+          "name": "Сохранение уровня музыки · без звука",
+          "src": "assets/audio/sfx/opportunity-call-connected.wav",
+          "category": "sfx",
+          "volume": 0,
+          "fadeIn": 0,
+          "fadeOut": 0,
+          "startTime": 0,
+          "trimStart": 0,
+          "trimEnd": 0,
+          "loop": false,
+          "persistAcrossPages": false,
+          "stopOnPageEnd": false
+        }
+      ],
+      "steps": [],
+      "waitMarkers": [
+        {
+          "id": "opportunity-06-yana-1-next",
+          "time": 3.38,
+          "label": "Далее · следующая реплика"
+        },
+        {
+          "id": "opportunity-06-ilona-next",
+          "time": 5.18,
+          "label": "Далее · Яна"
+        },
+        {
+          "id": "opportunity-06-yana-3-next",
+          "time": 6.78,
+          "label": "Далее · финал"
+        }
+      ],
+      "advance": {
+        "mode": "timer",
+        "waitForVoice": false,
+        "finishAnimationsFirst": false,
+        "buttonOnly": true
+      },
+      "incomingDissolve": 1.35,
+      "soundtrackDuck": {
+        "cueId": "opportunity-06-hold-duck",
+        "amount": 0.32,
+        "hold": 86400,
+        "release": 0.65
+      },
+      "printDividers": [
+        {
+          "points": [
+            {
+              "x": 1105.92,
+              "y": 0
+            },
+            {
+              "x": 725.76,
+              "y": 1080
+            }
+          ],
+          "tiles": [
+            "img_dw750pguku",
+            "img_fnyy1jguku"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "page_9i0hc8gukw",
+      "name": "Кадр 07 · Финал OPPORTUNITY",
+      "duration": 7.7,
+      "backgroundColor": "#000000",
+      "splitPreset": "free",
+      "frameStyle": {
+        "thickness": 0,
+        "color": "#0e0c14",
+        "gap": 18,
+        "shadow": 0,
+        "tilt": 0,
+        "raggedEdges": false
+      },
+      "transition": {
+        "type": "fadeBlack",
+        "duration": 1.35
+      },
+      "effects": {
+        "darken": 0,
+        "vignette": 0,
+        "grayscale": 0,
+        "tintColor": "#8b5cf6",
+        "tintAlpha": 0,
+        "blur": 0,
+        "grain": 0,
+        "rain": 0,
+        "flicker": 0,
+        "cameraShake": 0,
+        "slowZoom": 0
+      },
+      "panels": [
+        {
+          "id": "page_9i0hc8gukw-panel-0",
+          "name": "Илона · уверенный взгляд",
+          "sourceSrc": "",
+          "visible": true,
+          "opacity": 1,
+          "darken": 0,
+          "x": 0,
+          "y": 0,
+          "scaleX": 1,
+          "scaleY": 1,
+          "polygon": [
+            {
+              "x": 0,
+              "y": 0
+            },
+            {
+              "x": 1244.16,
+              "y": 0
+            },
+            {
+              "x": 1102.08,
+              "y": 440.64
+            },
+            {
+              "x": 1150.08,
+              "y": 440.64
+            },
+            {
+              "x": 1015.68,
+              "y": 791.64
+            },
+            {
+              "x": 1048.32,
+              "y": 791.64
+            },
+            {
+              "x": 885.12,
+              "y": 1080
+            },
+            {
+              "x": 0,
+              "y": 1080
+            }
+          ],
+          "animation": {
+            "type": "instant",
+            "startTime": 0,
+            "duration": 0,
+            "delay": 0,
+            "intensity": null,
+            "easing": "easeOut",
+            "repeat": 1,
+            "loop": false,
+            "fromState": {
+              "opacity": 0,
+              "scale": 1,
+              "offsetX": 0,
+              "offsetY": 0,
+              "rotation": 0
+            },
+            "toState": {
+              "opacity": 1,
+              "scale": 1,
+              "offsetX": 0,
+              "offsetY": 0,
+              "rotation": 0
+            }
+          },
+          "animations": []
+        },
+        {
+          "id": "page_9i0hc8gukw-panel-1",
+          "name": "Илона · правый тайл",
+          "sourceSrc": "",
+          "visible": true,
+          "opacity": 1,
+          "darken": 0,
+          "x": 0,
+          "y": 0,
+          "scaleX": 1,
+          "scaleY": 1,
+          "polygon": [
+            {
+              "x": 1244.16,
+              "y": 0
+            },
+            {
+              "x": 1920,
+              "y": 0
+            },
+            {
+              "x": 1920,
+              "y": 1080
+            },
+            {
+              "x": 885.12,
+              "y": 1080
+            },
+            {
+              "x": 1048.32,
+              "y": 791.64
+            },
+            {
+              "x": 1015.68,
+              "y": 791.64
+            },
+            {
+              "x": 1150.08,
+              "y": 440.64
+            },
+            {
+              "x": 1102.08,
+              "y": 440.64
+            }
+          ],
+          "animation": {
+            "type": "instant",
+            "startTime": 0,
+            "duration": 0,
+            "delay": 0,
+            "intensity": null,
+            "easing": "easeOut",
+            "repeat": 1,
+            "loop": false,
+            "fromState": {
+              "opacity": 0,
+              "scale": 1,
+              "offsetX": 0,
+              "offsetY": 0,
+              "rotation": 0
+            },
+            "toState": {
+              "opacity": 1,
+              "scale": 1,
+              "offsetX": 0,
+              "offsetY": 0,
+              "rotation": 0
+            }
+          },
+          "animations": []
+        }
+      ],
+      "layers": [
+        {
+          "id": "img_6z1qevgumf",
+          "type": "image",
+          "name": "Илона · уверенный взгляд",
+          "src": "assets/comics/opportunity/opportunity-finale-split-print-left.webp",
+          "panelId": "page_9i0hc8gukw-panel-0",
+          "x": 576,
+          "y": 388.7196172248804,
+          "width": 1920,
+          "height": 1080.5741626794259,
+          "naturalWidth": 1672,
+          "naturalHeight": 941,
+          "anchorX": 0.3,
+          "anchorY": 0.36,
+          "scaleX": 1,
+          "scaleY": 1,
+          "rotation": 0,
+          "crop": {
+            "x": 0,
+            "y": 0,
+            "w": 1,
+            "h": 1
+          },
+          "mask": {
+            "type": "none",
+            "inverted": false,
+            "points": [
+              {
+                "x": 0,
+                "y": 0
+              },
+              {
+                "x": 0.629,
+                "y": 0
+              },
+              {
+                "x": 0.442,
+                "y": 1
+              },
+              {
+                "x": 0,
+                "y": 1
+              }
+            ]
+          },
+          "panelOffset": {
+            "x": 0,
+            "y": 0,
+            "scale": 1
+          },
+          "opacity": 1,
+          "visible": true,
+          "locked": false,
+          "colorCorrection": {
+            "brightness": 1,
+            "contrast": 1,
+            "saturate": 1,
+            "hueRotate": 0,
+            "sepia": 0,
+            "grayscale": 0
+          },
+          "effects": {
+            "darken": 0,
+            "vignette": 0,
+            "grayscale": 0,
+            "tintColor": "#8b5cf6",
+            "tintAlpha": 0,
+            "blur": 0,
+            "grain": 0,
+            "rain": 0,
+            "flicker": 0,
+            "cameraShake": 0,
+            "slowZoom": 0,
+            "localLights": [
+              {
+                "x": 0.344,
+                "y": 0.327,
+                "start": 1.58,
+                "duration": 0.36,
+                "color": "#bcf3ff",
+                "width": 0.016,
+                "height": 0.018,
+                "opacity": 0.115,
+                "kind": "light",
+                "driftX": 0,
+                "driftY": 0
+              },
+              {
+                "x": 0.28,
+                "y": 0.332,
+                "start": 1.59,
+                "duration": 0.33,
+                "color": "#bcf3ff",
+                "width": 0.016,
+                "height": 0.018,
+                "opacity": 0.115,
+                "kind": "light",
+                "driftX": 0,
+                "driftY": 0
+              },
+              {
+                "x": 0.556,
+                "y": 0.23,
+                "width": 0.042,
+                "height": 0.115,
+                "color": "#85dff7",
+                "opacity": 0.06,
+                "start": 1.35,
+                "duration": 1.4,
+                "period": 8.5,
+                "kind": "light",
+                "driftX": 0,
+                "driftY": 0
+              }
+            ]
+          },
+          "animation": {
+            "type": "fadeIn",
+            "startTime": 0.12,
+            "duration": 1.02,
+            "delay": 0,
+            "intensity": 1,
+            "easing": "easeInOut",
+            "repeat": 1,
+            "loop": false,
+            "fromState": {
+              "opacity": 0,
+              "scale": 1,
+              "offsetX": 0,
+              "offsetY": 0,
+              "rotation": 0
+            },
+            "toState": {
+              "opacity": 1,
+              "scale": 1,
+              "offsetX": 0,
+              "offsetY": 0,
+              "rotation": 0
+            }
+          },
+          "animations": [
+            {
+              "type": "slowZoom",
+              "startTime": 0.44,
+              "duration": 2.8,
+              "delay": 0,
+              "intensity": 0.31428571428571433,
+              "easing": "easeInOut",
+              "repeat": 1,
+              "loop": false,
+              "fromState": {
+                "opacity": 0,
+                "scale": 1,
+                "offsetX": 0,
+                "offsetY": 0,
+                "rotation": 0
+              },
+              "toState": {
+                "opacity": 1,
+                "scale": 1,
+                "offsetX": 0,
+                "offsetY": 0,
+                "rotation": 0
+              }
+            },
+            {
+              "type": "fadeOut",
+              "startTime": 5.7,
+              "duration": 2,
+              "delay": 0,
+              "intensity": 1,
+              "easing": "easeInOut",
+              "repeat": 1,
+              "loop": false,
+              "fromState": {
+                "opacity": 0,
+                "scale": 1,
+                "offsetX": 0,
+                "offsetY": 0,
+                "rotation": 0
+              },
+              "toState": {
+                "opacity": 1,
+                "scale": 1,
+                "offsetX": 0,
+                "offsetY": 0,
+                "rotation": 0
+              }
+            }
+          ]
+        },
+        {
+          "id": "img_pl1p5xgumf",
+          "type": "image",
+          "name": "Илона · правый тайл",
+          "src": "assets/comics/opportunity/opportunity-finale-split-print-right.webp",
+          "panelId": "page_9i0hc8gukw-panel-1",
+          "x": 1478.4,
+          "y": 680.4746411483254,
+          "width": 1920,
+          "height": 1080.5741626794259,
+          "naturalWidth": 1672,
+          "naturalHeight": 941,
+          "anchorX": 0.77,
+          "anchorY": 0.63,
+          "scaleX": 1,
+          "scaleY": 1,
+          "rotation": 0,
+          "crop": {
+            "x": 0,
+            "y": 0,
+            "w": 1,
+            "h": 1
+          },
+          "mask": {
+            "type": "none",
+            "inverted": false,
+            "points": [
+              {
+                "x": 0.667,
+                "y": 0
+              },
+              {
+                "x": 1,
+                "y": 0
+              },
+              {
+                "x": 1,
+                "y": 1
+              },
+              {
+                "x": 0.48000000000000004,
+                "y": 1
+              }
+            ]
+          },
+          "panelOffset": {
+            "x": 0,
+            "y": 0,
+            "scale": 1
+          },
+          "opacity": 1,
+          "visible": true,
+          "locked": false,
+          "colorCorrection": {
+            "brightness": 1,
+            "contrast": 1,
+            "saturate": 1,
+            "hueRotate": 0,
+            "sepia": 0,
+            "grayscale": 0
+          },
+          "effects": {
+            "darken": 0,
+            "vignette": 0,
+            "grayscale": 0,
+            "tintColor": "#8b5cf6",
+            "tintAlpha": 0,
+            "blur": 0,
+            "grain": 0,
+            "rain": 0,
+            "flicker": 0,
+            "cameraShake": 0,
+            "slowZoom": 0,
+            "localLights": [
+              {
+                "x": 0.74,
+                "y": 0.55,
+                "width": 0.2,
+                "height": 0.23,
+                "color": "#e8a858",
+                "opacity": 0.026,
+                "period": 8
+              }
+            ]
+          },
+          "animation": {
+            "type": "fadeIn",
+            "startTime": 3.1,
+            "duration": 1.1,
+            "delay": 0,
+            "intensity": 1,
+            "easing": "easeInOut",
+            "repeat": 1,
+            "loop": false,
+            "fromState": {
+              "opacity": 0,
+              "scale": 1,
+              "offsetX": 0,
+              "offsetY": 0,
+              "rotation": 0
+            },
+            "toState": {
+              "opacity": 1,
+              "scale": 1,
+              "offsetX": 0,
+              "offsetY": 0,
+              "rotation": 0
+            }
+          },
+          "animations": [
+            {
+              "type": "slowZoom",
+              "startTime": 3.48,
+              "duration": 2.03,
+              "delay": 0,
+              "intensity": 0.17857142857142858,
+              "easing": "easeInOut",
+              "repeat": 1,
+              "loop": false,
+              "fromState": {
+                "opacity": 0,
+                "scale": 1,
+                "offsetX": 0,
+                "offsetY": 0,
+                "rotation": 0
+              },
+              "toState": {
+                "opacity": 1,
+                "scale": 1,
+                "offsetX": 0,
+                "offsetY": 0,
+                "rotation": 0
+              }
+            },
+            {
+              "type": "fadeOut",
+              "startTime": 5.7,
+              "duration": 2,
+              "delay": 0,
+              "intensity": 1,
+              "easing": "easeInOut",
+              "repeat": 1,
+              "loop": false,
+              "fromState": {
+                "opacity": 0,
+                "scale": 1,
+                "offsetX": 0,
+                "offsetY": 0,
+                "rotation": 0
+              },
+              "toState": {
+                "opacity": 1,
+                "scale": 1,
+                "offsetX": 0,
+                "offsetY": 0,
+                "rotation": 0
+              }
+            }
+          ]
+        },
+        {
+          "id": "opportunity-07-ilona",
+          "type": "text",
+          "name": "Илона · реплика",
+          "speakerName": "",
+          "preset": "handdrawn-bubble",
+          "panelId": null,
+          "text": "Это ненадолго.",
+          "x": 521,
+          "y": 816,
+          "width": 450,
+          "height": 126,
+          "anchorX": 0.5,
+          "anchorY": 0.5,
+          "autoSize": true,
+          "rotation": 0,
+          "visible": true,
+          "locked": false,
+          "typewriterSpeed": 38,
+          "displayRange": {
+            "startTime": 1.33,
+            "endTime": 2.95
+          },
+          "tail": {
+            "enabled": false,
+            "side": "bottom",
+            "angle": 264,
+            "length": 27,
+            "width": 22
+          },
+          "bubble": {
+            "shape": "handdrawn",
+            "cornerRadius": 26,
+            "roughness": 0.065,
+            "waveCount": 12,
+            "waveDepth": 10,
+            "spikeCount": 18,
+            "spikeDepth": 34,
+            "spikeSharpness": 0.68,
+            "slant": 14,
+            "secondaryStrokeColor": "#111217",
+            "secondaryStrokeWidth": 1.6,
+            "hatchColor": "#111217",
+            "shadowColor": "#111217",
+            "shadowOffsetX": 4,
+            "shadowOffsetY": 5,
+            "shadowOpacity": 0.21,
+            "accentColor": "#ff2a5f",
+            "halftone": {
+              "enabled": true,
+              "dotSize": 2.2,
+              "spacing": 8,
+              "density": 0.65,
+              "radius": 20,
+              "offsetX": 0,
+              "offsetY": 4,
+              "direction": -35,
+              "fade": 0.84,
+              "color": "#7b4563",
+              "opacity": 0.26,
+              "angle": 45,
+              "mode": "perimeter",
+              "side": "right"
+            },
+            "effects": {
+              "doubleContour": false,
+              "innerHatch": false,
+              "outerHatch": false,
+              "hardShadow": true,
+              "inkVariation": false,
+              "accentBurst": false,
+              "decorativeStars": false
+            }
+          },
+          "style": {
+            "fontFamily": "Roboto Condensed",
+            "fontSize": 32,
+            "lineHeight": 1.16,
+            "letterSpacing": 0,
+            "align": "center",
+            "color": "#251728",
+            "bgColor": "#f5e8d8",
+            "strokeColor": "#472338",
+            "strokeWidth": 3,
+            "shadow": 0.28,
+            "glowColor": "#8b5cf6",
+            "glowSize": 0,
+            "opacity": 1,
+            "padding": 23,
+            "paperTexture": "none",
+            "borderRadius": 24
+          },
+          "animation": {
+            "type": "fadeIn",
+            "startTime": 1.33,
+            "duration": 0.6,
+            "delay": 0,
+            "intensity": 1,
+            "easing": "easeInOut",
+            "repeat": 1,
+            "loop": false
+          },
+          "animations": [
+            {
+              "type": "fadeOut",
+              "startTime": 2.55,
+              "duration": 0.4,
+              "delay": 0,
+              "intensity": 1,
+              "easing": "easeInOut",
+              "repeat": 1,
+              "loop": false
+            }
+          ],
+          "character": "ilona"
+        }
+      ],
+      "audio": [
+        {
+          "id": "opportunity-07-hangup",
+          "name": "Завершение связи",
+          "src": "assets/audio/sfx/motion/line-end.ogg",
+          "category": "sfx",
+          "volume": 0.29,
+          "fadeIn": 0,
+          "fadeOut": 0,
+          "startTime": 3.1,
+          "trimStart": 0,
+          "trimEnd": 0,
+          "loop": false,
+          "persistAcrossPages": false,
+          "stopOnPageEnd": false
+        },
+        {
+          "id": "opportunity-07-duck-release",
+          "name": "Восстановление уровня музыки · без звука",
+          "src": "assets/audio/sfx/opportunity-call-connected.wav",
+          "category": "sfx",
+          "volume": 0,
+          "fadeIn": 0,
+          "fadeOut": 0,
+          "startTime": 0,
+          "trimStart": 0,
+          "trimEnd": 0,
+          "loop": false,
+          "persistAcrossPages": false,
+          "stopOnPageEnd": false
+        },
+        {
+          "id": "opportunity-07-rain-end",
+          "name": "Конец затухания дождя · без звука",
+          "src": "assets/audio/sfx/opportunity-call-connected.wav",
+          "category": "sfx",
+          "volume": 0,
+          "fadeIn": 0,
+          "fadeOut": 0,
+          "startTime": 7.7,
+          "trimStart": 0,
+          "trimEnd": 0,
+          "loop": false,
+          "persistAcrossPages": false,
+          "stopOnPageEnd": false
+        }
+      ],
+      "steps": [],
+      "waitMarkers": [
+        {
+          "id": "opportunity-07-ilona-next",
+          "time": 2.55,
+          "label": "Далее · завершить вызов",
+          "playThrough": true
+        }
+      ],
+      "advance": {
+        "mode": "timer",
+        "waitForVoice": false,
+        "finishAnimationsFirst": false,
+        "buttonOnly": true
+      },
+      "incomingDissolve": 1.35,
+      "soundtrackDuck": {
+        "cueId": "opportunity-07-duck-release",
+        "amount": 0.32,
+        "hold": 3.1,
+        "release": 1.18
+      },
+      "incomingAmbience": {
+        "cueId": "opportunity-window-rain",
+        "volume": 0.17,
+        "duck": {
+          "cueId": "opportunity-07-rain-end",
+          "amount": 1,
+          "attack": 2,
+          "hold": 4,
+          "release": 0.3
+        }
+      },
+      "printDividers": [
+        {
+          "points": [
+            {
+              "x": 1244.16,
+              "y": 0
+            },
+            {
+              "x": 1102.08,
+              "y": 440.64
+            },
+            {
+              "x": 1150.08,
+              "y": 440.64
+            },
+            {
+              "x": 1015.68,
+              "y": 791.64
+            },
+            {
+              "x": 1048.32,
+              "y": 791.64
+            },
+            {
+              "x": 885.12,
+              "y": 1080
+            }
+          ],
+          "tiles": [
+            "img_6z1qevgumf",
+            "img_pl1p5xgumf"
+          ]
+        }
+      ]
+    }
+  ]
+}

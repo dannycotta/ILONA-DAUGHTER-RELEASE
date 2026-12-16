@@ -1,0 +1,204 @@
+{
+  "version": 1,
+  "mapId": "common",
+  "buses": {
+    "music": {
+      "volume": 1,
+      "wet": 0,
+      "decay": 1,
+      "lowpass": 22000,
+      "highpass": 20,
+      "bass": 0,
+      "mid": 0,
+      "treble": 0,
+      "delay": 0,
+      "delayMix": 0,
+      "feedback": 0,
+      "pan": 0
+    },
+    "sfx": {
+      "volume": 1,
+      "wet": 0,
+      "decay": 1,
+      "lowpass": 22000,
+      "highpass": 20,
+      "bass": 0,
+      "mid": 0,
+      "treble": 0,
+      "delay": 0,
+      "delayMix": 0,
+      "feedback": 0,
+      "pan": 0
+    },
+    "ambience": {
+      "volume": 1,
+      "wet": 0,
+      "decay": 1,
+      "lowpass": 22000,
+      "highpass": 20,
+      "bass": 0,
+      "mid": 0,
+      "treble": 0,
+      "delay": 0,
+      "delayMix": 0,
+      "feedback": 0,
+      "pan": 0
+    },
+    "dialogue": {
+      "volume": 1,
+      "wet": 0,
+      "decay": 1,
+      "lowpass": 22000,
+      "highpass": 20,
+      "bass": 0,
+      "mid": 0,
+      "treble": 0,
+      "delay": 0,
+      "delayMix": 0,
+      "feedback": 0,
+      "pan": 0
+    },
+    "ui": {
+      "volume": 1,
+      "wet": 0,
+      "decay": 1,
+      "lowpass": 22000,
+      "highpass": 20,
+      "bass": 0,
+      "mid": 0,
+      "treble": 0,
+      "delay": 0,
+      "delayMix": 0,
+      "feedback": 0,
+      "pan": 0
+    }
+  },
+  "duck": 0.28,
+  "sources": [],
+  "zones": [],
+  "events": {
+    "playerHit": {
+      "enabled": true,
+      "bus": "sfx",
+      "files": [
+        "assets/audio/sfx/game/body-impact-light.ogg"
+      ],
+      "volume": 0.39,
+      "rate": 1,
+      "loop": false,
+      "volumeJitter": 0.09,
+      "pitchJitter": 0.06,
+      "delayMs": 0,
+      "fadeIn": 0,
+      "fadeOut": 0.08,
+      "cooldownMs": 90,
+      "maxVoices": 2
+    },
+    "enemyHit": {
+      "enabled": true,
+      "bus": "sfx",
+      "files": [
+        "assets/audio/sfx/game/body-impact-light.ogg"
+      ],
+      "volume": 0.26,
+      "rate": 1.12,
+      "loop": false,
+      "volumeJitter": 0.09,
+      "pitchJitter": 0.06,
+      "delayMs": 0,
+      "fadeIn": 0,
+      "fadeOut": 0.08,
+      "cooldownMs": 70,
+      "maxVoices": 2
+    },
+    "enemyDeath": {
+      "enabled": true,
+      "bus": "sfx",
+      "files": [
+        "assets/audio/sfx/game/body-impact.ogg",
+        "assets/audio/sfx/game/body-impact-light.ogg"
+      ],
+      "volume": 0.46,
+      "rate": 0.94,
+      "loop": false,
+      "volumeJitter": 0.09,
+      "pitchJitter": 0.06,
+      "delayMs": 0,
+      "fadeIn": 0,
+      "fadeOut": 0.08,
+      "cooldownMs": 75,
+      "maxVoices": 2
+    },
+    "casing": {
+      "enabled": true,
+      "bus": "sfx",
+      "files": [
+        "assets/audio/sfx/game/casing-1.ogg",
+        "assets/audio/sfx/game/casing-2.ogg"
+      ],
+      "volume": 0.36,
+      "rate": 1.22,
+      "loop": false,
+      "volumeJitter": 0.09,
+      "pitchJitter": 0.06,
+      "delayMs": 0,
+      "fadeIn": 0,
+      "fadeOut": 0.08,
+      "cooldownMs": 55,
+      "maxVoices": 4,
+      "radius": 530
+    },
+    "wall": {
+      "enabled": true,
+      "bus": "sfx",
+      "files": [
+        "assets/audio/sfx/game/wall-impact-2.ogg"
+      ],
+      "volume": 0.36,
+      "rate": 1,
+      "loop": false,
+      "volumeJitter": 0.09,
+      "pitchJitter": 0.06,
+      "delayMs": 0,
+      "fadeIn": 0,
+      "fadeOut": 0.08,
+      "cooldownMs": 65,
+      "maxVoices": 4,
+      "radius": 710
+    },
+    "combat:radio": {
+      "enabled": true,
+      "bus": "ui",
+      "files": [
+        "assets/audio/sfx/opportunity-incoming-signal.wav"
+      ],
+      "volume": 0.35,
+      "rate": 1,
+      "loop": false,
+      "volumeJitter": 0,
+      "pitchJitter": 0,
+      "delayMs": 0,
+      "fadeIn": 0,
+      "fadeOut": 0.1,
+      "cooldownMs": 250,
+      "maxVoices": 1
+    },
+    "combat:objective": {
+      "enabled": true,
+      "bus": "ui",
+      "files": [
+        "assets/audio/sfx/opportunity-call-connected.wav"
+      ],
+      "volume": 0.22,
+      "rate": 1,
+      "loop": false,
+      "volumeJitter": 0,
+      "pitchJitter": 0,
+      "delayMs": 0,
+      "fadeIn": 0,
+      "fadeOut": 0.1,
+      "cooldownMs": 250,
+      "maxVoices": 1
+    }
+  }
+}

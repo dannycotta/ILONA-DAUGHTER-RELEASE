@@ -1,0 +1,237 @@
+{
+  "version": 1,
+  "mapId": "final_computer",
+  "buses": {
+    "music": {
+      "volume": 1,
+      "wet": 0,
+      "decay": 1,
+      "lowpass": 22000,
+      "highpass": 20,
+      "bass": 0,
+      "mid": 0,
+      "treble": 0,
+      "delay": 0,
+      "delayMix": 0,
+      "feedback": 0,
+      "pan": 0
+    },
+    "sfx": {
+      "volume": 1,
+      "wet": 0,
+      "decay": 1,
+      "lowpass": 22000,
+      "highpass": 20,
+      "bass": 0,
+      "mid": 0,
+      "treble": 0,
+      "delay": 0,
+      "delayMix": 0,
+      "feedback": 0,
+      "pan": 0
+    },
+    "ambience": {
+      "volume": 1,
+      "wet": 0,
+      "decay": 1,
+      "lowpass": 1250,
+      "highpass": 20,
+      "bass": 0,
+      "mid": 0,
+      "treble": 0,
+      "delay": 0,
+      "delayMix": 0,
+      "feedback": 0,
+      "pan": 0
+    },
+    "dialogue": {
+      "volume": 1,
+      "wet": 0,
+      "decay": 1,
+      "lowpass": 22000,
+      "highpass": 20,
+      "bass": 0,
+      "mid": 0,
+      "treble": 0,
+      "delay": 0,
+      "delayMix": 0,
+      "feedback": 0,
+      "pan": 0
+    },
+    "ui": {
+      "volume": 1,
+      "wet": 0,
+      "decay": 1,
+      "lowpass": 22000,
+      "highpass": 20,
+      "bass": 0,
+      "mid": 0,
+      "treble": 0,
+      "delay": 0,
+      "delayMix": 0,
+      "feedback": 0,
+      "pan": 0
+    }
+  },
+  "duck": 0.28,
+  "sources": [
+    {
+      "id": "terminal-fan",
+      "name": "Вентилятор компьютера",
+      "asset": "assets/audio/sfx/game/terminal-fan.ogg",
+      "bus": "ambience",
+      "enabled": true,
+      "masks": [],
+      "x": 0,
+      "y": 0,
+      "inner": 50,
+      "radius": 750,
+      "loop": true,
+      "volume": 0.29,
+      "fadeIn": 0.65,
+      "fadeOut": 0.5,
+      "pan": 0,
+      "global": true
+    },
+    {
+      "id": "terminal-rain",
+      "name": "Приглушённый дождь вокруг монитора",
+      "asset": "assets/audio/ambience/exterior/rain.ogg",
+      "bus": "ambience",
+      "enabled": true,
+      "masks": [],
+      "x": 0,
+      "y": 0,
+      "inner": 50,
+      "radius": 750,
+      "loop": true,
+      "volume": 0.19,
+      "fadeIn": 0.65,
+      "fadeOut": 0.5,
+      "pan": 0,
+      "global": true
+    }
+  ],
+  "zones": [],
+  "events": {
+    "terminal:hover": {
+      "enabled": true,
+      "bus": "ui",
+      "files": [
+        "assets/audio/sfx/game/terminal-close.ogg"
+      ],
+      "volume": 0.15,
+      "rate": 1,
+      "loop": false,
+      "volumeJitter": 0.09,
+      "pitchJitter": 0.025,
+      "delayMs": 0,
+      "fadeIn": 0,
+      "fadeOut": 0.08,
+      "cooldownMs": 135,
+      "maxVoices": 1
+    },
+    "terminal:select": {
+      "enabled": true,
+      "bus": "ui",
+      "files": [
+        "assets/audio/sfx/game/terminal-select.ogg"
+      ],
+      "volume": 0.3,
+      "rate": 1,
+      "loop": false,
+      "volumeJitter": 0.09,
+      "pitchJitter": 0.025,
+      "delayMs": 0,
+      "fadeIn": 0,
+      "fadeOut": 0.08,
+      "cooldownMs": 110,
+      "maxVoices": 1
+    },
+    "terminal:folder": {
+      "enabled": true,
+      "bus": "ui",
+      "files": [
+        "assets/audio/sfx/game/terminal-open.ogg"
+      ],
+      "volume": 0.35,
+      "rate": 1,
+      "loop": false,
+      "volumeJitter": 0.09,
+      "pitchJitter": 0.025,
+      "delayMs": 0,
+      "fadeIn": 0,
+      "fadeOut": 0.08,
+      "cooldownMs": 160,
+      "maxVoices": 1
+    },
+    "terminal:document": {
+      "enabled": true,
+      "bus": "ui",
+      "files": [
+        "assets/audio/sfx/game/terminal-open.ogg"
+      ],
+      "volume": 0.31,
+      "rate": 1,
+      "loop": false,
+      "volumeJitter": 0.09,
+      "pitchJitter": 0.025,
+      "delayMs": 0,
+      "fadeIn": 0,
+      "fadeOut": 0.08,
+      "cooldownMs": 160,
+      "maxVoices": 1
+    },
+    "terminal:minimize": {
+      "enabled": true,
+      "bus": "ui",
+      "files": [
+        "assets/audio/sfx/game/terminal-close.ogg"
+      ],
+      "volume": 0.26,
+      "rate": 1,
+      "loop": false,
+      "volumeJitter": 0.09,
+      "pitchJitter": 0.025,
+      "delayMs": 0,
+      "fadeIn": 0,
+      "fadeOut": 0.08,
+      "cooldownMs": 130,
+      "maxVoices": 1
+    },
+    "terminal:close": {
+      "enabled": true,
+      "bus": "ui",
+      "files": [
+        "assets/audio/sfx/game/terminal-close.ogg"
+      ],
+      "volume": 0.31,
+      "rate": 1,
+      "loop": false,
+      "volumeJitter": 0.09,
+      "pitchJitter": 0.025,
+      "delayMs": 0,
+      "fadeIn": 0,
+      "fadeOut": 0.08,
+      "cooldownMs": 130,
+      "maxVoices": 1
+    },
+    "terminal:external": {
+      "enabled": true,
+      "bus": "ui",
+      "files": [
+        "assets/audio/sfx/game/terminal-select.ogg"
+      ],
+      "volume": 0.28,
+      "rate": 1,
+      "loop": false,
+      "volumeJitter": 0.09,
+      "pitchJitter": 0.025,
+      "delayMs": 0,
+      "fadeIn": 0,
+      "fadeOut": 0.08,
+      "cooldownMs": 160,
+      "maxVoices": 1
+    }
+  }
+}
